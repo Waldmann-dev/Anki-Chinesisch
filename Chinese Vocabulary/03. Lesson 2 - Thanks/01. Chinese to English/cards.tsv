@@ -10,13 +10,13 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 客气 kèqi	polite	u13_keqi.mp3	他很客气。 Tā hěn kèqi. [sound:u13_keqi.mp3]	He is very polite.
 迟到 chídào	to be late	u19_chidao.mp3	我迟到了。 Wǒ chídào le. [sound:u19_chidao.mp3]	I was late.
 出 chū	to go out	u20_chu1.mp3	她出去了。 Tā chūqu le. [sound:u20_chu1.mp3]	She went out.
-上 shàng	to go up	u20_shang4.mp3	他上来了。 Tā shànglái le. [sound:u20_shang4.mp3]	He came up.
-下 xià	to go down	u20_xia4.mp3	她下去了。 Tā xiàqu le. [sound:u20_xia4.mp3]	She went down.
-回 huí	to go back, to return	u20_hui2.mp3	她回来了。 Tā huílái le. [sound:u20_hui2.mp3]	She came back.
+上 shàng	to go up	rv_shang_ke.mp3	我上课。 Wǒ shàng kè. [sound:rv_shang_ke.mp3]	I have class.
+下 xià	to go down	rv_xia_ke.mp3	我下课。 Wǒ xià kè. [sound:rv_xia_ke.mp3]	Class is over.
+回 huí	to return	u20_hui2.mp3	她回来了。 Tā huílái le. [sound:u20_hui2.mp3]	She came back.
 过 guò	to come over	u20_guo4.mp3	她过来了。 Tā guòlái le. [sound:u20_guo4.mp3]	She came over.
 起 qǐ	to get up, to rise	u20_qi3.mp3	他起来了。 Tā qǐlái le. [sound:u20_qi3.mp3]	He got up.
 鸡 jī	chicken	u20_ji1.mp3	这是鸡。 Zhè shì jī. [sound:u20_ji1.mp3]	This is a chicken.
-教 jiào	to teach	u20_jiao4.mp3	她教汉语。 Tā jiào Hànyǔ. [sound:u20_jiao4.mp3]	She teaches Chinese.
+教 jiào	to teach (a subject)	u20_jiao4.mp3	她教汉语。 Tā jiào Hànyǔ. [sound:u20_jiao4.mp3]	She teaches Chinese.
 敲 qiāo	to knock	u20_qiao1.mp3	她敲一敲。 Tā qiāo yi qiāo. [sound:u20_qiao1.mp3]	She knocks a little.
 虾 xiā	shrimp	u20_xia1.mp3	这是虾。 Zhè shì xiā. [sound:u20_xia1.mp3]	This is a shrimp.
 觉 jué	to think	u20_jue2.mp3	我觉得很好。 Wǒ juéde hěn hǎo. [sound:u20_jue2.mp3]	I think it is very good.
@@ -50,7 +50,7 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 学习 xuéxí	to study, to learn	u20_xue2xi2.mp3	我学习汉语。 Wǒ xuéxí Hànyǔ. [sound:u20_xue2xi2.mp3]	I study Chinese.
 学生 xuésheng	student	u20_xue2sheng.mp3	她是学生。 Tā shì xuésheng. [sound:u20_xue2sheng.mp3]	She is a student.
 喜欢 xǐhuan	to like	u20_xi3huan.mp3	我喜欢茶。 Wǒ xǐhuan chá. [sound:u20_xi3huan.mp3]	I like tea.
-教书 jiāoshū	to teach	u20_jiao1shu1.mp3	她教书。 Tā jiāoshū. [sound:u20_jiao1shu1.mp3]	She teaches.
+教书 jiāoshū	to teach (as a job)	u20_jiao1shu1.mp3	她教书。 Tā jiāoshū. [sound:u20_jiao1shu1.mp3]	She teaches.
 月亮 yuèliang	moon	u20_yue4liang.mp3	我看月亮。 Wǒ kàn yuèliang. [sound:u20_yue4liang.mp3]	I look at the moon.
 汽水 qìshuǐ	soda	u20_qi4shui3.mp3	他喝汽水。 Tā hē qìshuǐ. [sound:u20_qi4shui3.mp3]	He drinks soda.
 英国 Yīngguó	England, Britain	u20_ying1guo2.mp3	她是英国人。 Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]	She is English.
@@ -59,16 +59,16 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 同学 tóngxué	classmate	u20_tong2xue2.mp3	同学们好！ Tóngxuémen hǎo! [sound:u20_tong2xue2.mp3]	Hello, classmates!
 进去 jìnqu	to go in	u20_jin4qu.mp3	她进去了。 Tā jìnqu le. [sound:u20_jin4qu.mp3]	She went in.
 出来 chūlái	to come out	u20_chu1lai2.mp3	他出来了。 Tā chūlái le. [sound:u20_chu1lai2.mp3]	He came out.
-出去 chūqu	to go out	u20_chu1qu4.mp3	我出去。 Wǒ chūqu. [sound:u20_chu1qu4.mp3]	I'm going out.
+出去 chūqu	to go out (away from here)	u20_chu1qu4.mp3	我出去。 Wǒ chūqu. [sound:u20_chu1qu4.mp3]	I'm going out.
 上来 shànglái	to come up	u20_shang4lai2.mp3	请上来。 Qǐng shànglái. [sound:u20_shang4lai2.mp3]	Please come up.
-上去 shàngqu	to go up	u20_shang4qu4.mp3	她上去了。 Tā shàngqu le. [sound:u20_shang4qu4.mp3]	She went up.
+上去 shàngqu	to go up (away from here)	u20_shang4qu4.mp3	她上去了。 Tā shàngqu le. [sound:u20_shang4qu4.mp3]	She went up.
 下来 xiàlái	to come down	u20_xia4lai2.mp3	他下来了。 Tā xiàlái le. [sound:u20_xia4lai2.mp3]	He came down.
-下去 xiàqu	to go down	u20_xia4qu4.mp3	他下去了。 Tā xiàqu le. [sound:u20_xia4qu4.mp3]	He went down.
+下去 xiàqu	to go down (away from here)	u20_xia4qu4.mp3	他下去了。 Tā xiàqu le. [sound:u20_xia4qu4.mp3]	He went down.
 回来 huílái	to come back	u20_hui2lai2.mp3	他回来了。 Tā huílái le. [sound:u20_hui2lai2.mp3]	He came back.
 回去 huíqu	to go back	u20_hui2qu4.mp3	他回去了。 Tā huíqu le. [sound:u20_hui2qu4.mp3]	He went back.
-过来 guòlái	to come over	u20_guo4lai2.mp3	请过来。 Qǐng guòlái. [sound:u20_guo4lai2.mp3]	Please come over.
+过来 guòlái	to come over (towards here)	u20_guo4lai2.mp3	请过来。 Qǐng guòlái. [sound:u20_guo4lai2.mp3]	Please come over.
 过去 guòqu	to go over	u20_guo4qu4.mp3	他过去了。 Tā guòqu le. [sound:u20_guo4qu4.mp3]	He went over.
-起来 qǐlái	to get up	u20_qi3lai2.mp3	她起来了。 Tā qǐlái le. [sound:u20_qi3lai2.mp3]	She got up.
+起来 qǐlái	to stand up	u20_qi3lai2.mp3	她起来了。 Tā qǐlái le. [sound:u20_qi3lai2.mp3]	She got up.
 捐 juān	to donate	u21_juan1.mp3	我捐书。 Wǒ juān shū. [sound:u21_juan1.mp3]	I donate books.
 下课 xiàkè	class is over	u21_xia4ke4.mp3	下课了。 Xiàkè le. [sound:u21_xia4ke4.mp3]	Class is over.
 请问 qǐngwèn	excuse me, may I ask	u21_qing3wen4.mp3	请问，你是老师吗？ Qǐngwèn, nǐ shì lǎoshī ma? [sound:u21_qing3wen4.mp3]	Excuse me, are you the teacher?
@@ -76,7 +76,7 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 陈 Chén	Chen (surname)	u21_chen2.mp3	他是陈老师。 Tā shì Chén lǎoshī. [sound:u21_chen2.mp3]	He is Teacher Chen.
 上课 shàngkè	to start class	u21_shang4ke4.mp3	上课了。 Shàngkè le. [sound:u21_shang4ke4.mp3]	Class is starting.
 洗手间 xǐshǒujiān	restroom	u25_book_qingwen_xishoujian.mp3	请问，洗手间在哪儿？ Qǐngwèn, xǐshǒujiān zài nǎr? [sound:u25_book_qingwen_xishoujian.mp3]	Excuse me, where is the restroom?
-不好意思 bù hǎoyìsi	sorry	u25_book_buhaoyisi_buzhidao.mp3	不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.
+不好意思 bù hǎoyìsi	sorry (polite)	u25_book_buhaoyisi_buzhidao.mp3	不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.
 知道 zhīdào	to know	u25_book_buhaoyisi_buzhidao.mp3	不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.
 没关系 méi guānxi	it doesn't matter	u25_book_meiguanxi.mp3	没关系。 Méi guānxi. [sound:u25_book_meiguanxi.mp3]	It doesn't matter.
 等一下 děng yíxià	wait a moment	u25_book_dengyixia.mp3	等一下。 Děng yíxià. [sound:u25_book_dengyixia.mp3]	Wait a moment.
@@ -85,4 +85,4 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 再 zài	again	u25_book_duibuqi_zaishuo.mp3	对不起，请再说一遍。 Duìbuqǐ, qǐng zài shuō yí biàn. [sound:u25_book_duibuqi_zaishuo.mp3]	Sorry, please say it again.
 一下 yíxià	a moment	u25_book_dengyixia.mp3	等一下。 Děng yíxià. [sound:u25_book_dengyixia.mp3]	Wait a moment.
 一遍 yí biàn	one time (through)	u25_book_duibuqi_zaishuo.mp3	对不起，请再说一遍。 Duìbuqǐ, qǐng zài shuō yí biàn. [sound:u25_book_duibuqi_zaishuo.mp3]	Sorry, please say it again.
-不好意思 bù hǎoyìsi	excuse me	rv_buhaoyisi_xishoujian.mp3	不好意思，请问，洗手间在哪儿？ Bù hǎoyìsi, qǐngwèn, xǐshǒujiān zài nǎr? [sound:rv_buhaoyisi_xishoujian.mp3]	Excuse me, where is the restroom?
+不好意思 bù hǎoyìsi	excuse me	rv_buhaoyisi_deng.mp3	不好意思，请等一下。 Bù hǎoyìsi, qǐng děng yíxià. [sound:rv_buhaoyisi_deng.mp3]	Excuse me, please wait a moment.

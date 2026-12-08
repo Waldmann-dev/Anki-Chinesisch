@@ -12,7 +12,7 @@ Word	Pinyin	Meaning	ExampleFront	ExampleBack	WordSound
 十	shí	ten	我们有十个。Wǒmen yǒu shí gè. [sound:u2_shi2.mp3]	We have ten (of them).	u2_shi2.mp3
 两	liǎng	two (used before a measure word)	他有两个。Tā yǒu liǎng gè. [sound:u2_liang.mp3]	He has two (of them).	u2_liang.mp3
 我	wǒ	I/me	我很好。Wǒ hěn hǎo. [sound:u2_wo.mp3]	I am very well.	u2_wo.mp3
-你	nǐ	you (singular)	我很好，你呢？Wǒ hěn hǎo, nǐ ne? [sound:u2_ni.mp3]	I'm very well, and you?	u2_ni.mp3
+你	nǐ	you (singular)	我很好，你好吗？Wǒ hěn hǎo, nǐ hǎo ma? [sound:rv_ni_hao_ma.mp3]	I'm very well, how are you?	rv_ni_hao_ma.mp3
 您	nín	you (polite)	您好吗？Nín hǎo ma? [sound:u2_nin.mp3]	How are you? (polite)	u2_nin.mp3
 他	tā	he	他很好。Tā hěn hǎo. [sound:u2_ta.mp3]	He is very well.	u2_ta.mp3
 她	tā	she	她很好。Tā hěn hǎo. [sound:u2_ta_2.mp3]	She is very well.	u2_ta_2.mp3
@@ -27,13 +27,13 @@ Word	Pinyin	Meaning	ExampleFront	ExampleBack	WordSound
 说	shuō	to speak	她说汉语。Tā shuō Hànyǔ. [sound:u13_shuo.mp3]	She speaks Chinese.	u13_shuo.mp3
 迟到	chídào	to be late	我迟到了。Wǒ chídào le. [sound:u19_chidao.mp3]	I was late.	u19_chidao.mp3
 出	chū	to go out	她出去了。Tā chūqu le. [sound:u20_chu1.mp3]	She went out.	u20_chu1.mp3
-上	shàng	to go up	他上来了。Tā shànglái le. [sound:u20_shang4.mp3]	He came up.	u20_shang4.mp3
-下	xià	to go down	她下去了。Tā xiàqu le. [sound:u20_xia4.mp3]	She went down.	u20_xia4.mp3
-回	huí	to go back, to return	她回来了。Tā huílái le. [sound:u20_hui2.mp3]	She came back.	u20_hui2.mp3
+上	shàng	to go up	我上课。Wǒ shàng kè. [sound:rv_shang_ke.mp3]	I have class.	rv_shang_ke.mp3
+下	xià	to go down	我下课。Wǒ xià kè. [sound:rv_xia_ke.mp3]	Class is over.	rv_xia_ke.mp3
+回	huí	to return	她回来了。Tā huílái le. [sound:u20_hui2.mp3]	She came back.	u20_hui2.mp3
 过	guò	to come over	她过来了。Tā guòlái le. [sound:u20_guo4.mp3]	She came over.	u20_guo4.mp3
 起	qǐ	to get up, to rise	他起来了。Tā qǐlái le. [sound:u20_qi3.mp3]	He got up.	u20_qi3.mp3
 鸡	jī	chicken	这是鸡。Zhè shì jī. [sound:u20_ji1.mp3]	This is a chicken.	u20_ji1.mp3
-教	jiào	to teach	她教汉语。Tā jiào Hànyǔ. [sound:u20_jiao4.mp3]	She teaches Chinese.	u20_jiao4.mp3
+教	jiào	to teach (a subject)	她教汉语。Tā jiào Hànyǔ. [sound:u20_jiao4.mp3]	She teaches Chinese.	u20_jiao4.mp3
 敲	qiāo	to knock	她敲一敲。Tā qiāo yi qiāo. [sound:u20_qiao1.mp3]	She knocks a little.	u20_qiao1.mp3
 虾	xiā	shrimp	这是虾。Zhè shì xiā. [sound:u20_xia1.mp3]	This is a shrimp.	u20_xia1.mp3
 觉	jué	to think	我觉得很好。Wǒ juéde hěn hǎo. [sound:u20_jue2.mp3]	I think it is very good.	u20_jue2.mp3
@@ -67,7 +67,7 @@ Word	Pinyin	Meaning	ExampleFront	ExampleBack	WordSound
 学习	xuéxí	to study, to learn	我学习汉语。Wǒ xuéxí Hànyǔ. [sound:u20_xue2xi2.mp3]	I study Chinese.	u20_xue2xi2.mp3
 学生	xuésheng	student	她是学生。Tā shì xuésheng. [sound:u20_xue2sheng.mp3]	She is a student.	u20_xue2sheng.mp3
 喜欢	xǐhuan	to like	我喜欢茶。Wǒ xǐhuan chá. [sound:u20_xi3huan.mp3]	I like tea.	u20_xi3huan.mp3
-教书	jiāoshū	to teach	她教书。Tā jiāoshū. [sound:u20_jiao1shu1.mp3]	She teaches.	u20_jiao1shu1.mp3
+教书	jiāoshū	to teach (as a job)	她教书。Tā jiāoshū. [sound:u20_jiao1shu1.mp3]	She teaches.	u20_jiao1shu1.mp3
 月亮	yuèliang	moon	我看月亮。Wǒ kàn yuèliang. [sound:u20_yue4liang.mp3]	I look at the moon.	u20_yue4liang.mp3
 汽水	qìshuǐ	soda	他喝汽水。Tā hē qìshuǐ. [sound:u20_qi4shui3.mp3]	He drinks soda.	u20_qi4shui3.mp3
 英国	Yīngguó	England, Britain	她是英国人。Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]	She is English.	u20_ying1guo2.mp3
@@ -81,7 +81,7 @@ Word	Pinyin	Meaning	ExampleFront	ExampleBack	WordSound
 陈	Chén	Chen (surname)	他是陈老师。Tā shì Chén lǎoshī. [sound:u21_chen2.mp3]	He is Teacher Chen.	u21_chen2.mp3
 上课	shàngkè	to start class	上课了。Shàngkè le. [sound:u21_shang4ke4.mp3]	Class is starting.	u21_shang4ke4.mp3
 洗手间	xǐshǒujiān	restroom	请问，洗手间在哪儿？Qǐngwèn, xǐshǒujiān zài nǎr? [sound:u25_book_qingwen_xishoujian.mp3]	Excuse me, where is the restroom?	u25_book_qingwen_xishoujian.mp3
-不好意思	bù hǎoyìsi	sorry	不好意思，我不知道。Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.	u25_book_buhaoyisi_buzhidao.mp3
+不好意思	bù hǎoyìsi	sorry (polite)	不好意思，我不知道。Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.	u25_book_buhaoyisi_buzhidao.mp3
 知道	zhīdào	to know	不好意思，我不知道。Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.	u25_book_buhaoyisi_buzhidao.mp3
 没关系	méi guānxi	it doesn't matter	没关系。Méi guānxi. [sound:u25_book_meiguanxi.mp3]	It doesn't matter.	u25_book_meiguanxi.mp3
 等一下	děng yíxià	wait a moment	等一下。Děng yíxià. [sound:u25_book_dengyixia.mp3]	Wait a moment.	u25_book_dengyixia.mp3
@@ -90,3 +90,76 @@ Word	Pinyin	Meaning	ExampleFront	ExampleBack	WordSound
 再	zài	again	对不起，请再说一遍。Duìbuqǐ, qǐng zài shuō yí biàn. [sound:u25_book_duibuqi_zaishuo.mp3]	Sorry, please say it again.	u25_book_duibuqi_zaishuo.mp3
 一下	yíxià	a moment	等一下。Děng yíxià. [sound:u25_book_dengyixia.mp3]	Wait a moment.	u25_book_dengyixia.mp3
 一遍	yí biàn	one time (through)	对不起，请再说一遍。Duìbuqǐ, qǐng zài shuō yí biàn. [sound:u25_book_duibuqi_zaishuo.mp3]	Sorry, please say it again.	u25_book_duibuqi_zaishuo.mp3
+一共	yígòng	altogether	我们一共三个人。Wǒmen yígòng sān gè rén. [sound:l1_yigong.mp3]	We are three people altogether.	l1_yigong.mp3
+一生	yìshēng	a lifetime	他一生很好。Tā yìshēng hěn hǎo. [sound:l1_yisheng.mp3]	His whole life is good.	l1_yisheng.mp3
+上去	shàngqu	to go up (away from here)	她上去了。Tā shàngqu le. [sound:u20_shang4qu4.mp3]	She went up.	u20_shang4qu4.mp3
+上来	shànglái	to come up	请上来。Qǐng shànglái. [sound:u20_shang4lai2.mp3]	Please come up.	u20_shang4lai2.mp3
+下去	xiàqu	to go down (away from here)	他下去了。Tā xiàqu le. [sound:u20_xia4qu4.mp3]	He went down.	u20_xia4qu4.mp3
+下来	xiàlái	to come down	他下来了。Tā xiàlái le. [sound:u20_xia4lai2.mp3]	He came down.	u20_xia4lai2.mp3
+个	gè	general measure word	这个人很好。Zhège rén hěn hǎo. [sound:l1_ge.mp3]	This person is very good.	l1_ge.mp3
+书	shū	book	我看书。Wǒ kàn shū. [sound:l1_shu.mp3]	I read books.	l1_shu.mp3
+人	rén	person	他是好人。Tā shì hǎo rén. [sound:l1_ren.mp3]	He is a good person.	l1_ren.mp3
+什么	shénme	what	这是什么？Zhè shì shénme? [sound:l1_shenme.mp3]	What is this?	l1_shenme.mp3
+你好	nǐ hǎo	hello	你好吗？Nǐ hǎo ma? [sound:u2_ni_hao.mp3]	How are you?	u2_ni_hao.mp3
+再见	zàijiàn	goodbye	再见，谢谢你。Zàijiàn, xièxie nǐ. [sound:u2_zai_jian.mp3]	Goodbye, thank you.	u2_zai_jian.mp3
+出去	chūqu	to go out (away from here)	我出去。Wǒ chūqu. [sound:u20_chu1qu4.mp3]	I'm going out.	u20_chu1qu4.mp3
+出来	chūlái	to come out	他出来了。Tā chūlái le. [sound:u20_chu1lai2.mp3]	He came out.	u20_chu1lai2.mp3
+可乐	kělè	cola	这是可乐。Zhè shì kělè. [sound:l1_kele.mp3]	This is cola.	l1_kele.mp3
+吃饭	chīfàn	to eat a meal	我们吃饭。Wǒmen chīfàn. [sound:l1_chifan.mp3]	We eat a meal.	l1_chifan.mp3
+咖啡	kāfēi	coffee	咖啡很贵。Kāfēi hěn guì. [sound:l1_kafei.mp3]	Coffee is expensive.	l1_kafei.mp3
+哥哥	gēge	older brother	我哥哥很好。Wǒ gēge hěn hǎo. [sound:l1_gege.mp3]	My older brother is very well.	l1_gege.mp3
+喝	hē	to drink	我喝茶。Wǒ hē chá. [sound:l2_he.mp3]	I drink tea.	l2_he.mp3
+喝茶	hē chá	to drink tea	她喝茶。Tā hē chá. [sound:u19_hecha.mp3]	She drinks tea.	u19_hecha.mp3
+回去	huíqu	to go back	他回去了。Tā huíqu le. [sound:u20_hui2qu4.mp3]	He went back.	u20_hui2qu4.mp3
+回来	huílái	to come back	他回来了。Tā huílái le. [sound:u20_hui2lai2.mp3]	He came back.	u20_hui2lai2.mp3
+外婆	wàipó	grandmother, mother's side	这是我外婆。Zhè shì wǒ wàipó. [sound:l1_waipo.mp3]	This is my grandmother.	l1_waipo.mp3
+多少	duōshao	how much	这个多少？Zhège duōshao? [sound:u2_duo_shao.mp3]	How much is this?	u2_duo_shao.mp3
+大	dà	big	这个很大。Zhège hěn dà. [sound:u_13_da.mp3]	This is very big.	u_13_da.mp3
+好	hǎo	good	我很好，谢谢。Wǒ hěn hǎo, xièxie. [sound:u_11_hao.mp3]	I'm very well, thanks.	u_11_hao.mp3
+好吃	hǎochī	tasty	这个很好吃。Zhège hěn hǎochī. [sound:l1_haochi.mp3]	This is very tasty.	l1_haochi.mp3
+妹妹	mèimei	younger sister	我妹妹很忙。Wǒ mèimei hěn máng. [sound:l1_meimei.mp3]	My younger sister is very busy.	l1_meimei.mp3
+姑姑	gūgu	aunt, father's sister	我姑姑很好。Wǒ gūgu hěn hǎo. [sound:l1_gugu.mp3]	My aunt is very well.	l1_gugu.mp3
+婶婶	shěnshen	aunt, wife of father's younger brother	我婶婶很忙。Wǒ shěnshen hěn máng. [sound:l1_shenshen.mp3]	My aunt is very busy.	l1_shenshen.mp3
+对不起	duì bù qǐ	sorry (apology)	对不起，他很忙。Duìbùqǐ, tā hěn máng. [sound:u_10_dui_bu_qi.mp3]	Sorry, he is very busy.	u_10_dui_bu_qi.mp3
+小	xiǎo	small	这个很小。Zhège hěn xiǎo. [sound:u_14_xiao.mp3]	This is very small.	u_14_xiao.mp3
+巧克力	qiǎokèlì	chocolate	巧克力很好吃。Qiǎokèlì hěn hǎochī. [sound:l2_qiaokeli.mp3]	Chocolate is very tasty.	l2_qiaokeli.mp3
+德国	Déguó	Germany	他是德国人。Tā shì Déguó rén. [sound:l2_deguo.mp3]	He is German.	l2_deguo.mp3
+意大利	Yìdàlì	Italy	她是意大利人。Tā shì Yìdàlì rén. [sound:l2_yidali.mp3]	She is Italian.	l2_yidali.mp3
+懂	dǒng	to understand	我懂。Wǒ dǒng. [sound:l1_dong.mp3]	I understand.	l1_dong.mp3
+打开	dǎkāi	to open	请打开书。Qǐng dǎkāi shū. [sound:l1_dakai.mp3]	Please open the book.	l1_dakai.mp3
+新	xīn	new	这个很新。Zhège hěn xīn. [sound:u_15_xin.mp3]	This is very new.	u_15_xin.mp3
+旧	jiù	old	这个很旧。Zhège hěn jiù. [sound:u_16_jiu.mp3]	This is very old.	u_16_jiu.mp3
+早上	zǎoshang	morning	早上好！Zǎoshang hǎo! [sound:u2_zaoshang.mp3]	Good morning!	u2_zaoshang.mp3
+晚上	wǎnshang	evening	晚上好！Wǎnshang hǎo! [sound:u2_wanshang.mp3]	Good evening!	u2_wanshang.mp3
+本	běn	measure word for books	这本书很大。Zhè běn shū hěn dà. [sound:l1_ben.mp3]	This book is very big.	l1_ben.mp3
+来	lái	to come	他们来。Tāmen lái. [sound:l1_lai.mp3]	They are coming.	l1_lai.mp3
+杯	bēi	measure word for cups and glasses	一杯茶。Yì bēi chá. [sound:l1_bei.mp3]	A cup of tea.	l1_bei.mp3
+欢迎	huānyíng	welcome	欢迎你！Huānyíng nǐ! [sound:u2_huanying.mp3]	Welcome!	u2_huanying.mp3
+水	shuǐ	water	这是水。Zhè shì shuǐ. [sound:l1_shui.mp3]	This is water.	l1_shui.mp3
+汉堡包	hànbǎobāo	hamburger	这个汉堡包很大。Zhège hànbǎobāo hěn dà. [sound:l2_hanbaobao.mp3]	This hamburger is very big.	l2_hanbaobao.mp3
+汉语	Hànyǔ	Chinese language	我读汉语课文。Wǒ dú Hànyǔ kèwén. [sound:l1_hanyu.mp3]	I read the Chinese lesson text.	l1_hanyu.mp3
+法国	Fǎguó	France	他是法国人。Tā shì Fǎguó rén. [sound:l1_faguo.mp3]	He is French.	l1_faguo.mp3
+看	kàn	to look at	请看黑板。Qǐng kàn hēibǎn. [sound:u2_kan2.mp3]	Please look at the blackboard.	u2_kan2.mp3
+红茶	hóngchá	black tea	红茶很好。Hóngchá hěn hǎo. [sound:l1_hongcha.mp3]	Black tea is very good.	l1_hongcha.mp3
+绿茶	lǜchá	green tea	这是绿茶。Zhè shì lǜchá. [sound:l1_lvcha.mp3]	This is green tea.	l1_lvcha.mp3
+老师	lǎoshī	teacher	她是老师。Tā shì lǎoshī. [sound:l1_laoshi.mp3]	She is a teacher.	l1_laoshi.mp3
+考试	kǎoshì	exam	这是考试。Zhè shì kǎoshì. [sound:l1_kaoshi.mp3]	This is an exam.	l1_kaoshi.mp3
+茶	chá	tea	这是茶。Zhè shì chá. [sound:l1_cha.mp3]	This is tea.	l1_cha.mp3
+语法	yǔfǎ	grammar	我看语法书。Wǒ kàn yǔfǎ shū. [sound:l1_yufa.mp3]	I read a grammar book.	l1_yufa.mp3
+请	qǐng	please	请你读。Qǐng nǐ dú. [sound:u_08_qing.mp3]	Please read aloud.	u_08_qing.mp3
+读	dú	to read out loud	请大声读。Qǐng dà shēng dú. [sound:u2_du.mp3]	Please read out loud.	u2_du.mp3
+课文	kèwén	lesson text	请看课文。Qǐng kàn kèwén. [sound:l1_kewen.mp3]	Please read the lesson text.	l1_kewen.mp3
+谁	shéi	who	你是谁？Nǐ shì shéi? [sound:u_18_shei.mp3]	Who are you?	u_18_shei.mp3
+谢谢	xièxie	thanks	谢谢你！Xièxie nǐ! [sound:rv_xiexie_ni.mp3]	Thank you!	rv_xiexie_ni.mp3
+贵	guì	expensive	太贵了！Tài guì le! [sound:u2_gui2.mp3]	Too expensive!	u2_gui2.mp3
+起来	qǐlái	to stand up	她起来了。Tā qǐlái le. [sound:u20_qi3lai2.mp3]	She got up.	u20_qi3lai2.mp3
+越南	Yuènán	Vietnam	我是越南人。Wǒ shì Yuènán rén. [sound:l2_yuenan.mp3]	I am Vietnamese.	l2_yuenan.mp3
+辣	là	spicy	这个不辣。Zhège bú là. [sound:u2_la.mp3]	This is not spicy.	u2_la.mp3
+过去	guòqu	to go over	他过去了。Tā guòqu le. [sound:u20_guo4qu4.mp3]	He went over.	u20_guo4qu4.mp3
+过来	guòlái	to come over (towards here)	请过来。Qǐng guòlái. [sound:u20_guo4lai2.mp3]	Please come over.	u20_guo4lai2.mp3
+这个	zhège	this	这个多少钱？Zhège duōshao qián? [sound:u2_zhege.mp3]	How much is this?	u2_zhege.mp3
+进	jìn	to enter	请进。Qǐng jìn. [sound:l2_jin.mp3]	Please come in.	l2_jin.mp3
+进去	jìnqu	to go in	她进去了。Tā jìnqu le. [sound:u20_jin4qu.mp3]	She went in.	u20_jin4qu.mp3
+进来	jìnlái	to come in	她进来。Tā jìnlái. [sound:l2_jinlai.mp3]	She comes in.	l2_jinlai.mp3
+钱	qián	money	我有钱。Wǒ yǒu qián. [sound:u2_qian.mp3]	I have money.	u2_qian.mp3
+黑板	hēibǎn	blackboard	黑板很大。Hēibǎn hěn dà. [sound:u2_heiban.mp3]	The blackboard is very big.	u2_heiban.mp3

@@ -25,7 +25,7 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 晚上好 wǎn shang hǎo	good evening	06-wan-shang-hao.mp3	晚上好，你好吗？ Wǎn shang hǎo, nǐ hǎo ma? [sound:ex_wan_shang_hao_ni_hao_ma.mp3]	Good evening, how are you?
 请 qǐng	please	08-qing.mp3	请你读。 Qǐng nǐ dú. [sound:ex_qing_ni_du.mp3]	Please read aloud.
 不好意思 bù hǎo yì si	excuse me	09-bu-hao-yi-si.mp3	不好意思。 Bù hǎoyìsi. [sound:ex_bu_hao_yi_si.mp3]	Excuse me.
-对不起 duì bù qǐ	sorry	10-dui-bu-qi.mp3	对不起，他很忙。 Duìbùqǐ, tā hěn máng. [sound:ex_dui_bu_qi.mp3]	Sorry, he is very busy.
+对不起 duì bù qǐ	sorry (apology)	10-dui-bu-qi.mp3	对不起，他很忙。 Duìbùqǐ, tā hěn máng. [sound:ex_dui_bu_qi.mp3]	Sorry, he is very busy.
 好 hǎo	good	11-hao.mp3	我很好，谢谢。 Wǒ hěn hǎo, xièxie. [sound:ex_wo_hen_hao_xiexie.mp3]	I'm very well, thank you.
 不好 bù hǎo	bad	12-bu-hao.mp3	他不好。 Tā bù hǎo. [sound:ex_ta_bu_hao.mp3]	He is not well.
 大 dà	big	13-da.mp3	这个很大。 Zhège hěn dà. [sound:ex_zhege_hen_da.mp3]	This is very big.
@@ -67,6 +67,7 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 说 shuō	to speak	u13_shuo.mp3	她说汉语。 Tā shuō Hànyǔ. [sound:u13_shuo.mp3]	She speaks Chinese.
 喝茶 hē chá	to drink tea	u19_hecha.mp3	她喝茶。 Tā hē chá. [sound:u19_hecha.mp3]	She drinks tea.
 看 kàn	to look at	u2_kan2.mp3	请看黑板。 Qǐng kàn hēibǎn. [sound:u2_kan2.mp3]	Please look at the blackboard.
-读 dú	to read	u2_du.mp3	请大声读。 Qǐng dà shēng dú. [sound:u2_du.mp3]	Please read out loud.
-看 kàn	to read	rv_kan_shu.mp3	我看书。 Wǒ kàn shū. [sound:rv_kan_shu.mp3]	I read books.
+读 dú	to read out loud	u2_du.mp3	请大声读。 Qǐng dà shēng dú. [sound:u2_du.mp3]	Please read out loud.
+看 kàn	to read (books)	rv_kan_shu.mp3	我看书。 Wǒ kàn shū. [sound:rv_kan_shu.mp3]	I read books.
 说 shuō	to say	rv_shuo_xiexie.mp3	她说谢谢。 Tā shuō xièxie. [sound:rv_shuo_xiexie.mp3]	She says thank you.
+有 yǒu	to have	rv_you_qian.mp3	我有钱。 Wǒ yǒu qián. [sound:rv_you_qian.mp3]	I have money.

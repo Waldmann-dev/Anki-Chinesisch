@@ -12,13 +12,13 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 你们好 nǐmen hǎo	hello everyone	ni_men_hao.mp3	你们好吗？ Nǐmen hǎo ma? [sound:ex_nimen_hao_ma.mp3]	How are you all?
 欢迎你 huānyíng nǐ	welcome	huan_ying_ni.mp3	欢迎你！ Huānyíng nǐ! [sound:ex_huanying_ni.mp3]	Welcome!
 弟弟 dìdi	younger brother	di_di.mp3	弟弟，你好吗？ Dìdi, nǐ hǎo ma? [sound:ex_didi_ni_hao_ma.mp3]	Younger brother, how are you?
-婆婆 pópo	grandmother	po_po.mp3	我婆婆很好，谢谢。 Wǒ pópo hěn hǎo, xièxie. [sound:ex_wo_popo_hen_hao_xiexie.mp3]	My grandmother is very well, thank you.
+婆婆 pópo	mother-in-law	po_po.mp3	我婆婆很好，谢谢。 Wǒ pópo hěn hǎo, xièxie. [sound:ex_wo_popo_hen_hao_xiexie.mp3]	My mother-in-law is very well, thank you.
 你呢 nǐ ne	and you?	ni_ne.mp3	我很好，你呢？ Wǒ hěn hǎo, nǐ ne? [sound:ex_wo_hen_hao_ni_ne.mp3]	I'm very well, and you?
 你读 nǐ dú	please read aloud	ni_du.mp3	请你读。 Qǐng nǐ dú. [sound:ex_qing_ni_du.mp3]	Please read (aloud).
 很忙 hěn máng	very busy	hen_mang.mp3	我很忙。 Wǒ hěn máng. [sound:ex_wo_hen_mang.mp3]	I am very busy.
 你忙吗 nǐ máng ma	are you busy?	ni_mang_ma.mp3	你忙吗？ Nǐ máng ma? [sound:ex_ni_mang_ma.mp3]	Are you busy?
 我 wǒ	I/me	wo.mp3	我很好。 Wǒ hěn hǎo. [sound:ex_wo_hen_hao.mp3]	I am very well.
-你 nǐ	you (singular)	ni.mp3	你忙吗？ Nǐ máng ma? [sound:ex_ni_mang_ma.mp3]	Are you busy?
+你 nǐ	you (singular)	rv_ni_hao_ma.mp3	我很好，你好吗？ Wǒ hěn hǎo, nǐ hǎo ma? [sound:rv_ni_hao_ma.mp3]	I'm very well, how are you?
 您 nín	you (polite)	nin.mp3	您好吗？ Nín hǎo ma? [sound:ex_nin_hao_ma.mp3]	How are you? (polite)
 他 tā	he	ta.mp3	他很好。 Tā hěn hǎo. [sound:ex_ta_m_hen_hao.mp3]	He is very well.
 她 tā	she	ta.mp3	她很好。 Tā hěn hǎo. [sound:ex_ta_f_hen_hao.mp3]	She is very well.
@@ -34,4 +34,4 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 很好 hěn hǎo	Very good!	hen_hao.mp3	我很好，谢谢。 Wǒ hěn hǎo, xièxie. [sound:ex_wo_hen_hao_xiexie.mp3]	I'm very well, thanks.
 你们读 nǐmen dú	Read aloud!	ni_men_du.mp3	请你们读。 Qǐng nǐmen dú. [sound:ex_qing_nimen_du.mp3]	Please read (aloud), everyone.
 看黑板 kàn hēibǎn	Look at the blackboard.	kan_hei_ban.mp3	请看黑板。 Qǐng kàn hēibǎn. [sound:ex_qing_kan_heiban.mp3]	Please look at the blackboard.
-奶奶 nǎinai	grandma	nai_nai.mp3	奶奶，你好吗？ Nǎinai, nǐ hǎo ma? [sound:ex_nainai_ni_hao_ma.mp3]	Grandma, how are you?
+奶奶 nǎinai	grandmother (father's mother)	nai_nai.mp3	奶奶，你好吗？ Nǎinai, nǐ hǎo ma? [sound:ex_nainai_ni_hao_ma.mp3]	Grandma, how are you?
