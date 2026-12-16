@@ -304,3 +304,114 @@ Gezielte Recherche anhand öffentlich zugänglicher Originalartikel, Abstracts, 
 - Projektquellen: Disis zwei Regelwerke vom 08.12.2026 und Ergänzung 16.12.2026, im Chat bereitgestellt; https://github.com/Waldmann-dev/Anki-Chinesisch/blob/main/README.md. MEMORY.md war unter diesem Namen im Repo-Hauptverzeichnis nicht abrufbar. Die README enthält teils ältere Angaben (z. B. Audio und Klassifikationsfragen); bei Widersprüchen gelten die neueren hier bereitgestellten Kursregeln.
 
 **Leitsatz:** Nicht „Wie heißt dieses Phänomen?“, sondern „Was muss ich hören, verstehen, sagen oder an welcher Stelle verwenden?“ Eine Karte trainiert genau einen dieser Abrufwege.
+
+
+
+---
+
+## 11. Vertiefung: Spaced Repetition und Active Recall (16.12.2026)
+
+Diese Nachrecherche ergänzt die bisherige Evidenzbasis. Die Quellen wurden gezielt nach Versuchsanordnung, Ergebnis und Übertragbarkeit ausgewählt. Original-Volltext bzw. relevante Originalabschnitte wurden bei Karpicke & Roediger (2008), Latimier et al. (2021), der L2-Vokabelübersicht und der Schul-Metaanalyse (2026) eingesehen; weitere Quellen wurden anhand der zugänglichen Abstracts und Ergebnisabschnitte ausgewertet. Einige Verlagsseiten und PubMed-Vollansichten waren gesperrt. Keine systematische Volltextprüfung aller Studien.
+
+### 11.1 Die drei getrennten Funktionen einer Anki-Karte
+
+1. **Active Recall / Retrieval Practice:** Was muss der Lernende ohne sichtbare Lösung selbst aus dem Gedächtnis erzeugen?
+2. **Spaced Repetition / Distributed Practice:** Wann wird genau dieses Ziel erneut geübt?
+3. **Corrective Feedback:** Was sieht oder hört der Lernende anschließend, um einen Fehler zu erkennen und zu korrigieren?
+
+Eine Karte kann perfekt geplant sein und trotzdem wenig nützen, wenn sie die Antwort vorwegnimmt. Umgekehrt ersetzt ein guter Prompt keine späteren Wiederholungen. Die Kombination von Abruf bis zum Erfolg und erneuter Übung in späteren Sitzungen wird als *successive relearning* untersucht.
+
+### 11.2 Active Recall: ausgewählte Originalarbeiten
+
+| Quelle | Design und Befund | Konsequenz für das Deck |
+|---|---|---|
+| Karpicke & Roediger (2008) [R1] | 40 Swahili-Englisch-Wortpaare; vier Lernbedingungen variierten weiteres Lesen und weitere Abrufe nach dem ersten Erfolg. Nach einer Woche lagen die beiden Gruppen mit weiterem Abruf bei ca. 80 %, die beiden ohne bei 36 % bzw. 33 %. | Auch einmal richtig beantwortete Wörter später wieder abrufen. Nicht nur Wortlisten oder aufgedeckte Karten lesen. |
+| Rowland (2014) [R2] | Metaanalyse Abruftraining vs. erneutes Studieren; selbst erzeugte Antworten ergaben im Durchschnitt stärkere Vorteile als Wiedererkennen. | Q&A oder eine echte Lücke; Multiple Choice nicht als Standard für aktive Produktion. Wahrnehmungsaufgaben dürfen bewusst Erkennung prüfen. |
+| Pashler et al. (2005) [R3] | 258 Teilnehmende, Luganda-Englisch-Wortpaare; nach Fehlern förderte die richtige Antwort das spätere Erinnern stärker als bloße Richtig/Falsch-Rückmeldung. | Rückseite liefert die korrekte Lösung, bei Aussprache die korrekte Audioaufnahme. |
+| Yang et al. (2021) [R4] | 222 unabhängige Unterrichtsstudien, 48.478 Lernende; positiver Testeffekt, abhängig u. a. von Feedback, Wiederholungen und Aufgabenformat. | Nicht bloß Laborphänomen; Format muss trotzdem zum Sprachziel passen. |
+| Nakata (2017) [R5] | 98 japanische Lernende, 16 Englisch-Japanisch-Wortpaare; 1, 3, 5 oder 7 Abrufe. Mehr Abrufe steigerten absolute Testwerte, aber ein Abruf war bei Berücksichtigung der Lernzeit am effizientesten. | Nicht jede Karte zwanghaft siebenmal pro Sitzung wiederholen. Auf Zeitkosten achten und spätere Sitzungen nutzen. |
+
+Die Prozentwerte aus R1 sind Ergebnisse eines einzelnen Experiments mit Wortpaaren, keine Prognose für das gesamte Mandarin-Deck. Lesen und Erstlernen bleiben notwendig; der Vorteil betrifft insbesondere den späteren Abruf bereits eingeführter Inhalte.
+
+### 11.3 Spaced Repetition: Abstand und gewünschte Behaltensdauer
+
+| Quelle | Design und Befund | Konsequenz |
+|---|---|---|
+| Cepeda et al. (2006) [R6] | 839 Vergleiche aus 317 Experimenten in 184 Artikeln. Vorteil verteilter verbaler Übung; Abstand und späterer Testzeitpunkt wirken zusammen. | Fällige Karten regelmäßig wiederholen; nicht vor einer Prüfung alles in einer Sitzung pauken. |
+| Cepeda et al. (2008) [R7] | Über 1.350 Teilnehmende; Abstände zwischen Lernsitzungen bis ca. 3,5 Monate. Je länger das spätere Behaltensziel, desto länger tendenziell der optimale absolute Abstand. Bei zu großen Abständen sinkt der Nutzen wieder. | Kein universelles Schema wie 1–3–7–14 Tage für alle Karten. |
+| Bahrick et al. (1993) [R8] | Neunjährige Untersuchung mit nur vier Teilnehmenden, 300 Fremdsprachen-Wortpaaren; 14-, 28- und 56-Tage-Abstände; Prüfung 1–5 Jahre nach Trainingsende. Längere Abstände erschwerten anfänglich das Lernen etwas, begünstigten aber spätere Erinnerung. | Langfristiges Können kann sich anders entwickeln als die Trefferquote unmittelbar nach dem Lernen. Wegen kleiner Stichprobe keine pauschale Empfehlung für 56 Tage. |
+| Kim & Webb (2022) [R9] | 98 Effektgrößen, 48 Experimente, 3.411 Lernende. Mittlerer bis großer Vorteil verteilter Zweitsprachenübungen. Längere Abstände waren bei verzögerten Tests günstiger; gleichmäßige und wachsende Abstände unterschieden sich statistisch nicht zuverlässig. | Adaptive Abstände nutzen, keine Pflicht zu starrer Verdopplung. |
+| Latimier, Peyre & Ramus (2021) [R10] | Metaanalyse von 29 Studien zur Verteilung von Abrufepisoden. Verteiltes gegenüber geballtem Abruftraining: Hedges' g = 0,74. Kein zuverlässiger allgemeiner Vorteil expandierender gegenüber gleichmäßigen Abständen. | Abrufe verteilen, nicht einfach nur das Lesen verteilen. |
+| Rawson & Dunlosky (2011) [R11]; Dunlosky & Rawson (2016) [R12] | Erfolgreiche Abrufe in mehreren Sitzungen verbessern Haltbarkeit. In der Wortpaarstudie 2016 brachte ein höheres anfängliches Abrufkriterium bei späterem wiederholtem Neulernen keinen effizienten Zusatznutzen. | Erst verständlich einführen und erfolgreich abrufen; danach wiederkehrende erfolgreiche Abrufe statt übermäßiger Erstsession. |
+| Schul-Metaanalyse (2026) [R13] | In echten Schulklassen mittlere standardisierte Effekte: Abruftraining g = 0,37, verteiltes Lernen g = 0,20; abhängig von Aufgaben und Vergleichsbedingungen. | Effekte außerhalb des Labors können kleiner sein. Nicht mit festen Prozentverbesserungen für Anki werben. |
+
+Hedges' g bezeichnet standardisierte Mittelwertunterschiede, keine Prozentpunkte. Effektgrößen unterschiedlicher Metaanalysen sind wegen anderer Aufgaben und Vergleichsgruppen nicht unmittelbar vergleichbar und dürfen nicht addiert werden.
+
+### 11.4 Wie das Wissen vernetzt ist: Sprache als Abrufbeziehungen
+
+Die Forschungsübersicht von Rice & Tokowicz (2020) [R14] betrachtet erwachsenes Zweitsprachen-Vokabellernen im Labor. Ihr RHM-RER-Modell beschreibt Beziehungen zwischen Wortformen, Laut- und Schriftmerkmalen sowie Bedeutung. Wiederholung, Abruf und sinnvolle Verknüpfungen tragen zur Stärkung verschiedener Beziehungen bei. Das ist ein theoretisches Modell, keine wörtliche Karte des Gehirns.
+
+Für Mandarin ergibt sich daraus dieses **didaktische** Netz:
+
+- Schriftbild → Bedeutung: lesen und verstehen.
+- Bedeutung / kommunikative Absicht → chinesische Wortform: aktiv formulieren.
+- Lautfolge → Pinyin: hören und Laute/Töne unterscheiden.
+- Pinyin → gesprochene Lautfolge: aussprechen.
+- Satzstruktur → Bedeutung: verstehen, was ein grammatisches Muster ausdrückt.
+- Kommunikative Absicht → Satzstruktur: passendes Muster wählen und verwenden.
+
+Die getrennten Beziehungen können unabhängig voneinander gelernt oder vergessen werden. Eine Karte soll daher eine Beziehung prüfen und nicht zugleich alle Eigenschaften eines Wortes. Beispiele vernetzen die Beziehungen, ohne ein weiteres bewertetes Ziel zu sein. Englisch ist für Anfänger eine nützliche Bedeutungsstütze; langfristig sollen auch chinesische Wörter und Situationen ohne inneres Übersetzen verstanden werden. Das erfordert zusätzlich echte Lese-, Hör- und Sprechpraxis.
+
+### 11.5 Konkrete Active-Recall-Prüfung beim Erstellen
+
+| Kartenziel | Prompt vor dem Aufdecken | Feedback danach | Nicht erlaubt |
+|---|---|---|---|
+| Vokabelverständnis | chinesisches Wort + Pinyin | kurze englische Bedeutung | englische Lösung schon im Beispiel vorn |
+| Vokabelproduktion | englische Bedeutung, ggf. eindeutige Situation | chinesische Form + Pinyin | chinesisches Zielwort schon in der Frage |
+| Hörwahrnehmung | Audio | Pinyin bzw. das eine Zielmerkmal | sichtbarer Dateiname mit Lösung |
+| Aussprache | Pinyin, laut aussprechen | chinesisches Audio | Audio schon abspielen, bevor gesprochen wurde |
+| Grammatikposition | kurze Situation, Zielzeichen mit Pinyin | eine Position / ein Muster | Fachwort oder vollständige Regel abfragen |
+| Grammatikverwendung | konkrete kommunikative Absicht | passende Form oder eine Funktion | bloß Fachnamen auswendig lernen |
+
+Bei Audio und Beispielkasten gelten sämtliche bisherigen Regeln zu Stimme, Pause, Beschriftung, Reihenfolge und bekanntem Wortschatz. Bei Minimalpaaren bleiben die bisherigen strengen Rückseitenregeln bestehen.
+
+Beispiel für einen Spoiler: „What does 吗 (ma), the question particle, do?“ verrät die Funktion. Besser: „You want to ask if someone is busy. What do you add?“ — Rückseite: 吗 (ma). Die Positionskarte fragt separat nach der Position.
+
+### 11.6 Erwünschte Schwierigkeit vs. schlecht formulierte Karten
+
+Abruf soll nicht trivial durch sichtbare Hinweise lösbar sein. Er darf aber nicht wegen mehrdeutiger Formulierung, unbekannter Wörter, mehrerer unabhängiger Fakten oder Fachsprache scheitern. Anspruch entsteht durch das zeitweise Vergessen und eigenständige Erinnern, nicht durch absichtlich komplizierte Fragen.
+
+- Die verbindliche 10-Sekunden-Regel ist ein Redaktionsfilter, kein experimentell bewiesener optimaler Gedächtnisabstand und kein Grund, den Lernenden bei jedem Abruf zu hetzen.
+- Erst verstehen, dann aus dem Gedächtnis abrufen. Bei einem Fehler Lösung ansehen und kurz korrigieren; kein langes erfolgloses Raten.
+- Wenn ein Lernziel regelmäßig falsch beantwortet wird: Ursache identifizieren (fehlendes Vorwissen, Verwechslung, falsches Audio, unklarer Prompt, Überladung oder zu großer Abstand). Bei 20 Begegnungen mit 0 % zwingende Kartenprüfung.
+- Kurze Antworten sollen nicht durch Mehrdeutigkeit erkauft werden. Lieber einen nötigen Kontexthinweis als eine erratbare oder offene Frage.
+- Die Antwort darf als Feedback ein Beispiel enthalten, aber Erfolg/Misserfolg bezieht sich nur auf das eine definierte Lernziel.
+
+### 11.7 FSRS und Bewertung
+
+Die Forschungsbefunde zu Spacing belegen das allgemeine Prinzip, nicht automatisch die Überlegenheit eines bestimmten Anki-Algorithmus oder einer konkreten Konfiguration. FSRS modelliert laut offizieller Anki-Dokumentation Schwierigkeit, Gedächtnisstabilität und momentane Abrufwahrscheinlichkeit; das sind Modellgrößen, keine direkt gemessenen neuronalen Zustände [R15].
+
+Bewertungsregel: **Again** bei falsch oder nicht erinnert; **Hard** bei richtiger, aber mühsamer Antwort; **Good** bei normalem erfolgreichem Abruf; **Easy** bei sehr leichtem Abruf. Wer vergessen hat, sollte nicht Hard drücken, da FSRS dies als Erfolg interpretiert.
+
+Die gewünschte Behaltensrate von 90 % ist ein praktischer Startwert und keine universell optimale Einstellung. Höhere Werte können die Lernlast deutlich steigern. Einstellungen anhand der tatsächlichen Reviewhistorie, der verfügbaren Zeit und der Zielsetzung prüfen. Keine Parameter, Fälligkeiten, Lernschritte oder Kartenpositionen durch dieses Dokument ändern.
+
+### 11.8 Literatur dieser Vertiefung
+
+- [R1] Karpicke, J. D. & Roediger, H. L. (2008). The Critical Importance of Retrieval for Learning. Science 319, 966–968. https://doi.org/10.1126/science.1152408 (Original-PDF eingesehen, insbesondere Ergebnisgrafik und Versuchsdesign.)
+- [R2] Rowland, C. A. (2014). The effect of testing versus restudy on retention: a meta-analytic review of the testing effect. https://pubmed.ncbi.nlm.nih.gov/25150680/
+- [R3] Pashler, H. et al. (2005). When does feedback facilitate learning of words? https://pubmed.ncbi.nlm.nih.gov/15641900/
+- [R4] Yang, C. et al. (2021). Testing (quizzing) boosts classroom learning: A systematic and meta-analytic review. https://pubmed.ncbi.nlm.nih.gov/33683913/
+- [R5] Nakata, T. (2017). Does repeated practice make perfect? The effects of within-session repeated retrieval on second language vocabulary learning. https://doi.org/10.1017/S0272263116000280
+- [R6] Cepeda, N. J. et al. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. https://doi.org/10.1037/0033-2909.132.3.354 (entspricht F4).
+- [R7] Cepeda, N. J. et al. (2008). Spacing effects in learning: A temporal ridgeline of optimal retention. https://doi.org/10.1111/j.1467-9280.2008.02209.x
+- [R8] Bahrick, H. P. et al. (1993). Maintenance of Foreign Language Vocabulary and the Spacing Effect. https://doi.org/10.1111/j.1467-9280.1993.tb00571.x
+- [R9] Kim, S. K. & Webb, S. (2022). The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis. https://doi.org/10.1111/lang.12479 (entspricht F5).
+- [R10] Latimier, A., Peyre, H. & Ramus, F. (2021). A Meta-Analytic Review of the Benefit of Spacing out Retrieval Practice Episodes on Retention. https://doi.org/10.1007/s10648-020-09572-8
+- [R11] Rawson, K. A. & Dunlosky, J. (2011). Optimizing schedules of retrieval practice for durable and efficient learning: how much is enough? https://pubmed.ncbi.nlm.nih.gov/21707204/
+- [R12] Dunlosky, J. & Rawson, K. A. (2016). Effects of successive relearning on recall: Does relearning override the effects of initial learning criterion? https://pubmed.ncbi.nlm.nih.gov/27027887/
+- [R13] A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms (2026). https://doi.org/10.1007/s10648-026-10225-5
+- [R14] Rice, C. A. & Tokowicz, N. (2020). A Review of Laboratory Studies of Adult Second Language Vocabulary Training. https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/review-of-laboratory-studies-of-adult-second-language-vocabulary-training/18F0A5D1FFC829CE05931B2EEE83124A
+- [R15] Anki Manual / FAQ (Softwaredokumentation, keine empirische Studie): https://docs.ankiweb.net/deck-options.html#fsrs und https://faqs.ankiweb.net/what-spaced-repetition-algorithm.html
+- Ergänzende Übersichtsarbeit: Carpenter, S. K., Pan, S. C. & Butler, A. C. (2022). The science of effective learning with spacing and retrieval practice. https://doi.org/10.1038/s44159-022-00089-1
+
+**Kernaussage für Autoren:** Die Karte definiert, *was* aktiv abgerufen wird; der Scheduler entscheidet, *wann*. Das eigentliche Sprachlernziel entscheidet, *ob* die Karte überhaupt erstellt werden sollte.
