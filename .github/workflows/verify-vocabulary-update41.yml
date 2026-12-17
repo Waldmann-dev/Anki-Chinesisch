@@ -1,0 +1,29 @@
+name: Build and verify vocabulary-only update
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-vocabulary-update41.yml'
+      - 'scripts/build_vocabulary_update41.py'
+      - 'scripts/test_vocabulary_update41.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build targeted update with original IDs
+        run: python3 scripts/build_vocabulary_update41.py
+      - name: Install pinned Anki core
+        run: python3 -m pip install --quiet anki==25.9.2
+      - name: Exercise actual Anki importer
+        run: python3 scripts/test_vocabulary_update41.py
+      - name: Publish narrow update only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Anki-Chinesisch-vocabulary-update41.apkg audits/2026-12-17-vocabulary-update41-report.json
+          git commit -m "Publish targeted vocabulary update after real Anki importer tests"
+          git push origin HEAD:main
