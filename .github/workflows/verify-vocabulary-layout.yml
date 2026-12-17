@@ -1,0 +1,39 @@
+name: Publish verified bilingual vocabulary layout
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-vocabulary-layout.yml'
+      - 'scripts/refresh_vocabulary_layout.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and refresh all bilingual vocabulary cards
+        run: python3 scripts/refresh_vocabulary_layout.py
+      - name: Publish only verified package
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, shutil
+          r=json.loads(pathlib.Path("audits/2026-12-17-vocabulary-layout-report.json").read_text())
+          assert r["bilingual_cards_checked_and_refreshed"]==382
+          assert r["complete_word_pairs"]==191 and r["card_count"]==1235
+          assert r["all_note_and_card_ids_unchanged"] and r["all_cards_scheduling_and_media_unchanged"]
+          shutil.copyfile("Anki-Chinesisch-update40.apkg","Anki-Chinesisch.apkg")
+          p=pathlib.Path("README.md")
+          s=p.read_text()
+          s=s.replace("## Anki Package (.apkg) – One File, Everything Included\n", """## Anki Package (.apkg) – One File, Everything Included
+
+          > **Update 40 – bilingual vocabulary layout (17 Dec 2026):** All 382 existing translation cards (191 matched pairs) were checked and refreshed. Chinese side = characters, Pinyin, one Chinese example with Pinyin, labeled Chinese audio. English side = meaning and the same example in English. On each card the opposite-language answer is hidden until reveal. The two existing note types are refreshed in place; no IDs, deck positions, schedules or media changed. Reading-only, handwriting, grammar and phonetics content is unchanged. See [verified layout audit](audits/2026-12-17-vocabulary-layout-report.json). Back up your collection; import the APKG in recent Anki with note updates enabled and note-type updates enabled (choose Always for note types if the old layout remains; this can overwrite customized templates). Leave learning progress import off. Do not bulk-import TSVs as new notes.
+          """)
+          p.write_text(s)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Anki-Chinesisch.apkg Anki-Chinesisch-update40.apkg audits/2026-12-17-vocabulary-layout-report.json README.md
+          git commit -m "Publish verified bilingual vocabulary layout update 40"
+          git push origin HEAD:main
