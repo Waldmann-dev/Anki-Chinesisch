@@ -1,0 +1,708 @@
+{
+  "base_commit": "48d5b9639bd94773a9a106bfc8881a53ba2d80d2",
+  "edits": [
+    {
+      "path": "Chinese Grammar/10. Measure Words/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say 'three books' in Chinese?",
+        "Number + measure word + noun.",
+        "三本书 Sān běn shū (three books)<div class=\"sndrow\">[sound:l1_san_ben_shu.mp3]</div>"
+      ],
+      "after": [
+        "When you count books, where does the measure word go?",
+        "Number + measure word + noun.",
+        "三本书 Sān běn shū (three books)<div class=\"sndrow\">[sound:l1_san_ben_shu.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/10. Measure Words/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Why do you need a measure word when you count?",
+        "You cannot count a Chinese noun on its own — a measure word must stand between the number and the noun.",
+        "三本书 Sān běn shū (three books)<div class=\"sndrow\">[sound:l1_san_ben_shu.mp3]</div>"
+      ],
+      "after": [
+        "Why is there a measure word when you count books?",
+        "It connects the number to the noun.",
+        "三本书 Sān běn shū (three books)<div class=\"sndrow\">[sound:l1_san_ben_shu.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/10. Measure Words/cards.tsv",
+      "line": 8,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "When do you use 两 (liǎng)?",
+        "Before a measure word: 两个人 two people.",
+        "两本书 Liǎng běn shū (two books)<div class=\"sndrow\">[sound:l1_liang_ben_shu.mp3]</div>"
+      ],
+      "after": [
+        "When do you use 两 (liǎng) to mean two?",
+        "Usually before a measure word.",
+        "两本书 Liǎng běn shū (two books)<div class=\"sndrow\">[sound:l1_liang_ben_shu.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/10. Measure Words/cards.tsv",
+      "line": 9,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 二 (èr) and 两 (liǎng)?",
+        "二 is for counting and inside numbers; 两 goes before a measure word.",
+        "二 èr · 十二 shí'èr · 两本书 Liǎng běn shū (two books)<div class=\"sndrow\">[sound:rv_er_shier.mp3] [sound:l1_liang_ben_shu.mp3]</div>"
+      ],
+      "after": [
+        "When counting things, how do 二 (èr) and 两 (liǎng) differ?",
+        "二: counting numbers. 两: before measure words.",
+        "二 èr · 十二 shí'èr · 两本书 Liǎng běn shū (two books)<div class=\"sndrow\">[sound:rv_er_shier.mp3] [sound:l1_liang_ben_shu.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/11. Yes-No Questions with Ma/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Does the word order change with 吗 (ma)?",
+        "No – it stays the same.",
+        "他忙。→ 他忙吗？ Tā máng. → Tā máng ma? (He is busy. → Is he busy?)<div class=\"sndrow\">[sound:rv_ta_mang_ta_mang_ma.mp3]</div>"
+      ],
+      "after": [
+        "What happens to the statement's word order when you add 吗 (ma)?",
+        "It stays the same.",
+        "他忙。→ 他忙吗？ Tā máng. → Tā máng ma? (He is busy. → Is he busy?)<div class=\"sndrow\">[sound:rv_ta_mang_ta_mang_ma.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/11. Yes-No Questions with Ma/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you answer a 吗 (ma) question?",
+        "With 'yes' or 'no' — often just the short form: 不是.",
+        "他忙吗？ — 不是。 Tā máng ma? — Bú shì. (Is he busy? — No.)<div class=\"sndrow\">[sound:l1_ta_mang_ma.mp3] [sound:rv_bu_shi.mp3]</div>"
+      ],
+      "after": [
+        "Someone asks 他忙吗 (tā máng ma). What part do you repeat to answer?",
+        "The adjective, positive or negative.",
+        "他忙吗？ Tā máng ma? (Is he busy?)<br>不忙。 Bù máng. (Not busy.)<div class=\"sndrow\">[sound:l1_ta_mang_ma.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/11. Yes-No Questions with Ma/cards.tsv",
+      "line": 6,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you ask if something is OK or not, using 可以 (kěyǐ)?",
+        "Say 可以, then 不, then 可以 again: 可以不可以.",
+        "我可以不可以进来？ Wǒ kěyǐ bù kěyǐ jìnlái? (May I come in or not?)<div class=\"sndrow\">[sound:u19_keyi_bu_keyi.mp3]</div>"
+      ],
+      "after": [
+        "How do you build a question using 可以 (kěyǐ) and its negative?",
+        "可以 (kěyǐ) + 不 (bù) + 可以 (kěyǐ).",
+        "我可以不可以进来？ Wǒ kěyǐ bù kěyǐ jìnlái? (May I come in or not?)<div class=\"sndrow\">[sound:u19_keyi_bu_keyi.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/11. Yes-No Questions with Ma/cards.tsv",
+      "line": 7,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Does a 可以不可以 question take 吗 (ma)?",
+        "No.",
+        "我可以不可以进来？ Wǒ kěyǐ bù kěyǐ jìnlái? (May I come in or not?)<div class=\"sndrow\">[sound:u19_keyi_bu_keyi.mp3]</div>"
+      ],
+      "after": [
+        "How do you end a 可以不可以 (kěyǐ bù kěyǐ) question?",
+        "Without 吗 (ma).",
+        "我可以不可以进来？ Wǒ kěyǐ bù kěyǐ jìnlái? (May I come in or not?)<div class=\"sndrow\">[sound:u19_keyi_bu_keyi.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/07. Negation Bu/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where does 不 (bù) stand in a sentence?",
+        "Usually directly before the predicate (verb or adjective).",
+        "我不好 Wǒ bù hǎo (I am not fine) [sound:rv_bu.mp3] [sound:rv_wo_bu_hao.mp3]"
+      ],
+      "after": [
+        "Where does 不 (bù) go when negating an action or state?",
+        "Before the verb or adjective.",
+        "我不好 Wǒ bù hǎo (I am not fine) [sound:rv_bu.mp3] [sound:rv_wo_bu_hao.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/07. Negation Bu/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What happens when 不 (bù) comes before a 4th-tone syllable?",
+        "不 (bù) is pronounced bú (2nd tone) before a 4th-tone syllable.",
+        "不是 bù shì, pronounced bú shì (is not) — 她不是老师 Tā bú shì lǎoshī (She is not a teacher)<div class=\"sndrow\">[sound:rv_bu_shi.mp3] [sound:rv_ta_bu_shi_laoshi.mp3]</div>"
+      ],
+      "after": [
+        "What happens when 不 (bù) comes before a 4th-tone syllable?",
+        "It is pronounced bú (2nd tone).",
+        "不是 bù shì, pronounced bú shì (is not) — 她不是老师 Tā bú shì lǎoshī (She is not a teacher)<div class=\"sndrow\">[sound:rv_bu_shi.mp3] [sound:rv_ta_bu_shi_laoshi.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/07. Negation Bu/cards.tsv",
+      "line": 4,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is 不 (bù) used for?",
+        "不 (bù) makes a statement negative — it says 'not'.",
+        "我不喝茶。 Wǒ bù hē chá. (I do not drink tea)<div class=\"sndrow\">[sound:u14_wo_bu_he_cha.mp3]</div>"
+      ],
+      "after": [
+        "What is 不 (bù) used for?",
+        "It makes a statement negative: 'not'.",
+        "我不喝茶。 Wǒ bù hē chá. (I do not drink tea)<div class=\"sndrow\">[sound:u14_wo_bu_he_cha.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/07. Negation Bu/cards.tsv",
+      "line": 8,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where does 有 (yǒu) stand in a sentence?",
+        "After the subject, before the noun: Subject + 有 (yǒu) + noun.",
+        "我有茶。 Wǒ yǒu chá. (I have tea.)<div class=\"sndrow\">[sound:rv_wo_you_cha.mp3]</div>"
+      ],
+      "after": [
+        "Where does 有 (yǒu) stand in a sentence?",
+        "Subject + 有 (yǒu) + noun.",
+        "我有茶。 Wǒ yǒu chá. (I have tea.)<div class=\"sndrow\">[sound:rv_wo_you_cha.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/07. Negation Bu/cards.tsv",
+      "line": 11,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 没 (méi) and 不 (bù)?",
+        "没 (méi) negates 有 (yǒu); 不 (bù) negates everything else.",
+        "我没有茶。 Wǒ méiyǒu chá. (I have no tea.)<br>我不忙。 Wǒ bù máng. (I am not busy.)<div class=\"sndrow\">[sound:rv_meiyou_bu_ex.mp3]</div>"
+      ],
+      "after": [
+        "How do 没 (méi) and 不 (bù) differ for 有 (yǒu) and a present state?",
+        "没 negates 有; 不 negates a state.",
+        "我没有茶。 Wǒ méiyǒu chá. (I have no tea.)<br>我不忙。 Wǒ bù máng. (I am not busy.)<div class=\"sndrow\">[sound:rv_meiyou_bu_ex.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/04. The Adverb Hen/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where does 很 (hěn) stand in a sentence?",
+        "Before the adjective predicate: Subject + 很 (hěn) + adjective.",
+        "你好吗？Nǐ hǎo ma? (How are you?) — 我很好 Wǒ hěn hǎo (I am fine) [sound:rv_hen.mp3] [sound:rv_wo_hen_hao.mp3]"
+      ],
+      "after": [
+        "Where does 很 (hěn) go in a simple description?",
+        "Subject + 很 (hěn) + adjective.",
+        "你好吗？Nǐ hǎo ma? (How are you?) — 我很好 Wǒ hěn hǎo (I am fine) [sound:rv_hen.mp3] [sound:rv_wo_hen_hao.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/04. The Adverb Hen/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 很 (hěn) do in 我们很好 (Wǒmen hěn hǎo)?",
+        "It just completes the sentence.",
+        "我们很好 Wǒmen hěn hǎo (We are fine) [sound:rv_hen.mp3] [sound:rv_wo_men_hen_hao.mp3]"
+      ],
+      "after": [
+        "What does 很 (hěn) often mean in 我们很好 (wǒmen hěn hǎo)?",
+        "It need not mean 'very'.",
+        "我们很好 Wǒmen hěn hǎo (We are fine) [sound:rv_hen.mp3] [sound:rv_wo_men_hen_hao.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/04. The Adverb Hen/cards.tsv",
+      "line": 4,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "When is 很 (hěn) translated as 'very'?",
+        "When it is stressed to strengthen the statement: 'very', 'quite' or 'awfully'.",
+        "很好 Hěn hǎo (Very good) [sound:rv_hen_hao.mp3]"
+      ],
+      "after": [
+        "When does 很 (hěn) emphasize a description?",
+        "When stressed, it can mean 'very'.",
+        "很好 Hěn hǎo (Very good) [sound:rv_hen_hao.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/04. The Adverb Hen/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What happens if you leave out 很 (hěn)?",
+        "The statement sounds comparative — as if you were setting yourself apart: 'I am fine (unlike you)'.",
+        "我很好。 Wǒ hěn hǎo. (I am fine)<div class=\"sndrow\">[sound:u14_wo_hen_hao.mp3]</div>"
+      ],
+      "after": [
+        "What can a bare adjective imply in a simple statement without 很 (hěn)?",
+        "A contrast or comparison.",
+        "我很好。 Wǒ hěn hǎo. (I am fine)<div class=\"sndrow\">[sound:u14_wo_hen_hao.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/04. The Adverb Hen/cards.tsv",
+      "line": 6,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is 很 (hěn) used for?",
+        "很 (hěn) links a subject and an adjective into a normal statement.",
+        "我很好。 Wǒ hěn hǎo. (I am fine)<div class=\"sndrow\">[sound:u14_wo_hen_hao.mp3]</div>"
+      ],
+      "after": [
+        "What is 很 (hěn) used for?",
+        "It helps form a neutral description.",
+        "我很好。 Wǒ hěn hǎo. (I am fine)<div class=\"sndrow\">[sound:u14_wo_hen_hao.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/06. Copula Shi/cards.tsv",
+      "line": 4,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Can you say 我是忙 (wǒ shì máng) for 'I am busy'?",
+        "No — an adjective stands alone, usually with 很 (hěn).",
+        "我很忙 Wǒ hěn máng (I am busy) [sound:rv_mang.mp3] [sound:rv_wo_hen_mang.mp3]"
+      ],
+      "after": [
+        "How do you describe someone as busy instead of using 是 (shì)?",
+        "Subject + 很 (hěn) + adjective.",
+        "我很忙 Wǒ hěn máng (I am busy) [sound:rv_mang.mp3] [sound:rv_wo_hen_mang.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/06. Copula Shi/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "When do you use 是 (shì)?",
+        "It joins two nouns: A 是 (shì) B.",
+        "A: 你是谁？ Nǐ shì shéi? (Who are you?)<br>B: 我是学生。 Wǒ shì xuésheng. (I am a student.)<div class=\"sndrow\">[sound:wo_shi_xuesheng.mp3]</div>"
+      ],
+      "after": [
+        "When do you use 是 (shì) to describe who someone is?",
+        "To identify or classify someone.",
+        "A: 你是谁？ Nǐ shì shéi? (Who are you?)<br>B: 我是学生。 Wǒ shì xuésheng. (I am a student.)<div class=\"sndrow\">[sound:wo_shi_xuesheng.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/06. Copula Shi/cards.tsv",
+      "line": 6,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 是 (shì) mean in a sentence?",
+        "是 (shì) works like English 'to be': it says that A is B.",
+        "她是陈老师。 Tā shì Chén lǎoshī. (She is Teacher Chen.)<div class=\"sndrow\">[sound:rv_ta_shi_chen_laoshi.mp3]</div>"
+      ],
+      "after": [
+        "What does 是 (shì) mean in a sentence?",
+        "It identifies what or who someone is.",
+        "她是陈老师。 Tā shì Chén lǎoshī. (She is Teacher Chen.)<div class=\"sndrow\">[sound:rv_ta_shi_chen_laoshi.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/08. Sentence Particle Le/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say 'so good!' or 'really great!' in Chinese?",
+        "太 (tài) + word + 了 (le).",
+        "太好了！ Tài hǎo le! (Great!)<div class=\"sndrow\">[sound:l1_tai_hao_le.mp3]</div>"
+      ],
+      "after": [
+        "How do you build a strong exclamation with 太 (tài)?",
+        "太 (tài) + adjective + 了 (le).",
+        "太好了！ Tài hǎo le! (Great!)<div class=\"sndrow\">[sound:l1_tai_hao_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/08. Sentence Particle Le/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 了 (le) at the end of a sentence say about an action?",
+        "It is done, or it has just become true.",
+        "他来了。 Tā lái le. (He has come.)<div class=\"sndrow\">[sound:l1_ta_lai_le.mp3]</div>"
+      ],
+      "after": [
+        "What does sentence-final 了 (le) often signal?",
+        "A new or changed situation.",
+        "他来了。 Tā lái le. (He has come.)<div class=\"sndrow\">[sound:l1_ta_lai_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/08. Sentence Particle Le/cards.tsv",
+      "line": 4,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 了 (le) at the end NOT tell you?",
+        "When it happened – it works for past, present and future.",
+        "他来了。 Tā lái le. (He has come.)<div class=\"sndrow\">[sound:l1_ta_lai_le.mp3]</div>"
+      ],
+      "after": [
+        "What does sentence-final 了 (le) tell you about the time by itself?",
+        "It does not specify a tense.",
+        "他来了。 Tā lái le. (He has come.)<div class=\"sndrow\">[sound:l1_ta_lai_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/08. Sentence Particle Le/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 太 (tài) … 了 (le) mean?",
+        "It means 'so …!' or 'really …!' — much stronger than a plain statement.",
+        "太好了！ Tài hǎo le! (Great!)<div class=\"sndrow\">[sound:l1_tai_hao_le.mp3]</div>"
+      ],
+      "after": [
+        "What does 太 (tài) … 了 (le) mean?",
+        "So …! / Really …!",
+        "太好了！ Tài hǎo le! (Great!)<div class=\"sndrow\">[sound:l1_tai_hao_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/08. Sentence Particle Le/cards.tsv",
+      "line": 6,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where does 了 (le) stand in a sentence?",
+        "At the very end of the sentence, after the whole statement: statement + 了 (le).",
+        "他来了。 Tā lái le. (He has come.)<div class=\"sndrow\">[sound:l1_ta_lai_le.mp3]</div>"
+      ],
+      "after": [
+        "Where does 了 (le) stand in a sentence?",
+        "Statement + 了 (le).",
+        "他来了。 Tā lái le. (He has come.)<div class=\"sndrow\">[sound:l1_ta_lai_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/09. Ba Sentences/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How is a sentence with 把 (bǎ) built?",
+        "把 (bǎ) + the thing + verb. 请把书打开 (qǐng bǎ shū dǎkāi)。 = 'Please open the book.'",
+        "请把书打开。 Qǐng bǎ shū dǎkāi. (Please open the book.)<div class=\"sndrow\">[sound:l1_qing_ba_shu_dakai.mp3]</div>"
+      ],
+      "after": [
+        "How do you arrange a sentence with 把 (bǎ) when acting on a specific thing?",
+        "Subject + 把 (bǎ) + thing + action with detail.",
+        "请把书打开。 Qǐng bǎ shū dǎkāi. (Please open the book.)<div class=\"sndrow\">[sound:l1_qing_ba_shu_dakai.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/09. Ba Sentences/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "In a 把 (bǎ) sentence, can the verb stand alone, like 开 (kāi)?",
+        "No — the verb needs something after it: 打开 (dǎkāi), not 开 (kāi) alone.",
+        "请把书打开。 Qǐng bǎ shū dǎkāi. (Please open the book.)<div class=\"sndrow\">[sound:l1_qing_ba_shu_dakai.mp3]</div>"
+      ],
+      "after": [
+        "What kind of action normally follows 把 (bǎ) and the thing?",
+        "An action with a result or other detail.",
+        "请把书打开。 Qǐng bǎ shū dǎkāi. (Please open the book.)<div class=\"sndrow\">[sound:l1_qing_ba_shu_dakai.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/20. L2 Grammar/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where does 第 (dì) go?",
+        "Before the number: 第 (dì) + number + noun.",
+        "第一个 dì yī gè (the first one) [sound:rv_di_yi_ge.mp3]"
+      ],
+      "after": [
+        "Where does 第 (dì) go to make an ordinal number?",
+        "Before the number.",
+        "第一个 dì yī gè (the first one) [sound:rv_di_yi_ge.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/20. L2 Grammar/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 第 (dì) mean?",
+        "It turns a number into 'the first, the second …'.",
+        "第一 dì-yī (first) [sound:rv_di_yi.mp3]"
+      ],
+      "after": [
+        "What does 第 (dì) mean?",
+        "It turns a number into a position in order.",
+        "第一 dì-yī (first) [sound:rv_di_yi.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/20. L2 Grammar/cards.tsv",
+      "line": 7,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 一遍 (yí biàn) mean after a verb?",
+        "Do it once more.",
+        "再读一遍。 Zài dú yí biàn. (Read it once more.) [sound:rv_zai_du_yi_bian.mp3]"
+      ],
+      "after": [
+        "What does 一遍 (yí biàn) mean after an action?",
+        "Once through.",
+        "再读一遍。 Zài dú yí biàn. (Read it once more.) [sound:rv_zai_du_yi_bian.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/20. L2 Grammar/cards.tsv",
+      "line": 8,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where does 要 (yào) go when you want something?",
+        "Before the noun: 要 (yào) + noun.",
+        "我要一杯水。 Wǒ yào yì bēi shuǐ. (I want a glass of water.) [sound:rv_wo_yao_yi_bei_shui.mp3]"
+      ],
+      "after": [
+        "Where does 要 (yào) go when you want something?",
+        "要 (yào) + noun.",
+        "我要一杯水。 Wǒ yào yì bēi shuǐ. (I want a glass of water.) [sound:rv_wo_yao_yi_bei_shui.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/17. Coming and Going/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What do you put right after the main verb?",
+        "A direction word, then 来 (lái) or 去 (qù).",
+        "in/out: 进 (jìn), 出 (chū) · up/down: 上 (shàng), 下 (xià) · back/past/up: 回 (huí), 过 (guò), 起 (qǐ) — 进来 (jìnlái) 'come in', 出去 (chūqu) 'go out' — 他进来了。 Tā jìnlái le. (He came in.)<div class=\"sndrow\">[sound:u20_g_jinlai.mp3]</div>"
+      ],
+      "after": [
+        "When you combine a direction such as 进 (jìn) with 来 (lái), which comes first?",
+        "Direction + 来 (lái) / 去 (qù).",
+        "他进来了。 Tā jìnlái le. (He came in.)<div class=\"sndrow\">[sound:u20_g_jinlai.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/17. Coming and Going/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "A friend walks down the stairs toward you, another one walks down away from you. Which one takes 来 (lái), which one 去 (qù)?",
+        "来 (lái) when the movement comes toward the speaker, 去 (qù) when it moves away from the speaker.",
+        "她下来了。他下去了。 Tā xiàlái le. (She came down, toward me.) · Tā xiàqu le. (He went down, away from me.)<div class=\"sndrow\">[sound:u20_g_xialai.mp3]</div>"
+      ],
+      "after": [
+        "How do 来 (lái) and 去 (qù) show the direction of movement?",
+        "来: toward here. 去: away from here.",
+        "她下来了。 Tā xiàlái le. (She came down, toward me.)<br>他下去了。 Tā xiàqu le. (He went down, away from me.)<div class=\"sndrow\">[sound:u20_g_xialai.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/19. Zai – To Be There/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where does 在 (zài) go when it means 'to be there'?",
+        "After the subject, with nothing after it: Subject + 在 (zài) (+ 吗).",
+        "你爸爸在吗？ Nǐ bàba zài ma? (Is your dad there?) [sound:rv_baba_zai_ma.mp3]"
+      ],
+      "after": [
+        "Where does 在 (zài) go when you say someone is there?",
+        "Subject + 在 (zài).",
+        "你爸爸在吗？ Nǐ bàba zài ma? (Is your dad there?) [sound:rv_baba_zai_ma.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/19. Zai – To Be There/cards.tsv",
+      "line": 8,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you ask where something is?",
+        "Subject + 在哪儿？: 陈老师在哪儿？(Where is teacher Chen?)",
+        "陈老师在哪儿？ Chén lǎoshī zài nǎr? (Where is teacher Chen?) [sound:rv_chen_laoshi_zai_nar.mp3]"
+      ],
+      "after": [
+        "What is the pattern for asking where someone is?",
+        "Subject + 在哪儿 (zài nǎr)?",
+        "陈老师在哪儿？ Chén lǎoshī zài nǎr? (Where is teacher Chen?) [sound:rv_chen_laoshi_zai_nar.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/19. Zai – To Be There/cards.tsv",
+      "line": 9,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 哪儿 (nǎr) mean?",
+        "'Where' – a general place question word, usually with 在 (zài).",
+        "书在哪儿？ Shū zài nǎr? (Where is the book?) [sound:rv_shu_zai_nar.mp3]"
+      ],
+      "after": [
+        "What does 哪儿 (nǎr) mean?",
+        "Where.",
+        "书在哪儿？ Shū zài nǎr? (Where is the book?) [sound:rv_shu_zai_nar.mp3]"
+      ]
+    }
+  ]
+}
