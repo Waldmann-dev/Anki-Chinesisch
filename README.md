@@ -64,3 +64,7 @@ In Anki: copy all MP3s **flat** into `collection.media` (subfolders don't matter
 1. Create folder `<Parent>/NN. Title/` (NN = 00, 01, 02, ...)
 2. Add `cards.tsv` in the same format
 3. Keep numbering lesson-wise, always `NN. Title`
+
+## Card authoring rules and Agent Skill
+
+The language-independent authoring skill, research and MCP server have moved to **[ANKI-language-MCP](https://github.com/Waldmann-dev/ANKI-language-MCP)**. For this deck, use the [universal rules](https://github.com/Waldmann-dev/ANKI-language-MCP/blob/main/LANGUAGE_LEARNING_RULES.md) together with the [original Mandarin course profile](https://github.com/Waldmann-dev/ANKI-language-MCP/blob/main/profiles/mandarin-original-skill.md) and [full original rulebook](https://github.com/Waldmann-dev/ANKI-language-MCP/blob/main/research/MANDARIN_ORIGINAL_RULEBOOK.md). Existing card data, audio, note IDs and deck structure are unchanged.
