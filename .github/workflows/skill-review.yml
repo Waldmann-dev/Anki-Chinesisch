@@ -1,0 +1,40 @@
+name: Build and verify ID-preserving Anki review package
+on:
+  push:
+    branches: [skill-review-id-safe]
+    paths:
+      - 'skill-review/revision-plan.json'
+      - 'skill-review/source-note-index.json'
+      - 'skill-review/build_package.py'
+      - '.github/workflows/skill-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build and validate copy
+        run: python skill-review/build_package.py
+      - name: Upload verified package and ID report
+        uses: actions/upload-artifact@v4
+        with:
+          name: Anki-Chinesisch-update39-skill-review
+          path: |
+            Anki-Chinesisch-update39-skill-review.apkg
+            skill-review/build-report.json
+            skill-review/reviewed-notes.tsv
+      - name: Commit verified output to review branch only
+        if: github.ref == 'refs/heads/skill-review-id-safe'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Anki-Chinesisch-update39-skill-review.apkg skill-review/build-report.json skill-review/reviewed-notes.tsv
+          if ! git diff --cached --quiet; then
+            git commit -m "Build verified skill-review APKG with all original IDs"
+            git push origin HEAD:skill-review-id-safe
+          fi
