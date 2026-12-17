@@ -1,0 +1,632 @@
+{
+  "base_commit": "3c90d1ac29f464831f451966a368c10b46d6b92c",
+  "edits": [
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What do you add to 我 (wǒ) to say 'we'?",
+        "Add the plural suffix 们 (men) to the singular pronoun.",
+        "我们 wǒmen (we) — 我们是学生 Wǒmen shì xuésheng (We are students)<div class=\"sndrow\">[sound:rv_wo_men.mp3] [sound:rv_wo_men_shi_xue_sheng.mp3]</div>"
+      ],
+      "after": [
+        "What do you add to 我 (wǒ) to say 'we'?",
+        "Add 们 (men).",
+        "我们 wǒmen (we) — 我们是学生 Wǒmen shì xuésheng (We are students)<div class=\"sndrow\">[sound:rv_wo_men.mp3] [sound:rv_wo_men_shi_xue_sheng.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What happens to 我 (wǒ), 你 (nǐ) or 他 (tā) when you talk about more than one person?",
+        "Plural: add 们 (men).",
+        "<table><tr><th>Singular</th><th>Plural</th></tr><tr><td>我 wǒ (I)</td><td>我们 wǒmen (we)</td></tr><tr><td>你 nǐ (you)</td><td>你们 nǐmen (you, plural)</td></tr><tr><td>您 nín (you, polite)</td><td>您们 nínmen (you, polite plural)</td></tr><tr><td>他 tā (he)</td><td>他们 tāmen (they)</td></tr><tr><td>她 tā (she)</td><td>她们 tāmen (they)</td></tr><tr><td>它 tā (it)</td><td>它们 tāmen (they)</td></tr></table><br>他们 tāmen (they) — 他们是老师 Tāmen shì lǎoshī (They are teachers)<div class=\"sndrow\">[sound:rv_ta_men.mp3] [sound:rv_ta_men_shi_lao_shi.mp3] [sound:pronouns_table.mp3]</div>"
+      ],
+      "after": [
+        "What do you add to a pronoun to make it plural?",
+        "Add 们 (men).",
+        "他们是老师。 Tāmen shì lǎoshī. (They are teachers.)<div class=\"sndrow\">[sound:rv_ta_men_shi_lao_shi.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say 'it' when you talk about an animal or a thing?",
+        "它 (tā) – for animals and things, not for people.",
+        "它 tā (it) — 它是我的狗 Tā shì wǒ de gǒu (It is my dog)<div class=\"sndrow\">[sound:rv_ta.mp3] [sound:rv_ta_shi_wo_de_gou.mp3]</div>"
+      ],
+      "after": [
+        "How do you write 'it' for an animal or thing?",
+        "它 (tā).",
+        "它 tā (it) — 它是我的狗 Tā shì wǒ de gǒu (It is my dog)<div class=\"sndrow\">[sound:rv_ta.mp3] [sound:rv_ta_shi_wo_de_gou.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 6,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say 'my', 'your' or 'his'?",
+        "Pronoun + 的 (de): 我的 (wǒ de) my, 你的 (nǐ de) your, 他的 (tā de) his.",
+        "我的书 Wǒ de shū (my book)<div class=\"sndrow\">[sound:wo_de_shu.mp3]</div>"
+      ],
+      "after": [
+        "Where does 的 (de) go when you say something belongs to someone?",
+        "Pronoun + 的 (de) + noun.",
+        "我的书 Wǒ de shū (my book)<div class=\"sndrow\">[sound:wo_de_shu.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 7,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What do you add to a word like 老师 (lǎoshī) when there are many of them?",
+        "Add 们 (men) to the word: 学生们 (xuéshengmen), 老师们 (lǎoshīmen).",
+        "老师们来了。 Lǎoshīmen lái le. (The teachers have come.)<div class=\"sndrow\">[sound:lao_shi_men_lai_le.mp3]</div>"
+      ],
+      "after": [
+        "How can you refer to a group of teachers using 老师 (lǎoshī)?",
+        "Add 们 (men).",
+        "老师们来了。 Lǎoshīmen lái le. (The teachers have come.)<div class=\"sndrow\">[sound:lao_shi_men_lai_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 8,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 您 (nín) and 你 (nǐ)?",
+        "您 is polite — for older people, teachers and guests; 你 is normal — for friends and people your own age.",
+        "A: 老师，您好！ Lǎoshī, nín hǎo! (Hello, teacher!)<br>B: 你好！ Nǐ hǎo! (Hello!)<div class=\"sndrow\">[sound:lao_shi_nin_hao.mp3]</div>"
+      ],
+      "after": [
+        "What is the difference between 您 (nín) and 你 (nǐ)?",
+        "您 is respectful; 你 is ordinary.",
+        "A: 老师，您好！ Lǎoshī, nín hǎo! (Hello, teacher!)<br>B: 你好！ Nǐ hǎo! (Hello!)<div class=\"sndrow\">[sound:lao_shi_nin_hao.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 10,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 们 (men) do to a word?",
+        "It makes a word for people plural: 我们 (wǒmen), 老师们 (lǎoshīmen).",
+        "他们是老师。 Tāmen shì lǎoshī. (They are teachers.)<div class=\"sndrow\">[sound:rv_ta_men_shi_lao_shi.mp3]</div>"
+      ],
+      "after": [
+        "What does 们 (men) do to a word?",
+        "It marks a group of people.",
+        "他们是老师。 Tāmen shì lǎoshī. (They are teachers.)<div class=\"sndrow\">[sound:rv_ta_men_shi_lao_shi.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/02. Personal Pronouns/cards.tsv",
+      "line": 11,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Does 们 (men) work for things?",
+        "No — only for people.",
+        "老师们来了。 Lǎoshīmen lái le. (The teachers have come.)<div class=\"sndrow\">[sound:lao_shi_men_lai_le.mp3]</div>"
+      ],
+      "after": [
+        "With ordinary nouns, what kind of group can 们 (men) mark?",
+        "A group of people.",
+        "老师们来了。 Lǎoshīmen lái le. (The teachers have come.)<div class=\"sndrow\">[sound:lao_shi_men_lai_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/05. Demonstratives Zhe Na/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How is 这 (zhè) used?",
+        "这 zhè = this – to point at something.",
+        "这是我妈妈 Zhè shì wǒ māma (This is my mother) [sound:rv_zhe_shi_wo_mama.mp3]"
+      ],
+      "after": [
+        "How is 这 (zhè) used?",
+        "To point to something nearby: this.",
+        "这是我妈妈 Zhè shì wǒ māma (This is my mother) [sound:rv_zhe_shi_wo_mama.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/05. Demonstratives Zhe Na/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How is 那 (nà) used?",
+        "那 nà = that – to point at something.",
+        "那是我爸爸 Nà shì wǒ bàba (That is my father) [sound:rv_na_shi_wo_baba.mp3]"
+      ],
+      "after": [
+        "How is 那 (nà) used?",
+        "To point to something farther away: that.",
+        "那是我爸爸 Nà shì wǒ bàba (That is my father) [sound:rv_na_shi_wo_baba.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/05. Demonstratives Zhe Na/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say 'this book' or 'that cup'?",
+        "这 (zhè) / 那 (nà) + measure word + noun.",
+        "这本书 Zhè běn shū (this book) [sound:zhe_ben_shu.mp3]<br>那杯茶 Nà bēi chá (that cup of tea) [sound:na_bei_cha.mp3]"
+      ],
+      "after": [
+        "What is the pattern for 'this/that' with a counted thing?",
+        "这 (zhè) / 那 (nà) + measure word + noun.",
+        "这本书 Zhè běn shū (this book) [sound:zhe_ben_shu.mp3]<br>那杯茶 Nà bēi chá (that cup of tea) [sound:na_bei_cha.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/05. Demonstratives Zhe Na/cards.tsv",
+      "line": 6,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What do you need between 这 (zhè) and a noun like 书 (shū)?",
+        "A measure word: 这本书 (zhè běn shū) – not 这书 (zhè shū).",
+        "这本书 Zhè běn shū (this book)<div class=\"sndrow\">[sound:zhe_ben_shu.mp3]</div>"
+      ],
+      "after": [
+        "What usually goes between 这 (zhè) and 书 (shū) in 'this book'?",
+        "A measure word.",
+        "这本书 Zhè běn shū (this book)<div class=\"sndrow\">[sound:zhe_ben_shu.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/05. Demonstratives Zhe Na/cards.tsv",
+      "line": 7,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 这 (zhè) and 那 (nà)?",
+        "这 is near you; 那 is farther away.",
+        "这本书是我的。 那本书是他的。 Zhè běn shū shì wǒ de. Nà běn shū shì tā de. (This book is mine. That book is his.)<div class=\"sndrow\">[sound:rv_zhe_na_ben_shu.mp3]</div>"
+      ],
+      "after": [
+        "What is the difference between 这 (zhè) and 那 (nà)?",
+        "这: nearby. 那: farther away.",
+        "这本书是我的。 Zhè běn shū shì wǒ de. (This book is mine.)<br>那本书是他的。 Nà běn shū shì tā de. (That book is his.)<div class=\"sndrow\">[sound:rv_zhe_na_ben_shu.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say someone may NOT do something?",
+        "Put 不 before the modal verb: subject + 不 (bù) + modal verb + verb.",
+        "她不可以喝茶。 Tā bù kěyǐ hē chá. (She may not drink tea.)<div class=\"sndrow\">[sound:l2_ta_bu_keyi_he_cha.mp3]</div>"
+      ],
+      "after": [
+        "Where does 不 (bù) go when someone is not allowed to do something?",
+        "Before 可以 (kěyǐ).",
+        "她不可以喝茶。 Tā bù kěyǐ hē chá. (She may not drink tea.)<div class=\"sndrow\">[sound:l2_ta_bu_keyi_he_cha.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 4,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you ask for permission to do something?",
+        "Subject + 可以 (kěyǐ) + verb + 吗 (ma).",
+        "可以进来吗？ Kěyǐ jìnlái ma? (May I come in?)<div class=\"sndrow\">[sound:l2_keyi_jinlai_ma.mp3]</div>"
+      ],
+      "after": [
+        "How do you build a question asking for permission?",
+        "可以 (kěyǐ) + verb + 吗 (ma).",
+        "可以进来吗？ Kěyǐ jìnlái ma? (May I come in?)<div class=\"sndrow\">[sound:l2_keyi_jinlai_ma.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say what someone can, wants or must do?",
+        "Put a modal verb before the main verb: subject + modal verb + verb.",
+        "我们可以进来。 Wǒmen kěyǐ jìnlái. (We may come in.)<div class=\"sndrow\">[sound:l2_women_keyi_jinlai.mp3]</div>"
+      ],
+      "after": [
+        "Where does a word such as 可以 (kěyǐ) go before an action?",
+        "Before the main verb.",
+        "我们可以进来。 Wǒmen kěyǐ jìnlái. (We may come in.)<div class=\"sndrow\">[sound:l2_women_keyi_jinlai.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 7,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 能 (néng) and 会 (huì)?",
+        "能 means you are able to; 会 means you learned how.",
+        "我能说中文。 Wǒ néng shuō Zhōngwén. (I am able to speak Chinese.)<br>我会说中文。 Wǒ huì shuō Zhōngwén. (I learned how to speak Chinese.)<div class=\"sndrow\">[sound:rv_neng_hui_ex.mp3]</div>"
+      ],
+      "after": [
+        "How do 能 (néng) and 会 (huì) differ when talking about ability?",
+        "能: able to. 会: learned how.",
+        "我能说中文。 Wǒ néng shuō Zhōngwén. (I am able to speak Chinese.)<br>我会说中文。 Wǒ huì shuō Zhōngwén. (I learned how to speak Chinese.)<div class=\"sndrow\">[sound:rv_neng_hui_ex.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 8,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 会 (huì) and 可以 (kěyǐ)?",
+        "会 means you learned how; 可以 means you are allowed to.",
+        "我会说中文。 Wǒ huì shuō Zhōngwén. (I learned how to speak Chinese.) · 我可以进来吗? Wǒ kěyǐ jìnlái ma? (May I come in?)<div class=\"sndrow\">[sound:rv_hui_keyi_ex.mp3]</div>"
+      ],
+      "after": [
+        "How do 会 (huì) and 可以 (kěyǐ) differ for learned skills and permission?",
+        "会: learned how. 可以: allowed to.",
+        "我会说中文。 Wǒ huì shuō Zhōngwén. (I learned how to speak Chinese.) · 我可以进来吗? Wǒ kěyǐ jìnlái ma? (May I come in?)<div class=\"sndrow\">[sound:rv_hui_keyi_ex.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 9,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 能 (néng) and 可以 (kěyǐ)?",
+        "能 means you are able to; 可以 means you are allowed to.",
+        "我能说中文。 Wǒ néng shuō Zhōngwén. (I am able to speak Chinese.) · 我可以进来吗? Wǒ kěyǐ jìnlái ma? (May I come in?)<div class=\"sndrow\">[sound:rv_neng_keyi_ex.mp3]</div>"
+      ],
+      "after": [
+        "How do 能 (néng) and 可以 (kěyǐ) differ in these basic uses?",
+        "能: able to. 可以: allowed to.",
+        "我能说中文。 Wǒ néng shuō Zhōngwén. (I am able to speak Chinese.) · 我可以进来吗? Wǒ kěyǐ jìnlái ma? (May I come in?)<div class=\"sndrow\">[sound:rv_neng_keyi_ex.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 10,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 可以 (kěyǐ) and 可能 (kěnéng)?",
+        "可以 means you are allowed to; 可能 means possibly, maybe.",
+        "我可以进来吗? Wǒ kěyǐ jìnlái ma? (May I come in?) · 他可能很忙。 Tā kěnéng hěn máng. (He is possibly very busy.)<div class=\"sndrow\">[sound:rv_keyi_keneng_ex.mp3]</div>"
+      ],
+      "after": [
+        "How do 可以 (kěyǐ) and 可能 (kěnéng) differ for permission and possibility?",
+        "可以: allowed to. 可能: possibly.",
+        "我可以进来吗? Wǒ kěyǐ jìnlái ma? (May I come in?) · 他可能很忙。 Tā kěnéng hěn máng. (He is possibly very busy.)<div class=\"sndrow\">[sound:rv_keyi_keneng_ex.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 14,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 会 (huì) and 可能 (kěnéng)?",
+        "会 means you learned how; 可能 means possibly, maybe.",
+        "我会说中文。 Wǒ huì shuō Zhōngwén. (I learned how to speak Chinese.)<br>他可能很忙。 Tā kěnéng hěn máng. (He is possibly very busy.)<div class=\"sndrow\">[sound:rv_hui_keneng_ex.mp3]</div>"
+      ],
+      "after": [
+        "How do 会 (huì) and 可能 (kěnéng) differ for learned skills and possibility?",
+        "会: learned how. 可能: possibly.",
+        "我会说中文。 Wǒ huì shuō Zhōngwén. (I learned how to speak Chinese.)<br>他可能很忙。 Tā kěnéng hěn máng. (He is possibly very busy.)<div class=\"sndrow\">[sound:rv_hui_keneng_ex.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/13. Modal Verbs/cards.tsv",
+      "line": 15,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the difference between 能 (néng) and 可能 (kěnéng)?",
+        "能 means you are able to; 可能 means possibly, maybe.",
+        "我能说中文。 Wǒ néng shuō Zhōngwén. (I am able to speak Chinese.)<br>他可能很忙。 Tā kěnéng hěn máng. (He is possibly very busy.)<div class=\"sndrow\">[sound:rv_neng_keneng_ex.mp3]</div>"
+      ],
+      "after": [
+        "How do 能 (néng) and 可能 (kěnéng) differ for ability and possibility?",
+        "能: able to. 可能: possibly.",
+        "我能说中文。 Wǒ néng shuō Zhōngwén. (I am able to speak Chinese.)<br>他可能很忙。 Tā kěnéng hěn máng. (He is possibly very busy.)<div class=\"sndrow\">[sound:rv_neng_keneng_ex.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/14. Requests with Qing/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the person after 请 (qǐng) for 请 (qǐng)?",
+        "The object of 请 (qǐng) — the one being asked.",
+        "请你们读一读。 Qǐng nǐmen dú yi dú. (Please read it once.)<div class=\"sndrow\">[sound:l2_qing_nimen_du_yi_du.mp3]</div>"
+      ],
+      "after": [
+        "In a request with 请 (qǐng), who is being asked?",
+        "The person after 请 (qǐng).",
+        "请你们读一读。 Qǐng nǐmen dú yi dú. (Please read it once.)<div class=\"sndrow\">[sound:l2_qing_nimen_du_yi_du.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/14. Requests with Qing/cards.tsv",
+      "line": 6,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Where is the subject in a 请 (qǐng) sentence?",
+        "Usually left out.",
+        "请你们进来。 Qǐng nǐmen jìnlái. (Please come in.)<div class=\"sndrow\">[sound:rv_qing_nimen_jinlai.mp3]</div>"
+      ],
+      "after": [
+        "In a direct request with 请 (qǐng), what happens to the person making the request?",
+        "Usually left out.",
+        "请你们进来。 Qǐng nǐmen jìnlái. (Please come in.)<div class=\"sndrow\">[sound:rv_qing_nimen_jinlai.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/14. Requests with Qing/cards.tsv",
+      "line": 7,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What is the person after 请 (qǐng) for the second verb?",
+        "The subject of the second verb — the one who does it.",
+        "请你们读一读。 Qǐng nǐmen dú yi dú. (Please read it once.)<div class=\"sndrow\">[sound:l2_qing_nimen_du_yi_du.mp3]</div>"
+      ],
+      "after": [
+        "In a request with 请 (qǐng), who performs the requested action?",
+        "The person after 请 (qǐng).",
+        "请你们读一读。 Qǐng nǐmen dú yi dú. (Please read it once.)<div class=\"sndrow\">[sound:l2_qing_nimen_du_yi_du.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/15. Questions with Question Words/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you ask a question with a question word like 什么 (shénme) or 谁 (shéi)?",
+        "The question word stands exactly where the answer will stand.",
+        "他是谁？ Tā shì shéi? (Who is he?)<div class=\"sndrow\">[sound:l2_ta_shi_shei.mp3]</div>"
+      ],
+      "after": [
+        "Where does 谁 (shéi) go when you ask who someone is?",
+        "In the place of the missing information.",
+        "他是谁？ Tā shì shéi? (Who is he?)<div class=\"sndrow\">[sound:l2_ta_shi_shei.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/15. Questions with Question Words/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "When do you use 吗 (ma), and when do you use a word like 什么 (shénme) or 谁 (shéi)?",
+        "A 吗 (ma) question gets a yes-or-no answer; a question word asks for information.",
+        "你喝什么？ Nǐ hē shénme? (What are you drinking?)<div class=\"sndrow\">[sound:l2_ni_he_shenme.mp3]</div>"
+      ],
+      "after": [
+        "How do 吗 (ma) questions differ from questions using 什么 (shénme)?",
+        "Yes/no answer vs. specific information.",
+        "你喝什么？ Nǐ hē shénme? (What are you drinking?)<div class=\"sndrow\">[sound:l2_ni_he_shenme.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/15. Questions with Question Words/cards.tsv",
+      "line": 4,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What do words like 什么 (shénme) and 谁 (shéi) do in a sentence?",
+        "They ask for one piece of information: 什么 (shénme) what, 谁 (shéi) who.",
+        "A: 这是什么？ Zhè shì shénme? (What is this?)<br>B: 这是茶。 Zhè shì chá. (This is tea.)<div class=\"sndrow\">[sound:l2_zhe_shi_shenme.mp3]</div>"
+      ],
+      "after": [
+        "What do you ask for with 什么 (shénme)?",
+        "What something is or what someone does.",
+        "A: 这是什么？ Zhè shì shénme? (What is this?)<br>B: 这是茶。 Zhè shì chá. (This is tea.)<div class=\"sndrow\">[sound:l2_zhe_shi_shenme.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/18. Verbs with Fixed Nouns/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "Why can't you say just 上 (shàng) for 'class starts' or just 下 (xià) for 'class is over'?",
+        "Some verbs always carry one fixed noun with them.",
+        "上课。下课。 Shàngkè. Xiàkè. (Class starts. Class is over.)<div class=\"sndrow\">[sound:u21_g_shangke.mp3]</div>"
+      ],
+      "after": [
+        "What noun completes 上 (shàng) and 下 (xià) when talking about class?",
+        "课 (kè).",
+        "上课。 Shàngkè. (Class starts.)<br>下课。 Xiàkè. (Class is over.)<div class=\"sndrow\">[sound:u21_g_shangke.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/18. Verbs with Fixed Nouns/cards.tsv",
+      "line": 4,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "With 上课 (shàngkè), where does 了 (le) go – inside the word or after it?",
+        "After the whole unit: 上课了 (shàngkè le).",
+        "上课了！下课了！ Shàngkè le! Xiàkè le! (Class is starting! Class is over!)<div class=\"sndrow\">[sound:u21_g_le.mp3]</div>"
+      ],
+      "after": [
+        "Where does sentence-final 了 (le) go in 上课 (shàngkè)?",
+        "After the whole expression.",
+        "上课了！下课了！ Shàngkè le! Xiàkè le! (Class is starting! Class is over!)<div class=\"sndrow\">[sound:u21_g_le.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/12. Requests with Lai/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What does 来 (lái) mean in a request?",
+        "In a request, 来 (lái) means 'bring me …'.",
+        "来一杯水。 Lái yì bēi shuǐ. (A glass of water, please.)<div class=\"sndrow\">[sound:l1_lai_yi_bei_shui.mp3]</div>"
+      ],
+      "after": [
+        "What does 来 (lái) mean in a request?",
+        "Bring me …",
+        "来一杯水。 Lái yì bēi shuǐ. (A glass of water, please.)<div class=\"sndrow\">[sound:l1_lai_yi_bei_shui.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/16. Doing Something Briefly/cards.tsv",
+      "line": 2,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "How do you say 'read a little' with 读 (dú)?",
+        "Say the verb twice with 一 (yi) in the middle: 读一读 (dú yi dú).",
+        "请你读一读。 Qǐng nǐ dú yi dú. (Please read a little.)<div class=\"sndrow\">[sound:u19_qing_du.mp3]</div>"
+      ],
+      "after": [
+        "How do you build the pattern for 'read a little' with 读 (dú)?",
+        "Verb + 一 (yi) + verb.",
+        "请你读一读。 Qǐng nǐ dú yi dú. (Please read a little.)<div class=\"sndrow\">[sound:u19_qing_du.mp3]</div>"
+      ]
+    },
+    {
+      "path": "Chinese Grammar/16. Doing Something Briefly/cards.tsv",
+      "line": 3,
+      "header": [
+        "Question",
+        "Answer",
+        "Example"
+      ],
+      "before": [
+        "What changes when you say 看一看 (kàn yi kàn) instead of 看 (kàn)?",
+        "You do it just a little, just briefly — softer and friendlier.",
+        "你看一看。 Nǐ kàn yi kàn. (Have a quick look.)<div class=\"sndrow\">[sound:u19_kan_yi_kan.mp3]</div>"
+      ],
+      "after": [
+        "What changes when you say 看一看 (kàn yi kàn) instead of 看 (kàn)?",
+        "It makes the action brief or softer.",
+        "你看一看。 Nǐ kàn yi kàn. (Have a quick look.)<div class=\"sndrow\">[sound:u19_kan_yi_kan.mp3]</div>"
+      ]
+    }
+  ]
+}
