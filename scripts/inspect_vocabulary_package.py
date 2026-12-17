@@ -19,6 +19,15 @@ with tempfile.TemporaryDirectory() as tmp, ZipFile(root/'Anki-Chinesisch.apkg') 
             continue
         model=models[mid]
         print('GROUP',json.dumps({'mid':mid,'deck':name,'ord':ord_,'count':len(rows),'fields':[f['name'] for f in model['flds']],'samples':[{'id':r['id'],'fields':r['flds'].split('\x1f')} for r in rows[:2]]},ensure_ascii=False))
+    # Detailed direction fields, with visibility into shared models.
+    for (mid,did,ord_),rows in d.items():
+        name=decks[did]['name']
+        if mid in ('7401800522787','1794593555001'):
+            print('USAGE',name,mid,len(rows))
+        if not (name.endswith('Chinese to English') or name.endswith('English to Chinese')):
+            continue
+        for r in rows:
+            print('CARD',json.dumps([name,r['id'],*r['flds'].split('\x1f')],ensure_ascii=False))
     for mid in sorted({k[0] for k in d if decks[k[1]]['name'].startswith('Chinese Vocabulary')}):
         model=models[mid]
         print('MODEL',json.dumps({'mid':mid,'name':model['name'],'fields':model['flds'],'templates':model['tmpls'],'css':model['css']},ensure_ascii=False))
