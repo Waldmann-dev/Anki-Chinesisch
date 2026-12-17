@@ -1,0 +1,35 @@
+{
+  "source_blob": "db91cfc5dea1acc8b78ab2438fe1c7160af612fc",
+  "output_blob": "5226197b230d9ca057ff6d406ee3684d10eaec6c",
+  "notes": 382,
+  "cards": 382,
+  "omitted_unrelated_notes": 853,
+  "media_files": 186,
+  "original_note_guid_card_deck_ids_and_fields_preserved": true,
+  "sqlite_integrity": "ok",
+  "anki_core_version": "25.9.2",
+  "tested_import_if_newer": {
+    "new": 0,
+    "updated": 382,
+    "duplicate": 0,
+    "conflicting": 0,
+    "missing_notetype": 0,
+    "missing_deck": 0,
+    "empty_first_field": 0,
+    "found": 382,
+    "original_ids_and_learning_progress_preserved": true,
+    "unrelated_fields_unchanged": true
+  },
+  "tested_import_always": {
+    "new": 0,
+    "updated": 382,
+    "duplicate": 0,
+    "conflicting": 0,
+    "missing_notetype": 0,
+    "missing_deck": 0,
+    "empty_first_field": 0,
+    "found": 382,
+    "original_ids_and_learning_progress_preserved": true,
+    "unrelated_fields_unchanged": true
+  }
+}
