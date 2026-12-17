@@ -1,0 +1,37 @@
+name: Publish verified vocabulary update 42
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-vocabulary-update42.yml'
+      - 'scripts/build_vocabulary_update42.py'
+      - 'scripts/test_vocabulary_update42.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_vocabulary_update42.py
+      - run: python3 -m pip install --quiet anki==25.9.2
+      - run: python3 scripts/test_vocabulary_update42.py
+      - name: Publish only verified updates
+        run: |
+          cp Anki-Chinesisch-update42.apkg Anki-Chinesisch.apkg
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("README.md")
+          s=p.read_text()
+          s=s.replace("## Anki Package (.apkg) – One File, Everything Included\n", """## Anki Package (.apkg) – One File, Everything Included
+
+          > **Update 42 – existing vocabulary only:** [Small update package (382 existing notes)](Anki-Chinesisch-vocabulary-update42.apkg). No new note/card IDs, no scheduling changes; the audio is an unlabelled play button on the Chinese side. Chinese and English example sentences stay on their respective sides. The Anki 25.9.2 core importer was tested on a disposable update-39 collection, with no additional cards and retained progress; see [test report](audits/2026-12-17-vocabulary-update42-report.json). Back up before import. If your local note types or IDs differ or AnkiMobile skips the update, do not delete/recreate cards; use the desktop update options or export the actual deck for diagnosis.
+          """)
+          p.write_text(s)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Anki-Chinesisch.apkg Anki-Chinesisch-update42.apkg Anki-Chinesisch-vocabulary-update42.apkg audits/2026-12-17-vocabulary-update42-report.json README.md
+          git commit -m "Publish tested update 42 with existing IDs and audio icon only"
+          git push origin HEAD:main
