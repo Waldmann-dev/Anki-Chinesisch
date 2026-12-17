@@ -14,6 +14,8 @@ The quiz loads all `cards.tsv` live from this repo. Cards with audio show a 🔊
 
 ## Anki Package (.apkg) – One File, Everything Included
 
+> **Update 40 – bilingual vocabulary layout (17 Dec 2026):** All 382 existing translation cards (191 matched pairs) were checked and refreshed. Chinese side = characters, Pinyin, one Chinese example with Pinyin, labeled Chinese audio. English side = meaning and the same example in English. On each card the opposite-language answer is hidden until reveal. The two existing note types are refreshed in place; no IDs, deck positions, schedules or media changed. Reading-only, handwriting, grammar and phonetics content is unchanged. See [verified layout audit](audits/2026-12-17-vocabulary-layout-report.json). Back up your collection; import the APKG in recent Anki with note updates enabled and note-type updates enabled (choose Always for note types if the old layout remains; this can overwrite customized templates). Leave learning progress import off. Do not bulk-import TSVs as new notes.
+
 > **17 Dec 2026 source revision:** 123 existing card rows were refined in 32 source files without adding, removing or reordering rows. The [ID-preserving package updater](scripts/patch_practical_cards.py) uses the original published APKG and records exact matches and skipped rows; the verified package updates 107 existing notes; 16 source revisions could not be matched safely and were skipped. All existing note/card IDs, GUIDs, card scheduling and media were retained. Do not bulk-import TSVs as new notes.
 
 Download **[Anki-Chinesisch.apkg](Anki-Chinesisch.apkg)** (1235 cards, audio + images included), double-click / import in Anki – cards + audio + images come in together, no separate file copying needed.
