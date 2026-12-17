@@ -1,5 +1,7 @@
 # Anki - Chinese
 
+> **Handbook: [How Learning Works](https://github.com/Waldmann-dev/ANKI-language-MCP/blob/main/HOW_LEARNING_WORKS.md)** — the science of understanding, active recall, spaced repetition, automaticity and transfer, with practical learning and flashcard examples.
+
 Anki deck for learning Chinese, in English (for English learners).
 
 ## Live Quiz (Website)
