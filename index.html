@@ -278,6 +278,10 @@ function parseTSV(text, path){
       cards.push({ deck: path, type: "qa", q: get(0), a: get(1), ws: get(2), exf: get(3), exb: get(4), ex: get(4) });
     } else if (header[0] === "Question"){
       cards.push({ deck: path, type: "qa", q: get(0), a: get(1), ex: get(2) });
+    } else if (header[0] === "Word" && header.includes("ExampleFront") && path.endsWith("Reading (Characters only)")){
+      const m = stripSoundTags(get(3)).match(/^([\u3400-\u9fff，。？！、；：…]+)\s*(.+)$/);
+      if (!m) throw new Error("Missing Chinese reading example: " + get(0));
+      cards.push({ deck: path, type: "reading", zh: get(0), pinyin: get(1), en: get(2), exZh: m[1], exPy: m[2], exEn: get(4), ws: get(5), exampleSounds: soundFiles(get(3)) });
     } else if (header[0] === "Chinese"){
       cards.push({ deck: path, type: "vocab", zh: get(0), pinyin: get(1), en: get(2), exZh: get(3), exPy: get(4), exEn: get(5) });
     }
@@ -552,8 +556,17 @@ function showCard(){
     }
   } else {
     $("qFront").className = "front big"; $("qFront").textContent = card.zh;
-    $("qHint").classList.remove("hidden");
-    $("qHint").textContent = "What is the Pinyin and the English meaning?";
+    if (card.type === "reading"){
+      $("qHint").classList.add("hidden");
+      if (!isDash(card.exZh)) {
+        const line = el("div", "exline");
+        line.appendChild(el("div", "exline-zh", card.exZh));
+        $("qFrontExample").appendChild(line);
+      }
+    } else {
+      $("qHint").classList.remove("hidden");
+      $("qHint").textContent = "What is the Pinyin and the English meaning?";
+    }
   }
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
@@ -590,10 +603,14 @@ function reveal(){
     }
   } else {
     const p = el("div", "pinyin", card.pinyin); $("qAnswer").appendChild(p);
+    if (card.type === "reading") {
+      const files = [...new Set([card.ws, ...(card.exampleSounds || [])].filter(Boolean))];
+      if (files.length) appendUnifiedAudio($("qAnswer"), files);
+    }
     $("qAnswer").appendChild(el("div", "eng", card.en));
     if (!isDash(card.exZh) || !isDash(card.exPy) || !isDash(card.exEn)){
       const line = el("div", "exline");
-      if (!isDash(card.exZh)) line.appendChild(el("div", "exline-zh", card.exZh));
+      if (card.type !== "reading" && !isDash(card.exZh)) line.appendChild(el("div", "exline-zh", card.exZh));
       if (!isDash(card.exPy)) line.appendChild(el("div", "exline-py", card.exPy));
       if (!isDash(card.exEn)) line.appendChild(el("div", "exline-en", card.exEn));
       $("qExample").appendChild(line);

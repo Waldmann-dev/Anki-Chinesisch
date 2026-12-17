@@ -1,0 +1,47 @@
+name: Build and verify reading update 43
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-reading-update43.yml'
+      - 'scripts/build_reading_update43.py'
+      - 'scripts/test_reading_update43.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_reading_update43.py
+      - run: python3 -m pip install --quiet anki==25.9.2
+      - run: python3 scripts/test_reading_update43.py
+      - name: Verify website script syntax
+        run: |
+          python3 - <<'PY'
+          import re,pathlib
+          p=pathlib.Path("index.html").read_text()
+          pathlib.Path("/tmp/anki-quiz.js").write_text("\n".join(re.findall(r"<script>(.*?)</script>",p,re.S)))
+          PY
+          node --check /tmp/anki-quiz.js
+      - name: Publish new structure with existing IDs
+        run: |
+          cp Anki-Chinesisch-update43.apkg Anki-Chinesisch.apkg
+          python3 - <<'PY'
+          from pathlib import Path
+          import json
+          r=json.loads(Path("audits/2026-12-17-reading-update43-report.json").read_text())
+          p=Path("README.md")
+          s=p.read_text()
+          s=s.replace("## Anki Package (.apkg) – One File, Everything Included\n", """## Anki Package (.apkg) – One File, Everything Included
+
+          > **Update 43 – Reading:** Lesson 1 now has a Reading (Characters only) subdeck containing 12 cards from Basic; Basic Reading retains 161. No new note or card IDs. All 173 reading cards show only Chinese characters and one Chinese example before reveal; Pinyin, audio (play button only), English meaning, and the example translation appear afterward. [Reading-only update](Anki-Chinesisch-reading-update43.apkg) and [test report with exact move search](audits/2026-12-17-reading-update43-report.json). Existing cards may not move automatically on APKG import; use the verified card-ID search and Change Deck in Anki instead. Do not delete/recreate cards.
+          """)
+          p.write_text(s)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Anki-Chinesisch.apkg Anki-Chinesisch-update43.apkg Anki-Chinesisch-reading-update43.apkg audits/2026-12-17-reading-update43-report.json README.md
+          git commit -m "Publish ID-preserving Reading layout and Lesson 1 subdeck"
+          git push origin HEAD:main
