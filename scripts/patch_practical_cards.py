@@ -5,6 +5,7 @@ Match existing notes by deck and original content; never create or delete notes,
 cards or decks. Refuse ambiguous matches and verify scheduling and media.
 """
 import argparse
+import copy
 import hashlib
 import html
 import json
@@ -166,7 +167,7 @@ def patch(input_path, output_path, report_path):
         db.close()
         with ZipFile(output_path, "w") as zout:
             for info in zin.infolist():
-                zout.writestr(info, path.read_bytes() if info.filename == "collection.anki2" else zin.read(info.filename))
+                zout.writestr(copy.copy(info), path.read_bytes() if info.filename == "collection.anki2" else zin.read(info.filename))
         with ZipFile(output_path) as zout:
             assert zout.testzip() is None
             assert zout.namelist() == zin.namelist()
