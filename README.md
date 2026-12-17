@@ -14,6 +14,8 @@ The quiz loads all `cards.tsv` live from this repo. Cards with audio show a 🔊
 
 ## Anki Package (.apkg) – One File, Everything Included
 
+> **17 Dec 2026 source revision:** 123 existing card rows were refined in 32 source files without adding, removing or reordering rows. The [ID-preserving package updater](scripts/patch_practical_cards.py) uses the original published APKG and records exact matches and skipped rows; the published package is unchanged until that updater has passed its database and media checks. Do not bulk-import TSVs as new notes.
+
 Download **[Anki-Chinesisch.apkg](Anki-Chinesisch.apkg)** (1235 cards, audio + images included), double-click / import in Anki – cards + audio + images come in together, no separate file copying needed.
 
 (Alternative: import the individual `cards.tsv` + copy MP3s flat into `collection.media`, see Audio below.)
