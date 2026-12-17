@@ -1,0 +1,36 @@
+name: Verify practical card package update
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/verify-practical-package.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Patch and verify original package
+        run: python3 scripts/patch_practical_cards.py
+      - name: Publish only verified package
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, shutil
+          report = json.loads(pathlib.Path("audits/2026-12-17-package-patch-report.json").read_text())
+          assert report["note_count"] == report["card_count"] == 1235
+          assert report["identities_unchanged"] and report["cards_and_scheduling_unchanged"]
+          assert report["all_media_unchanged"] and report["sqlite_integrity"] == "ok"
+          assert report["changed_notes"] > 0
+          shutil.copyfile("Anki-Chinesisch-update39.apkg", "Anki-Chinesisch.apkg")
+          p = pathlib.Path("README.md")
+          s = p.read_text()
+          s = s.replace("the published package is unchanged until that updater has passed its database and media checks.", f"the verified package updates {report['changed_notes']} existing notes; {len(report['skipped'])} source revisions could not be matched safely and were skipped. All existing note/card IDs, GUIDs, card scheduling and media were retained.")
+          p.write_text(s)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Anki-Chinesisch.apkg Anki-Chinesisch-update39.apkg audits/2026-12-17-package-patch-report.json README.md
+          git commit -m "Publish ID-preserving verified Mandarin card update"
+          git push origin HEAD:main
