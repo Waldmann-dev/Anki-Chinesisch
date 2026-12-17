@@ -1,0 +1,41 @@
+{
+  "full_blob": "a9af9deab23ff930eda5c3dad33e7dba310a39ad",
+  "target_blob": "e890e66639f8bb45ddd64000e18427378bc08b0d",
+  "full_notes": 1235,
+  "target_notes": 382,
+  "target_cards": 382,
+  "unrelated_notes_unmodified": 853,
+  "no_new_note_or_card_ids": true,
+  "note_guids_and_deck_ids_preserved": true,
+  "all_card_scheduling_preserved_in_full_package": true,
+  "audio_label_removed": true,
+  "media_files_target": 186,
+  "sqlite_integrity": "ok",
+  "anki_core_version": "25.9.2",
+  "tested_import_if_newer": {
+    "new": 0,
+    "updated": 382,
+    "duplicate": 0,
+    "conflicting": 0,
+    "missing_notetype": 0,
+    "missing_deck": 0,
+    "empty_first_field": 0,
+    "found": 382,
+    "original_ids_and_learning_progress_preserved": true,
+    "unrelated_fields_unchanged": true,
+    "all_382_actual_card_renders_checked": true
+  },
+  "tested_import_always": {
+    "new": 0,
+    "updated": 382,
+    "duplicate": 0,
+    "conflicting": 0,
+    "missing_notetype": 0,
+    "missing_deck": 0,
+    "empty_first_field": 0,
+    "found": 382,
+    "original_ids_and_learning_progress_preserved": true,
+    "unrelated_fields_unchanged": true,
+    "all_382_actual_card_renders_checked": true
+  }
+}
