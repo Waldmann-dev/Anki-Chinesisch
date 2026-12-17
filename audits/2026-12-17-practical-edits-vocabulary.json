@@ -1,0 +1,427 @@
+{
+  "base_commit": "ccc2749fb30e70b4c7061e21e46a2224ac742f88",
+  "edits": [
+    {
+      "path": "Chinese Vocabulary/01. Lesson 1 - Hello/01. Chinese to English/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "伯伯 bóbo",
+        "uncle",
+        "bo_bo.mp3",
+        "我伯伯很忙。 Wǒ bóbo hěn máng. [sound:ex_wo_bobo_hen_mang.mp3]",
+        "My uncle is very busy."
+      ],
+      "after": [
+        "伯伯 bóbo",
+        "father's older brother",
+        "bo_bo.mp3",
+        "我伯伯很忙。 Wǒ bóbo hěn máng. [sound:ex_wo_bobo_hen_mang.mp3]",
+        "My father's older brother is very busy."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/01. Lesson 1 - Hello/02. English to Chinese/cards.tsv",
+      "line": 5,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "uncle",
+        "伯伯 bóbo",
+        "bo_bo.mp3",
+        "My uncle is very busy.",
+        "我伯伯很忙。 Wǒ bóbo hěn máng. [sound:ex_wo_bobo_hen_mang.mp3]"
+      ],
+      "after": [
+        "father's older brother",
+        "伯伯 bóbo",
+        "bo_bo.mp3",
+        "My father's older brother is very busy.",
+        "我伯伯很忙。 Wǒ bóbo hěn máng. [sound:ex_wo_bobo_hen_mang.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/01. Chinese to English/cards.tsv",
+      "line": 20,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "多少 duōshao",
+        "how much",
+        "duo_shao.mp3",
+        "这个多少？ Zhège duōshao? [sound:ex_zhege_duoshao.mp3]",
+        "How much is this?"
+      ],
+      "after": [
+        "多少 duōshao",
+        "how many / how much",
+        "duo_shao.mp3",
+        "这个多少？ Zhège duōshao? [sound:ex_zhege_duoshao.mp3]",
+        "How much is this?"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/01. Chinese to English/cards.tsv",
+      "line": 35,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "多少钱 duō shǎo qián",
+        "how much",
+        "17-duo-shao-qian.mp3",
+        "这个多少钱？ Zhège duō shǎo qián? [sound:ex_zhege_duo_shao_qian.mp3]",
+        "How much is this?"
+      ],
+      "after": [
+        "多少钱 duō shǎo qián",
+        "how much (price)",
+        "17-duo-shao-qian.mp3",
+        "这个多少钱？ Zhège duō shǎo qián? [sound:ex_zhege_duo_shao_qian.mp3]",
+        "How much is this?"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/01. Chinese to English/cards.tsv",
+      "line": 67,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "说 shuō",
+        "to speak",
+        "u13_shuo.mp3",
+        "她说汉语。 Tā shuō Hànyǔ. [sound:u13_shuo.mp3]",
+        "She speaks Chinese."
+      ],
+      "after": [
+        "说 shuō (as in 说汉语)",
+        "to speak",
+        "u13_shuo.mp3",
+        "她说汉语。 Tā shuō Hànyǔ. [sound:u13_shuo.mp3]",
+        "She speaks Chinese."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/01. Chinese to English/cards.tsv",
+      "line": 69,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "看 kàn",
+        "to look at",
+        "u2_kan2.mp3",
+        "请看黑板。 Qǐng kàn hēibǎn. [sound:u2_kan2.mp3]",
+        "Please look at the blackboard."
+      ],
+      "after": [
+        "看 kàn (as in 看黑板)",
+        "to look at",
+        "u2_kan2.mp3",
+        "请看黑板。 Qǐng kàn hēibǎn. [sound:u2_kan2.mp3]",
+        "Please look at the blackboard."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/01. Chinese to English/cards.tsv",
+      "line": 71,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "看 kàn",
+        "to read (books)",
+        "rv_kan_shu.mp3",
+        "我看书。 Wǒ kàn shū. [sound:rv_kan_shu.mp3]",
+        "I read books."
+      ],
+      "after": [
+        "看 kàn (as in 看书)",
+        "to read (books)",
+        "rv_kan_shu.mp3",
+        "我看书。 Wǒ kàn shū. [sound:rv_kan_shu.mp3]",
+        "I read books."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/01. Chinese to English/cards.tsv",
+      "line": 72,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "说 shuō",
+        "to say",
+        "rv_shuo_xiexie.mp3",
+        "她说谢谢。 Tā shuō xièxie. [sound:rv_shuo_xiexie.mp3]",
+        "She says thank you."
+      ],
+      "after": [
+        "说 shuō (as in 说谢谢)",
+        "to say",
+        "rv_shuo_xiexie.mp3",
+        "她说谢谢。 Tā shuō xièxie. [sound:rv_shuo_xiexie.mp3]",
+        "She says thank you."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/02. English to Chinese/cards.tsv",
+      "line": 20,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "how much",
+        "多少 duōshao",
+        "duo_shao.mp3",
+        "How much is this?",
+        "这个多少？ Zhège duōshao? [sound:ex_zhege_duoshao.mp3]"
+      ],
+      "after": [
+        "how many / how much",
+        "多少 duōshao",
+        "duo_shao.mp3",
+        "How much is this?",
+        "这个多少？ Zhège duōshao? [sound:ex_zhege_duoshao.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/03. Reading (Characters only)/cards.tsv",
+      "line": 73,
+      "header": [
+        "Word",
+        "Pinyin",
+        "Meaning",
+        "ExampleFront",
+        "ExampleBack",
+        "WordSound"
+      ],
+      "before": [
+        "英国",
+        "Yīngguó",
+        "England, Britain",
+        "她是英国人。Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]",
+        "She is English.",
+        "u20_ying1guo2.mp3"
+      ],
+      "after": [
+        "英国",
+        "Yīngguó",
+        "UK / Britain",
+        "她是英国人。Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]",
+        "She is British.",
+        "u20_ying1guo2.mp3"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/02. Basic/04. Writing (Draw the character)/cards.tsv",
+      "line": 49,
+      "header": [
+        "Word",
+        "Pinyin",
+        "Meaning"
+      ],
+      "before": [
+        "英国",
+        "Yīngguó",
+        "England, Britain"
+      ],
+      "after": [
+        "英国",
+        "Yīngguó",
+        "UK / Britain"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/03. Lesson 2 - Thanks/01. Chinese to English/cards.tsv",
+      "line": 56,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "英国 Yīngguó",
+        "England, Britain",
+        "u20_ying1guo2.mp3",
+        "她是英国人。 Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]",
+        "She is English."
+      ],
+      "after": [
+        "英国 Yīngguó",
+        "UK / Britain",
+        "u20_ying1guo2.mp3",
+        "她是英国人。 Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]",
+        "She is British."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/03. Lesson 2 - Thanks/01. Chinese to English/cards.tsv",
+      "line": 79,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "不好意思 bù hǎoyìsi",
+        "sorry (polite)",
+        "u25_book_buhaoyisi_buzhidao.mp3",
+        "不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]",
+        "Sorry, I don't know."
+      ],
+      "after": [
+        "不好意思 bù hǎoyìsi (apologizing)",
+        "sorry (polite)",
+        "u25_book_buhaoyisi_buzhidao.mp3",
+        "不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]",
+        "Sorry, I don't know."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/03. Lesson 2 - Thanks/01. Chinese to English/cards.tsv",
+      "line": 88,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "不好意思 bù hǎoyìsi",
+        "excuse me",
+        "rv_buhaoyisi_deng.mp3",
+        "不好意思，请等一下。 Bù hǎoyìsi, qǐng děng yíxià. [sound:rv_buhaoyisi_deng.mp3]",
+        "Excuse me, please wait a moment."
+      ],
+      "after": [
+        "不好意思 bù hǎoyìsi (getting someone's attention)",
+        "excuse me",
+        "rv_buhaoyisi_deng.mp3",
+        "不好意思，请等一下。 Bù hǎoyìsi, qǐng děng yíxià. [sound:rv_buhaoyisi_deng.mp3]",
+        "Excuse me, please wait a moment."
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/03. Lesson 2 - Thanks/02. English to Chinese/cards.tsv",
+      "line": 56,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "England, Britain",
+        "英国 Yīngguó",
+        "u20_ying1guo2.mp3",
+        "She is English.",
+        "她是英国人。 Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]"
+      ],
+      "after": [
+        "UK / Britain",
+        "英国 Yīngguó",
+        "u20_ying1guo2.mp3",
+        "She is British.",
+        "她是英国人。 Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/03. Lesson 2 - Thanks/02. English to Chinese/cards.tsv",
+      "line": 79,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "sorry (polite)",
+        "不好意思 bù hǎoyìsi",
+        "u25_book_buhaoyisi_buzhidao.mp3",
+        "Sorry, I don't know.",
+        "不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]"
+      ],
+      "after": [
+        "sorry (polite apology)",
+        "不好意思 bù hǎoyìsi",
+        "u25_book_buhaoyisi_buzhidao.mp3",
+        "Sorry, I don't know.",
+        "不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]"
+      ]
+    },
+    {
+      "path": "Chinese Vocabulary/03. Lesson 2 - Thanks/02. English to Chinese/cards.tsv",
+      "line": 88,
+      "header": [
+        "Question",
+        "Answer",
+        "WordSound",
+        "ExampleFront",
+        "ExampleBack"
+      ],
+      "before": [
+        "excuse me",
+        "不好意思 bù hǎoyìsi",
+        "rv_buhaoyisi_deng.mp3",
+        "Excuse me, please wait a moment.",
+        "不好意思，请等一下。 Bù hǎoyìsi, qǐng děng yíxià. [sound:rv_buhaoyisi_deng.mp3]"
+      ],
+      "after": [
+        "excuse me (to get someone's attention)",
+        "不好意思 bù hǎoyìsi",
+        "rv_buhaoyisi_deng.mp3",
+        "Excuse me, please wait a moment.",
+        "不好意思，请等一下。 Bù hǎoyìsi, qǐng děng yíxià. [sound:rv_buhaoyisi_deng.mp3]"
+      ]
+    }
+  ]
+}

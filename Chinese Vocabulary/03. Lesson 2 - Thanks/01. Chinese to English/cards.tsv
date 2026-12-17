@@ -53,7 +53,7 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 教书 jiāoshū	to teach (as a job)	u20_jiao1shu1.mp3	她教书。 Tā jiāoshū. [sound:u20_jiao1shu1.mp3]	She teaches.
 月亮 yuèliang	moon	u20_yue4liang.mp3	我看月亮。 Wǒ kàn yuèliang. [sound:u20_yue4liang.mp3]	I look at the moon.
 汽水 qìshuǐ	soda	u20_qi4shui3.mp3	他喝汽水。 Tā hē qìshuǐ. [sound:u20_qi4shui3.mp3]	He drinks soda.
-英国 Yīngguó	England, Britain	u20_ying1guo2.mp3	她是英国人。 Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]	She is English.
+英国 Yīngguó	UK / Britain	u20_ying1guo2.mp3	她是英国人。 Tā shì Yīngguó rén. [sound:u20_ying1guo2.mp3]	She is British.
 高兴 gāoxìng	happy	u20_gao1xing4.mp3	他很高兴。 Tā hěn gāoxìng. [sound:u20_gao1xing4.mp3]	He is happy.
 休息 xiūxi	to rest	u20_xiu1xi1.mp3	我们休息。 Wǒmen xiūxi. [sound:u20_xiu1xi1.mp3]	We rest.
 同学 tóngxué	classmate	u20_tong2xue2.mp3	同学们好！ Tóngxuémen hǎo! [sound:u20_tong2xue2.mp3]	Hello, classmates!
@@ -76,7 +76,7 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 陈 Chén	Chen (surname)	u21_chen2.mp3	他是陈老师。 Tā shì Chén lǎoshī. [sound:u21_chen2.mp3]	He is Teacher Chen.
 上课 shàngkè	to start class	u21_shang4ke4.mp3	上课了。 Shàngkè le. [sound:u21_shang4ke4.mp3]	Class is starting.
 洗手间 xǐshǒujiān	restroom	u25_book_qingwen_xishoujian.mp3	请问，洗手间在哪儿？ Qǐngwèn, xǐshǒujiān zài nǎr? [sound:u25_book_qingwen_xishoujian.mp3]	Excuse me, where is the restroom?
-不好意思 bù hǎoyìsi	sorry (polite)	u25_book_buhaoyisi_buzhidao.mp3	不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.
+不好意思 bù hǎoyìsi (apologizing)	sorry (polite)	u25_book_buhaoyisi_buzhidao.mp3	不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.
 知道 zhīdào	to know	u25_book_buhaoyisi_buzhidao.mp3	不好意思，我不知道。 Bù hǎoyìsi, wǒ bù zhīdào. [sound:u25_book_buhaoyisi_buzhidao.mp3]	Sorry, I don't know.
 没关系 méi guānxi	it doesn't matter	u25_book_meiguanxi.mp3	没关系。 Méi guānxi. [sound:u25_book_meiguanxi.mp3]	It doesn't matter.
 等一下 děng yíxià	wait a moment	u25_book_dengyixia.mp3	等一下。 Děng yíxià. [sound:u25_book_dengyixia.mp3]	Wait a moment.
@@ -85,4 +85,4 @@ Question	Answer	WordSound	ExampleFront	ExampleBack
 再 zài	again	u25_book_duibuqi_zaishuo.mp3	对不起，请再说一遍。 Duìbuqǐ, qǐng zài shuō yí biàn. [sound:u25_book_duibuqi_zaishuo.mp3]	Sorry, please say it again.
 一下 yíxià	a moment	u25_book_dengyixia.mp3	等一下。 Děng yíxià. [sound:u25_book_dengyixia.mp3]	Wait a moment.
 一遍 yí biàn	one time (through)	u25_book_duibuqi_zaishuo.mp3	对不起，请再说一遍。 Duìbuqǐ, qǐng zài shuō yí biàn. [sound:u25_book_duibuqi_zaishuo.mp3]	Sorry, please say it again.
-不好意思 bù hǎoyìsi	excuse me	rv_buhaoyisi_deng.mp3	不好意思，请等一下。 Bù hǎoyìsi, qǐng děng yíxià. [sound:rv_buhaoyisi_deng.mp3]	Excuse me, please wait a moment.
+不好意思 bù hǎoyìsi (getting someone's attention)	excuse me	rv_buhaoyisi_deng.mp3	不好意思，请等一下。 Bù hǎoyìsi, qǐng děng yíxià. [sound:rv_buhaoyisi_deng.mp3]	Excuse me, please wait a moment.
