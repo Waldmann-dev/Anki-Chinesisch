@@ -4,6 +4,7 @@ Never modifies a live Anki collection or the source package. Standard library on
 from __future__ import annotations
 
 import csv
+from copy import copy
 import hashlib
 import html
 import json
@@ -230,7 +231,7 @@ def build():
                     payload = (path.read_bytes() if info.filename == "collection.anki2" else
                                json.dumps(media, ensure_ascii=False).encode("utf-8") if info.filename == "media"
                                else original.read(info.filename))
-                    out.writestr(info, payload)
+                    out.writestr(copy(info), payload)
                 for key, data in media_data.items():
                     out.writestr(key, data)
             with ZipFile(tmp_output) as out:
