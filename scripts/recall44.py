@@ -1,5 +1,5 @@
 """Build the spoken Mandarin edition from immutable update 43. Run from repo root."""
-import csv, hashlib, html, json, re, sqlite3, tempfile, time
+import copy, hashlib, html, json, re, sqlite3, tempfile, time
 from pathlib import Path
 from zipfile import ZipFile
 from collections import defaultdict
@@ -71,7 +71,7 @@ with tempfile.TemporaryDirectory() as temp, ZipFile(src) as z:
     db.close()
     with ZipFile(dst,"w") as out:
         for member in z.infolist():
-            out.writestr(member,dbpath.read_bytes() if member.filename==dbpath.name else z.read(member.filename))
+            out.writestr(copy.copy(member),dbpath.read_bytes() if member.filename==dbpath.name else z.read(member.filename))
     with ZipFile(dst) as check:
         assert check.testzip() is None
         assert all(check.read(k)==z.read(k) for k in media)
