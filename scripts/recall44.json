@@ -1,0 +1,1700 @@
+{
+ "drop": [
+  1700000001075,
+  1700000001156,
+  1700000001157,
+  1700000001158,
+  1700000001160,
+  1700000001161,
+  1700000001162,
+  1700000001163,
+  1700000001164,
+  1700000001165,
+  1700000001166,
+  1700000001167,
+  1700000001168,
+  1700000001285,
+  1700000001286,
+  1700000001159,
+  1700000001223,
+  1700000001224,
+  1700000001225,
+  1700000001226,
+  1700000001227,
+  1700000001228,
+  1700000001290,
+  1700000001291,
+  1700000001292,
+  1700000001293,
+  1700000001294,
+  1700000001295,
+  1700000001296,
+  1700000001297,
+  1700000001298,
+  1700000001299,
+  1700000001300,
+  1700000001301,
+  1700000001302,
+  1700000001303,
+  1700000001304,
+  1700000001305,
+  1700000001306,
+  1700000001307,
+  1700000001308,
+  1700000001309,
+  1796679988288,
+  1796679990288,
+  1796679992288,
+  1796679994288,
+  1796679996288,
+  1796713480424,
+  1796713482424,
+  1796713484424,
+  1796713486424,
+  1796713488424,
+  1796713490424,
+  1796713492424,
+  1796713494424,
+  1796713496424,
+  1796713498424,
+  1796713500424,
+  1796713502424,
+  1796713504424,
+  1796713506424,
+  1796713508424,
+  1796713510424,
+  1796713512424,
+  1796713514424,
+  1796713516424,
+  1796713518424,
+  1796713520424,
+  1796713522424,
+  1796713524424,
+  1796713526424,
+  1796713528424,
+  1796713530424,
+  1796713532424,
+  1796713534424,
+  1796713536424,
+  1796713538424,
+  1796713540424,
+  1796713542424,
+  1794575172716,
+  1794575172717,
+  1794575172718,
+  1794575172719,
+  1794575172720,
+  1794575172721,
+  1794575172722,
+  1794575172723,
+  1794575172724,
+  1794575172725,
+  1794575172726,
+  1794575172727,
+  1795083471716,
+  1795083471717,
+  1795454928517,
+  1795456473535,
+  1795456473543,
+  1795456473551,
+  1795456473559,
+  1795456473567,
+  1795456473575,
+  1795456473583,
+  1795456473591,
+  1795456473599,
+  1795456473607,
+  1795456473615,
+  1795456473623,
+  1795456473631,
+  1795456473639,
+  1795456473647,
+  1795456473655,
+  1795456473663,
+  1795456473671,
+  1795456473679,
+  1795456473687,
+  1795456473695,
+  1795456473703,
+  1795456473711,
+  1795456473719,
+  1795456473727,
+  1795456473735,
+  1795456473743,
+  1795456473751,
+  1795456473759,
+  1795456473767,
+  1795456473775,
+  1795456473783,
+  1795456473791,
+  1795456473799,
+  1795456473807,
+  1795456473815,
+  1795456473823,
+  1795456473831,
+  1795456473839,
+  1795456473847,
+  1795456473855,
+  1795456473863,
+  1795456473871,
+  1795456473879,
+  1795456473887,
+  1795456473895,
+  1795456473903,
+  1795456473911,
+  1795457529342,
+  1795457529350,
+  1795457529358,
+  1795457529366,
+  1795457529374,
+  1795457529382,
+  1796062324118,
+  1796062324126,
+  1796062324134,
+  1796062324142,
+  1796062324150,
+  1796062324158,
+  1796062324166,
+  1796062324174,
+  1796062324182,
+  1796062324190,
+  1796713544424,
+  1796713546424,
+  1796713548424,
+  1796713550424,
+  1796713552424,
+  1796713554424,
+  1796713556424,
+  1796713558424,
+  1796713560424,
+  1796713562424,
+  1796713564424,
+  1796713566424,
+  1796713568424,
+  1796713570424,
+  1796713572424,
+  1796713574424,
+  1796713576424,
+  1796713578424,
+  1796713580424,
+  1796713582424,
+  1796713584424,
+  1796713586424,
+  1796713588424,
+  1796713590424,
+  1796713592424,
+  1796713594424,
+  1796713596424,
+  1796713598424,
+  1796713600424,
+  1796713602424,
+  1796713604424,
+  1796713606424,
+  1796713608424,
+  1796713610424,
+  1796713612424,
+  1796713614424,
+  1796713616424,
+  1796713618424,
+  1796713620424,
+  1796713622424,
+  1796713624424,
+  1796713626424,
+  1796713628424,
+  1796713630424,
+  1796713632424,
+  1796713634424,
+  1796713636424,
+  1796713638424,
+  1796713640424,
+  1796713642424,
+  1796713644424,
+  1796713646424,
+  1796713648424,
+  1796713650424,
+  1796713652424,
+  1796713654424,
+  1796713656424,
+  1796713658424,
+  1796713660424,
+  1796713662424,
+  1796713664424,
+  1796713666424,
+  1796713668424,
+  1796713670424,
+  1796713672424,
+  1796713674424,
+  1796713676424,
+  1796713678424,
+  1796713680424,
+  1796713682424,
+  1796713684424,
+  1796713686424,
+  1796713688424,
+  1797269529999,
+  1797271810948,
+  1797271810956,
+  1797271810964,
+  1797271810972,
+  1797271810980,
+  1797271810988,
+  1797271810996,
+  1797271811004,
+  1795083471718,
+  1795083471719,
+  1795454928519,
+  1795456473537,
+  1795456473545,
+  1795456473553,
+  1795456473561,
+  1795456473569,
+  1795456473577,
+  1795456473585,
+  1795456473593,
+  1795456473601,
+  1795456473609,
+  1795456473617,
+  1795456473625,
+  1795456473633,
+  1795456473641,
+  1795456473649,
+  1795456473657,
+  1795456473665,
+  1795456473673,
+  1795456473681,
+  1795456473689,
+  1795456473697,
+  1795456473705,
+  1795456473713,
+  1795456473721,
+  1795456473729,
+  1795456473737,
+  1795456473745,
+  1795456473753,
+  1795456473761,
+  1795456473769,
+  1795456473777,
+  1795456473785,
+  1795456473793,
+  1795456473801,
+  1795456473809,
+  1795456473817,
+  1795456473825,
+  1795456473833,
+  1795456473841,
+  1795456473849,
+  1795456473857,
+  1795456473865,
+  1795456473873,
+  1795456473881,
+  1795456473889,
+  1795456473897,
+  1795456473905,
+  1795456473913,
+  1795457529344,
+  1795457529352,
+  1795457529360,
+  1795457529368,
+  1795457529376,
+  1795457529384,
+  1796062324120,
+  1796062324128,
+  1796062324136,
+  1796062324144,
+  1796062324152,
+  1796062324160,
+  1796062324168,
+  1796062324176,
+  1796062324184,
+  1796062324192,
+  1796713690424,
+  1796713692424,
+  1796713694424,
+  1796713696424,
+  1796713698424,
+  1796713700424,
+  1796713702424,
+  1796713704424,
+  1796713706424,
+  1796713708424,
+  1796713710424,
+  1796713712424,
+  1796713714424,
+  1796713716424,
+  1796713718424,
+  1796713720424,
+  1796713722424,
+  1796713724424,
+  1796713726424,
+  1796713728424,
+  1796713730424,
+  1796713732424,
+  1796713734424,
+  1796713736424,
+  1796713738424,
+  1796713740424,
+  1796713742424,
+  1796713744424,
+  1796713746424,
+  1796713748424,
+  1796713750424,
+  1796713752424,
+  1796713754424,
+  1796713756424,
+  1796713758424,
+  1796713760424,
+  1796713762424,
+  1796713764424,
+  1796713766424,
+  1796713768424,
+  1796713770424,
+  1796713772424,
+  1796713774424,
+  1796713776424,
+  1796713778424,
+  1796713780424,
+  1796713782424,
+  1796713784424,
+  1796713786424,
+  1796713788424,
+  1796713790424,
+  1796713792424,
+  1796713794424,
+  1796713796424,
+  1796713798424,
+  1796713800424,
+  1796713802424,
+  1796713804424,
+  1796713806424,
+  1796713808424,
+  1796713810424,
+  1796713812424,
+  1796713814424,
+  1796713816424,
+  1796713818424,
+  1796713820424,
+  1796713822424,
+  1796713824424,
+  1796713826424,
+  1796713828424,
+  1796713830424,
+  1796713832424,
+  1796713834424,
+  1796713836424,
+  1796713838424,
+  1796713840424,
+  1796713842424,
+  1796713844424,
+  1796713846424,
+  1796713848424,
+  1796713850424,
+  1796713852424,
+  1796713854424,
+  1796713856424,
+  1796713858424,
+  1796713860424,
+  1796713862424,
+  1796713864424,
+  1796713866424,
+  1796713868424,
+  1796713870424,
+  1796713872424,
+  1796713874424,
+  1796713876424,
+  1796713878424,
+  1796713880424,
+  1796713882424,
+  1797269530001,
+  1797271810950,
+  1797271810958,
+  1797271810966,
+  1797271810974,
+  1797271810982,
+  1797271810990,
+  1797271810998,
+  1797271811006,
+  1794575172728,
+  1794575172729,
+  1794575172730,
+  1794575172731,
+  1794575172732,
+  1794575172733,
+  1794575172734,
+  1794575172735,
+  1794575172736,
+  1794575172737,
+  1794575172738,
+  1794575172739
+ ],
+ "patch": {
+  "1700000001283": {
+   "Question": "Say “we” using the pronoun for “I”.",
+   "Answer": "我们 · wǒmen"
+  },
+  "1700000001284": {
+   "Question": "Change tā shì xuésheng to “They are students.”",
+   "Answer": "他们是学生。Tāmen shì xuésheng."
+  },
+  "1795023283977": {
+   "Question": "Say “my book” using wǒ and shū.",
+   "Answer": "我的书 · wǒ de shū"
+  },
+  "1795023283978": {
+   "Question": "Address a group of teachers. Make lǎoshī plural.",
+   "Answer": "老师们 · lǎoshīmen"
+  },
+  "1795023283979": {
+   "Question": "Greet your teacher using the respectful form of “you”.",
+   "Answer": "老师，您好！Lǎoshī, nín hǎo!"
+  },
+  "1795178194257": {
+   "Question": "What relationship does de express in wǒ de shū?",
+   "Answer": "Possession. The book is mine."
+  },
+  "1796326950494": {
+   "Question": "Who is tāmen in Tāmen shì lǎoshī?",
+   "Answer": "They, a group of people."
+  },
+  "1796326950496": {
+   "Question": "What does lǎoshīmen mean in Lǎoshīmen lái le?",
+   "Answer": "The teachers."
+  },
+  "1700000001316": {
+   "Question": "Reply to Nǐ hǎo ma? with “I’m fine.”",
+   "Answer": "我很好。Wǒ hěn hǎo."
+  },
+  "1700000001317": {
+   "Question": "Translate Wǒmen hěn hǎo as a routine reply to a greeting.",
+   "Answer": "We’re fine."
+  },
+  "1700000001318": {
+   "Question": "Which syllable would you stress in hěn hǎo to emphasize “very”?",
+   "Answer": "很 · hěn"
+  },
+  "1795177729062": {
+   "Question": "What does Tā máng, wǒ bù máng emphasize?",
+   "Answer": "A contrast. He’s busy and I’m not.",
+   "ExampleBack": "他忙，我不忙。Tā máng, wǒ bù máng."
+  },
+  "1796326950490": {
+   "Question": "Complete this neutral description. Wǒ ___ hǎo. (I’m fine.)",
+   "Answer": "很 · hěn"
+  },
+  "1796326950492": {
+   "Question": "Which word describes the subject in Wǒ hěn hǎo?",
+   "Answer": "好 · hǎo (well)"
+  },
+  "1797271811008": {
+   "Question": "Say “I’m fine too.” Start with wǒ.",
+   "Answer": "我也很好。Wǒ yě hěn hǎo."
+  },
+  "1700000001327": {
+   "Question": "Point to someone beside you. Complete “This is my mom.” ___ shì wǒ māma.",
+   "Answer": "这 · zhè"
+  },
+  "1795023283980": {
+   "Question": "Arrange these words to say “this book”. Shū / zhè / běn.",
+   "Answer": "这本书 · zhè běn shū"
+  },
+  "1795023283981": {
+   "Question": "Which book is farther from the speaker, zhè běn shū or nà běn shū?",
+   "Answer": "那本书 · nà běn shū"
+  },
+  "1795202546819": {
+   "Question": "Point across the room. Complete “That is my dad.” ___ shì wǒ bàba.",
+   "Answer": "那 · nà"
+  },
+  "1795381369180": {
+   "Question": "Complete “this book”. Zhè ___ shū.",
+   "Answer": "本 · běn"
+  },
+  "1700000001329": {
+   "Question": "Say “She is Teacher Chen.” Start with tā.",
+   "Answer": "她是陈老师。Tā shì Chén lǎoshī."
+  },
+  "1700000001330": {
+   "Question": "Make Tā shì wǒ māma negative.",
+   "Answer": "她不是我妈妈。Tā bú shì wǒ māma."
+  },
+  "1700000001331": {
+   "Question": "Say “I’m busy” as a neutral statement.",
+   "Answer": "我很忙。Wǒ hěn máng."
+  },
+  "1795023283982": {
+   "Question": "Complete “I’m a student.” Wǒ ___ xuésheng.",
+   "Answer": "是 · shì"
+  },
+  "1795178194256": {
+   "Question": "What does Tā shì Chén lǎoshī tell you about her?",
+   "Answer": "It identifies her as Teacher Chen."
+  },
+  "1700000001332": {
+   "Question": "Say “I’m not well” using wǒ and hǎo.",
+   "Answer": "我不好。Wǒ bù hǎo."
+  },
+  "1700000001333": {
+   "Question": "Say “is not” aloud. Which tone comes first?",
+   "Answer": "不是 · bú shì (second tone first)"
+  },
+  "1795177729063": {
+   "Question": "Make Wǒ hē chá negative.",
+   "Answer": "我不喝茶。Wǒ bù hē chá."
+  },
+  "1796064051679": {
+   "Question": "Which tone does the negative take in “not busy”?",
+   "Answer": "Fourth tone · bù máng"
+  },
+  "1796064051683": {
+   "Question": "Say “not busy” aloud, then check the middle phrase.",
+   "Answer": "不忙 · bù máng"
+  },
+  "1797269529989": {
+   "Question": "Say “I have tea.”",
+   "Answer": "我有茶。Wǒ yǒu chá."
+  },
+  "1797269529991": {
+   "Question": "You enter a quiet room. What does Yǒu rén ma? mean?",
+   "Answer": "Is anyone there?"
+  },
+  "1797269529993": {
+   "Question": "Complete “I don’t have tea.” Wǒ ___ yǒu chá.",
+   "Answer": "没 · méi"
+  },
+  "1797269529995": {
+   "Question": "Complete “I’m not busy.” Wǒ ___ máng.",
+   "Answer": "不 · bù"
+  },
+  "1794575172688": {
+   "Question": "Exclaim “That’s great!” in three syllables.",
+   "Answer": "太好了！Tài hǎo le!"
+  },
+  "1794575172689": {
+   "Question": "Someone was absent. What has changed when you hear Tā lái le?",
+   "Answer": "He’s here now."
+  },
+  "1795178194259": {
+   "Question": "What does Tài hǎo le! express?",
+   "Answer": "Delight. “That’s great!”"
+  },
+  "1795178194260": {
+   "Question": "Add one syllable to Tā lái to announce his arrival.",
+   "Answer": "他来了。Tā lái le."
+  },
+  "1795549127950": {
+   "Question": "Which word in Tā lái le marks a past tense?",
+   "Answer": "None. The sentence announces a change."
+  },
+  "1794575172690": {
+   "Question": "Arrange “Please open the book.” Shū / dǎkāi / qǐng / bǎ.",
+   "Answer": "请把书打开。Qǐng bǎ shū dǎkāi."
+  },
+  "1795023283983": {
+   "Question": "In Qǐng bǎ kèwén dǎkāi, what should you open?",
+   "Answer": "课文 · kèwén (the text)"
+  },
+  "1795202546817": {
+   "Question": "Complete “Please open the book.” Qǐng bǎ shū dǎ___.",
+   "Answer": "开 · kāi. 打开 dǎkāi means “open”."
+  },
+  "1794575172691": {
+   "Question": "Say “three books”.",
+   "Answer": "三本书 · sān běn shū"
+  },
+  "1795023283984": {
+   "Question": "Complete “two books”. ___ běn shū.",
+   "Answer": "两 · liǎng"
+  },
+  "1795023283985": {
+   "Question": "Complete “one dog”. Yì ___ gǒu.",
+   "Answer": "只 · zhī"
+  },
+  "1795178194261": {
+   "Question": "What is being counted in sān běn shū?",
+   "Answer": "Books. 本 běn is the measure word."
+  },
+  "1796234193470": {
+   "Question": "Complete “a sheet of paper”. Yì ___ zhǐ.",
+   "Answer": "张 · zhāng",
+   "ExampleBack": "一张纸 · yì zhāng zhǐ<div class=\"sndrow\">[sound:rv_zhang.mp3]</div>"
+  },
+  "1796234193472": {
+   "Question": "Complete “one cat”. Yì ___ māo.",
+   "Answer": "只 · zhī",
+   "ExampleBack": "一只猫 · yì zhī māo"
+  },
+  "1796234193474": {
+   "Question": "Complete “one computer”. Yì ___ diànnǎo.",
+   "Answer": "台 · tái",
+   "ExampleBack": "一台电脑 · yì tái diànnǎo<div class=\"sndrow\">[sound:rv_tai.mp3]</div>"
+  },
+  "1796234193476": {
+   "Question": "Say the last syllable of “twelve”.",
+   "Answer": "二 · èr (shí’èr)"
+  },
+  "1796234193478": {
+   "Question": "Say “two books”.",
+   "Answer": "两本书 · liǎng běn shū"
+  },
+  "1796326950482": {
+   "Question": "Turn Tā máng into a yes–no question by adding one syllable.",
+   "Answer": "他忙吗？Tā máng ma?"
+  },
+  "1796326950484": {
+   "Question": "When you turn a statement into a question with a final particle, which words move?",
+   "Answer": "None. Keep the original word order."
+  },
+  "1796326950498": {
+   "Question": "Translate Tā máng ma? into English.",
+   "Answer": "Is he busy?"
+  },
+  "1796326950500": {
+   "Question": "Give a short negative reply to Tā máng ma?",
+   "Answer": "不忙。Bù máng."
+  },
+  "1796326950506": {
+   "Question": "Ask “May I come in?” using both the positive and negative forms of kěyǐ.",
+   "Answer": "我可以不可以进来？Wǒ kěyǐ bu kěyǐ jìnlái?",
+   "ExampleBack": "我可以不可以进来？ Wǒ kěyǐ bu kěyǐ jìnlái? (May I come in or not?)<div class=\"sndrow\">[sound:u19_keyi_bu_keyi.mp3]</div>"
+  },
+  "1796326950508": {
+   "Question": "Correct the extra particle in Wǒ kěyǐ bu kěyǐ jìnlái ma?",
+   "Answer": "我可以不可以进来？Wǒ kěyǐ bu kěyǐ jìnlái?",
+   "ExampleBack": "我可以不可以进来？ Wǒ kěyǐ bu kěyǐ jìnlái? (May I come in or not?)<div class=\"sndrow\">[sound:u19_keyi_bu_keyi.mp3]</div>"
+  },
+  "1794575172693": {
+   "Question": "At a café, what is the customer asking for in Lái yì bēi shuǐ?",
+   "Answer": "A glass of water."
+  },
+  "1795178194263": {
+   "Question": "Order a glass of water. Start with lái.",
+   "Answer": "来一杯水。Lái yì bēi shuǐ."
+  },
+  "1794575172778": {
+   "Question": "Complete “I know how to speak Chinese.” Wǒ ___ shuō Zhōngwén. Emphasize a learned skill.",
+   "Answer": "会 · huì"
+  },
+  "1794575172779": {
+   "Question": "Say “He may be busy.” Add kěnéng to Tā hěn máng. Start with tā.",
+   "Answer": "他可能很忙。Tā kěnéng hěn máng."
+  },
+  "1794575172780": {
+   "Question": "Complete “She would like some tea.” Tā ___ hē chá. Express a wish softly.",
+   "Answer": "想 · xiǎng"
+  },
+  "1794575172781": {
+   "Question": "Make Tā kěyǐ hē chá a prohibition using one extra syllable.",
+   "Answer": "她不可以喝茶。Tā bù kěyǐ hē chá."
+  },
+  "1794575172782": {
+   "Question": "Ask “May I come in?” Start with kěyǐ and use a final particle.",
+   "Answer": "可以进来吗？Kěyǐ jìnlái ma?"
+  },
+  "1796326950486": {
+   "Question": "Say “We’re allowed to come in.” Add kěyǐ to Wǒmen jìnlái.",
+   "Answer": "我们可以进来。Wǒmen kěyǐ jìnlái."
+  },
+  "1796326950488": {
+   "Question": "What does yào express in Wǒ yào hē shuǐ at a café?",
+   "Answer": "A desire to drink water."
+  },
+  "1796326950528": {
+   "Question": "In Wǒ néng shuō Zhōngwén, what does néng express?",
+   "Answer": "The ability to speak Chinese."
+  },
+  "1796326950530": {
+   "Question": "What does huì express in Wǒ huì shuō Zhōngwén when discussing your skills?",
+   "Answer": "I know how to speak Chinese."
+  },
+  "1796326950532": {
+   "Question": "The host grants permission. Translate Nǐ kěyǐ jìnlái.",
+   "Answer": "You may come in."
+  },
+  "1796326950534": {
+   "Question": "What does kěnéng express in Tā kěnéng hěn máng?",
+   "Answer": "Possibility. He may be busy."
+  },
+  "1796326950536": {
+   "Question": "Complete “I’m willing to go.” Wǒ ___ qù.",
+   "Answer": "愿意 · yuànyì",
+   "ExampleBack": "我愿意去。Wǒ yuànyì qù. (I’m willing to go.)"
+  },
+  "1796326950538": {
+   "Question": "Give advice. “You should drink water.” Nǐ ___ hē shuǐ.",
+   "Answer": "应该 · yīnggāi"
+  },
+  "1796326950540": {
+   "Question": "Complete “I need to drink water” with a two-syllable verb. Wǒ ___ hē shuǐ.",
+   "Answer": "需要 · xūyào"
+  },
+  "1794575172784": {
+   "Question": "Who should read in Qǐng nǐmen dú yi dú?",
+   "Answer": "你们 · nǐmen (all of you)"
+  },
+  "1796326950502": {
+   "Question": "Add one syllable to make Hē chá a polite invitation.",
+   "Answer": "请喝茶。Qǐng hē chá."
+  },
+  "1796326950504": {
+   "Question": "Invite someone at the door to enter in two syllables.",
+   "Answer": "请进。Qǐng jìn."
+  },
+  "1796326950510": {
+   "Question": "Arrange “I invite you all to come in.” Nǐmen / jìnlái / wǒ / qǐng.",
+   "Answer": "我请你们进来。Wǒ qǐng nǐmen jìnlái.",
+   "ExampleBack": "我请你们进来。 Wǒ qǐng nǐmen jìnlái. (I invite you all to come in.)<div class=\"sndrow\">[sound:l2_wo_qing_nimen_jinlai.mp3]</div>"
+  },
+  "1796326950512": {
+   "Question": "Make Wǒ qǐng nǐmen jìnlái a direct request by dropping one word.",
+   "Answer": "请你们进来。Qǐng nǐmen jìnlái."
+  },
+  "1796679998288": {
+   "Question": "What are you asked to do in Qǐng nǐmen dú yi dú?",
+   "Answer": "Read a little."
+  },
+  "1794575172785": {
+   "Question": "Ask “Who is he?” Start with tā.",
+   "Answer": "他是谁？Tā shì shéi?"
+  },
+  "1794575172786": {
+   "Question": "Turn Nǐ hē chá into “What are you drinking?”",
+   "Answer": "你喝什么？Nǐ hē shénme?"
+  },
+  "1795023283988": {
+   "Question": "Answer Zhè shì shénme? with “This is tea.”",
+   "Answer": "这是茶。Zhè shì chá."
+  },
+  "1795454928521": {
+   "Question": "Use dú twice with a syllable between them to say “read a little”.",
+   "Answer": "读一读 · dú yi dú"
+  },
+  "1795454928523": {
+   "Question": "How does Kàn yi kàn soften the request Kàn?",
+   "Answer": "It asks for a quick look."
+  },
+  "1795456473527": {
+   "Question": "Someone enters the room you’re in. Complete Tā ___ le using jìn and lái.",
+   "Answer": "进来 · jìnlái"
+  },
+  "1795456473529": {
+   "Question": "Someone goes downstairs away from you. Complete Tā xià___ le.",
+   "Answer": "去 · qù"
+  },
+  "1795457529388": {
+   "Question": "Complete “start class”. Shàng ___.",
+   "Answer": "课 · kè"
+  },
+  "1795457529390": {
+   "Question": "Your teacher says Xiàkè le! What does that mean?",
+   "Answer": "Class is over."
+  },
+  "1795549127952": {
+   "Question": "Announce that class is starting now. Add one syllable to shàngkè.",
+   "Answer": "上课了！Shàngkè le!"
+  },
+  "1796062323866": {
+   "Question": "On the phone, ask “Is your dad there?” Start with nǐ bàba.",
+   "Answer": "你爸爸在吗？Nǐ bàba zài ma?"
+  },
+  "1796062323868": {
+   "Question": "On the phone, what does Tā bú zài mean?",
+   "Answer": "He’s not there."
+  },
+  "1796062323872": {
+   "Question": "Say “Is your dad there?” Focus on the final syllable.",
+   "Answer": "你爸爸在吗？Nǐ bàba zài ma? Keep ma short and light."
+  },
+  "1796062323876": {
+   "Question": "Say “He’s not there.” Focus on the tone of the negative.",
+   "Answer": "他不在。Tā bú zài."
+  },
+  "1796062323878": {
+   "Question": "Ask “Where is Teacher Chen?” Use the northern form of “where”.",
+   "Answer": "陈老师在哪儿？Chén lǎoshī zài nǎr?"
+  },
+  "1796062323880": {
+   "Question": "Translate Shū zài nǎr?",
+   "Answer": "Where is the book?"
+  },
+  "1796670070326": {
+   "Question": "Say “the first one” using the general measure word.",
+   "Answer": "第一个 · dì yī ge"
+  },
+  "1796670070328": {
+   "Question": "What position does dì yī mean?",
+   "Answer": "First."
+  },
+  "1796670070330": {
+   "Question": "Ask “How many books?” in three syllables.",
+   "Answer": "几本书？Jǐ běn shū?"
+  },
+  "1796670070332": {
+   "Question": "What information does Jǐ ge rén lái? ask for?",
+   "Answer": "How many people are coming."
+  },
+  "1796670070334": {
+   "Question": "Arrange “Please say it again.” Yí biàn / shuō / qǐng / zài.",
+   "Answer": "请再说一遍。Qǐng zài shuō yí biàn."
+  },
+  "1796670070336": {
+   "Question": "How much should you reread when you hear Zài dú yí biàn?",
+   "Answer": "Read it all the way through once more."
+  },
+  "1796670070338": {
+   "Question": "Order a glass of water. Start with wǒ.",
+   "Answer": "我要一杯水。Wǒ yào yì bēi shuǐ."
+  },
+  "1796670070340": {
+   "Question": "At a café, translate Wǒ yào hē shuǐ.",
+   "Answer": "I want to drink water."
+  },
+  "1700000001007": {
+   "Question": "In mā, what does the bar above a indicate?",
+   "Answer": "A high, level first tone."
+  },
+  "1700000001010": {
+   "Question": "What does Pinyin tell you about a Mandarin word?",
+   "Answer": "How to pronounce it, including its tones when marked."
+  },
+  "1700000001011": {
+   "Question": "What makes two words homophones?",
+   "Answer": "They sound the same, including tone, but have different meanings."
+  },
+  "1700000001013": {
+   "Question": "Where would you separate the syllables in Xi + an, the city name?",
+   "Answer": "Xi’an"
+  },
+  "1700000001020": {
+   "Question": "What do your lips do at the start of b, p and m?",
+   "Answer": "They close together."
+  },
+  "1700000001026": {
+   "Question": "Where does your tongue tip start for d, t, n and l?",
+   "Answer": "At the ridge just behind the upper teeth."
+  },
+  "1700000001031": {
+   "Question": "Which part of your tongue rises for g, k and h?",
+   "Answer": "The back of the tongue."
+  },
+  "1700000001035": {
+   "Question": "Where does your tongue tip point for zh, ch, sh and r?",
+   "Answer": "Up and slightly back."
+  },
+  "1700000001045": {
+   "Question": "Where is your tongue tip for z, c and s?",
+   "Answer": "Near the back of your lower front teeth."
+  },
+  "1700000001051": {
+   "Question": "How do you shape your lips for the vowel o in bō?",
+   "Answer": "Round your lips. There may be a short w-like glide."
+  },
+  "1700000001052": {
+   "Question": "How do you shape your lips for e in hē?",
+   "Answer": "Keep the tongue back and the lips unrounded."
+  },
+  "1700000001057": {
+   "Question": "Say ai as one syllable. How does the sound move?",
+   "Answer": "Start with an open a and glide toward i.",
+   "ExampleFront": "",
+   "ExampleBack": "ai – start with a, slide to i; a is longer and louder [sound:rv_final_ai.mp3]"
+  },
+  "1700000001067": {
+   "Question": "What do you hear first in the final ua?",
+   "Answer": "A short u glide into a.",
+   "ExampleFront": "",
+   "ExampleBack": "ua – start with u, slide to a [sound:rv_final_ua.mp3]"
+  },
+  "1700000001068": {
+   "Question": "Say guā. How do you move into the a?",
+   "Answer": "Round your lips briefly for u, then open into a.",
+   "ExampleFront": "",
+   "ExampleBack": "ua – u first, then a [sound:rv_final_ua.mp3]"
+  },
+  "1700000001069": {
+   "Question": "Say the final ia in jiā.",
+   "Answer": "Glide quickly from i to a.",
+   "ExampleFront": ""
+  },
+  "1700000001070": {
+   "Question": "Say the final üe in yuè.",
+   "Answer": "Start with rounded lips for ü, then open into e.",
+   "ExampleFront": ""
+  },
+  "1700000001072": {
+   "Question": "What is the initial sound in dà?",
+   "Answer": "d"
+  },
+  "1700000001073": {
+   "Question": "Which final follows the initial in dà?",
+   "Answer": "a"
+  },
+  "1700000001074": {
+   "Question": "What changes in your voice between mā and mà?",
+   "Answer": "Pitch. High and level changes to sharply falling."
+  },
+  "1700000001076": {
+   "Question": "Which vowel do you hear in wǔ?",
+   "Answer": "u"
+  },
+  "1700000001077": {
+   "Question": "What part of mā carries its tone?",
+   "Answer": "The vowel a."
+  },
+  "1700000001078": {
+   "Question": "Which consonant comes before the vowel in é?",
+   "Answer": "None. It starts with a vowel."
+  },
+  "1700000001079": {
+   "Question": "How is the vowel i written as a syllable on its own?",
+   "Answer": "yi"
+  },
+  "1700000001081": {
+   "Question": "Say ma in tones 1 through 4 in order.",
+   "Answer": "mā · má · mǎ · mà"
+  },
+  "1700000001100": {
+   "Question": "Add the fourth tone to hao.",
+   "Answer": "hào",
+   "ExampleBack": "好 hǎo → 号 hào"
+  },
+  "1700000001112": {
+   "Question": "Which initial has a strong puff of air, b or p?",
+   "Answer": "p"
+  },
+  "1700000001113": {
+   "Question": "Which initial has a strong puff of air, d or t?",
+   "Answer": "t"
+  },
+  "1796064051667": {
+   "Question": "Say er in tones 1 through 4.",
+   "Answer": "ēr · ér · ěr · èr"
+  },
+  "1796064051677": {
+   "Question": "Say “where?” with the northern r ending.",
+   "Answer": "哪儿 · nǎr (one syllable)"
+  },
+  "1796670070296": {
+   "Question": "How do you shape your mouth for a in mā?",
+   "Answer": "Jaw open, tongue low."
+  },
+  "1796670070298": {
+   "Question": "How do you shape your lips for i in mī?",
+   "Answer": "Spread them slightly."
+  },
+  "1796670070300": {
+   "Question": "How do you shape your lips for u in wǔ?",
+   "Answer": "Round them and bring them forward."
+  },
+  "1796670070302": {
+   "Question": "How do you make ü starting from i?",
+   "Answer": "Keep the tongue forward and round the lips."
+  },
+  "1796713426424": {
+   "Question": "Which vowel takes the mark in the third tone of lü?",
+   "Answer": "ü → lǚ",
+   "ExampleBack": "女 nǚ · 旅 lǚ"
+  },
+  "1700000001124": {
+   "Question": "Which initial has a strong puff of air, g or k?",
+   "Answer": "k"
+  },
+  "1700000001132": {
+   "Question": "Where does your tongue touch at the end of ān?",
+   "Answer": "The tip touches the ridge behind the upper teeth."
+  },
+  "1700000001133": {
+   "Question": "Where does your tongue touch at the end of āng?",
+   "Answer": "The back of the tongue touches the soft palate."
+  },
+  "1700000001135": {
+   "Question": "Say nǐ hǎo naturally. How does the first syllable sound?",
+   "Answer": "Like ní (rising) before the next third tone."
+  },
+  "1700000001137": {
+   "Question": "How does the first syllable of hěn gāo sound in ordinary speech?",
+   "Answer": "Low, usually without a final rise."
+  },
+  "1700000001139": {
+   "Question": "How do you finish shī after the sh sound?",
+   "Answer": "Keep the tongue slightly curled back and add voice."
+  },
+  "1700000001140": {
+   "Question": "Say guō. What glide links g to o?",
+   "Answer": "A brief u glide.",
+   "ExampleFront": "",
+   "ExampleBack": "uo [sound:rv_final_uo.mp3]"
+  },
+  "1795457529386": {
+   "Question": "How do you finish sī after the s sound?",
+   "Answer": "Keep the tongue forward and add voice without an “ee” sound."
+  },
+  "1796063114610": {
+   "Question": "What vowel do you hear in yī?",
+   "Answer": "A clear i sound, as in “see”."
+  },
+  "1796063114614": {
+   "Question": "Say “to want” in one syllable.",
+   "Answer": "要 · yào (falling)"
+  },
+  "1700000001143": {
+   "Question": "Say “one cup” aloud. What tone does “one” take before bēi?",
+   "Answer": "Fourth tone · yì bēi"
+  },
+  "1700000001144": {
+   "Question": "Say “once through”. What tone does “one” take before biàn?",
+   "Answer": "Second tone · yí biàn"
+  },
+  "1700000001146": {
+   "Question": "How do you spell the final ia as a syllable on its own?",
+   "Answer": "ya"
+  },
+  "1700000001148": {
+   "Question": "How do you spell the final ua as a syllable on its own?",
+   "Answer": "wa"
+  },
+  "1700000001149": {
+   "Question": "How do you spell üe as a syllable on its own?",
+   "Answer": "yue"
+  },
+  "1700000001150": {
+   "Question": "Where does the apostrophe go when joining Tiān and ān?",
+   "Answer": "Tiān’ān"
+  },
+  "1700000001249": {
+   "Question": "Spell the standalone vowel a with the second tone.",
+   "Answer": "á"
+  },
+  "1700000001253": {
+   "Question": "Say the standalone syllable è. What do your lips do?",
+   "Answer": "Stay unrounded as your pitch falls."
+  },
+  "1700000001254": {
+   "Question": "Which glide begins ya?",
+   "Answer": "A short i glide."
+  },
+  "1700000001255": {
+   "Question": "Which glide begins wa?",
+   "Answer": "A short u glide."
+  },
+  "1700000001256": {
+   "Question": "Which vowel is written as u in yu?",
+   "Answer": "ü"
+  },
+  "1796326950514": {
+   "Question": "Say the number one in isolation.",
+   "Answer": "一 · yī (high and level)"
+  },
+  "1796326950516": {
+   "Question": "Say eleven. What tone does the last syllable take?",
+   "Answer": "十一 · shíyī (first tone on yī)"
+  },
+  "1796326950518": {
+   "Question": "Say “first”. What tone does the number take after dì?",
+   "Answer": "第一 · dìyī (first tone on yī)"
+  },
+  "1796713430424": {
+   "Question": "Spell the standalone final ai in the fourth tone.",
+   "Answer": "ài"
+  },
+  "1796713432424": {
+   "Question": "Spell the standalone final an in the first tone.",
+   "Answer": "ān"
+  },
+  "1796063114604": {
+   "Question": "Say “don’t” using the two-syllable negative command.",
+   "Answer": "不要 · bú yào"
+  },
+  "1796063114608": {
+   "Question": "Say “Don’t come!” in three syllables.",
+   "Answer": "不要来。Bú yào lái."
+  },
+  "1796664874999": {
+   "Question": "Say jiàn. Where does the tongue finish?",
+   "Answer": "At the ridge behind the upper teeth for n."
+  },
+  "1796664875001": {
+   "Question": "Say lán. How does the syllable end?",
+   "Answer": "With the tongue tip up for n and a rising tone."
+  },
+  "1796664875003": {
+   "Question": "Say láng. How does the syllable end?",
+   "Answer": "With the back of the tongue up for ng and a rising tone."
+  },
+  "1796664875005": {
+   "Question": "Say wèn. What pitch movement do you need?",
+   "Answer": "A sharp fall."
+  },
+  "1796713436424": {
+   "Question": "What tone does bù take immediately before a fourth tone?",
+   "Answer": "Second tone · bú"
+  },
+  "1700000001235": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "3rd · 1st",
+   "WordSound": "[sound:rv_ma3_ma1.mp3]",
+   "ExampleBack": "Example: 马 mǎ (horse) · 妈 mā (mom)"
+  },
+  "1700000001236": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "1st · 2nd",
+   "WordSound": "[sound:rv_yi1_yi2.mp3]",
+   "ExampleBack": "Example: 一 yī (one) · 姨 yí (aunt)"
+  },
+  "1700000001237": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "3rd · 2nd",
+   "WordSound": "[sound:rv_du3_du2.mp3]",
+   "ExampleBack": "Example: 赌 dǔ (to bet) · 读 dú (to read)"
+  },
+  "1700000001238": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "4th · 3rd",
+   "WordSound": "[sound:rv_mu4_mu3.mp3]",
+   "ExampleBack": "Example: 木 mù (wood) · 母 mǔ (mother)"
+  },
+  "1700000001239": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "4th · 3rd",
+   "WordSound": "[sound:rv_li4_li3.mp3]",
+   "ExampleBack": "Example: 力 lì (strength) · 里 lǐ (inside)"
+  },
+  "1700000001240": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "3rd · 2nd",
+   "WordSound": "[sound:rv_yu3_yu2.mp3]",
+   "ExampleBack": "Example: 雨 yǔ (rain) · 鱼 yú (fish)"
+  },
+  "1700000001241": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "3rd · 4th",
+   "WordSound": "[sound:rv_ba3_ba4.mp3]",
+   "ExampleBack": "Example: 把 bǎ · 爸 bà (father)"
+  },
+  "1700000001242": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "dà – no puff; tà – puff.",
+   "WordSound": "[sound:rv_da4_ta4.mp3]",
+   "ExampleBack": "Example: 大 dà (big) · 踏 tà (to stomp)"
+  },
+  "1700000001243": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "fǎ – f with teeth on the lip; mǎ – m with lips closed.",
+   "WordSound": "[sound:rv_fa3_ma3.mp3]",
+   "ExampleBack": "Example: 法 fǎ (law) · 马 mǎ (horse)"
+  },
+  "1700000001244": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "lì – final i; lǜ – final ü.",
+   "WordSound": "[sound:rv_li4_lv4.mp3]",
+   "ExampleBack": "Example: 力 lì (strength) · 绿 lǜ (green)"
+  },
+  "1700000001245": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "bó – no puff; pó – puff.",
+   "WordSound": "[sound:rv_bo2_po2.mp3]",
+   "ExampleBack": "Example: 伯 bó (uncle) · 婆 pó (mother-in-law)"
+  },
+  "1700000001246": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "dǔ – no puff; tǔ – puff.",
+   "WordSound": "[sound:rv_du3_tu3.mp3]",
+   "ExampleBack": "Example: 赌 dǔ (to bet) · 土 tǔ (earth)"
+  },
+  "1700000001247": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "mò – final o; mù – final u.",
+   "WordSound": "[sound:rv_mo4_mu4.mp3]",
+   "ExampleBack": "Example: 墨 mò (ink) · 木 mù (wood)"
+  },
+  "1700000001248": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "nǚ – final ü; nǔ – final u.",
+   "WordSound": "[sound:rv_nv3_nu3.mp3]",
+   "ExampleBack": "Example: 女 nǚ (female) · 努 nǔ (to exert oneself)"
+  },
+  "1795456473967": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "4th · 1st",
+   "WordSound": "[sound:rv_xia4_xia1.mp3]",
+   "ExampleBack": "Example: 下 xià (down) · 虾 xiā (shrimp)"
+  },
+  "1795456473969": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "3rd · 2nd",
+   "WordSound": "[sound:rv_shui3_shui2.mp3]",
+   "ExampleBack": "Example: 水 shuǐ (water) · 谁 shuí (who)"
+  },
+  "1795456473975": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "1st · 4th",
+   "WordSound": "[sound:rv_xin1_xin4.mp3]",
+   "ExampleBack": "Example: 心 xīn (heart) · 信 xìn (letter)"
+  },
+  "1795456473977": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "2nd · 3rd",
+   "WordSound": "[sound:rv_ling2_ling3.mp3]",
+   "ExampleBack": "Example: 零 líng (zero) · 领 lǐng (collar)"
+  },
+  "1795456473979": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "üe · ie",
+   "WordSound": "[sound:rv_yue4_ye4.mp3]",
+   "ExampleBack": "Example: 月 yuè (month) · 夜 yè (night)"
+  },
+  "1795456473981": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "jiǎo – final iao; jiǔ – final iu.",
+   "WordSound": "[sound:rv_jiao3_jiu3.mp3]",
+   "ExampleBack": "Example: 脚 jiǎo (foot) · 九 jiǔ (nine)"
+  },
+  "1795456473983": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "3rd · 4th",
+   "WordSound": "[sound:rv_xiao3_xiao4.mp3]",
+   "ExampleBack": "Example: 小 xiǎo (small) · 笑 xiào (to laugh)"
+  },
+  "1795456473987": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "jìn – final in; jìng – final ing.",
+   "WordSound": "[sound:rv_jin4_jing4.mp3]",
+   "ExampleBack": "Example: 进 jìn (to enter) · 静 jìng (quiet)"
+  },
+  "1795456473989": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "qián – final ian; quán – final üan.",
+   "WordSound": "[sound:rv_qian2_quan2.mp3]",
+   "ExampleBack": "Example: 钱 qián (money) · 全 quán (whole)"
+  },
+  "1795457529336": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "1st · 3rd",
+   "WordSound": "[sound:rv_juan1_juan3.mp3]",
+   "ExampleBack": "Example: 捐 juān (to donate) · 卷 juǎn (roll)"
+  },
+  "1796062323882": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "zài – no puff; cài – puff.",
+   "WordSound": "[sound:rv_zai4_cai4.mp3]",
+   "ExampleBack": "Example: zài (to be at a place) · cài (vegetables)"
+  },
+  "1796062323886": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "zǎo – tongue tip behind the teeth; zhǎo – tongue tip curled up and back.",
+   "WordSound": "[sound:rv_zao3_zhao3.mp3]",
+   "ExampleBack": "Example: zǎo (early) · zhǎo (to look for)"
+  },
+  "1796062323890": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "cí – tongue tip behind the teeth; chí – tongue tip curled up and back.",
+   "WordSound": "[sound:rv_ci2_chi2.mp3]",
+   "ExampleBack": "Example: cí (word) · chí (late)"
+  },
+  "1796062323894": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "sì – tongue tip behind the teeth; shì – tongue tip curled up and back.",
+   "WordSound": "[sound:rv_si4_shi4.mp3]",
+   "ExampleBack": "Example: sì (four) · shì (to be)"
+  },
+  "1796062323898": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "zū – no puff; cū – puff.",
+   "WordSound": "[sound:rv_zu1_cu1.mp3]",
+   "ExampleBack": "Example: zū (to rent) · cū (thick)"
+  },
+  "1796062323902": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "zú – tongue tip behind the teeth; zhú – tongue tip curled up and back.",
+   "WordSound": "[sound:rv_zu2_zhu2.mp3]",
+   "ExampleBack": "Example: zú (foot) · zhú (bamboo)"
+  },
+  "1796062323906": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "cūn – tongue tip behind the teeth; chūn – tongue tip curled up and back.",
+   "WordSound": "[sound:rv_cun1_chun1.mp3]",
+   "ExampleBack": "Example: cūn (village) · chūn (spring)"
+  },
+  "1796062323910": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "sān – tongue tip behind the teeth; shān – tongue tip curled up and back.",
+   "WordSound": "[sound:rv_san1_shan1.mp3]",
+   "ExampleBack": "Example: sān (three) · shān (mountain)"
+  },
+  "1796062323914": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "zī – no puff; cī – puff.",
+   "WordSound": "[sound:rv_zi_ci.mp3]",
+   "ExampleBack": "zī · cī<div class=\"sndrow\"></div>"
+  },
+  "1796062323918": {
+   "Question": "How do you pronounce qing in the four tones?"
+  },
+  "1796062323922": {
+   "Question": "How do you pronounce wen in the four tones?"
+  },
+  "1796062323926": {
+   "Question": "How do you pronounce zuo in the four tones?"
+  },
+  "1796062323930": {
+   "Question": "How do you pronounce zai in the 1st, 3rd and 4th tones?"
+  },
+  "1796062323934": {
+   "Question": "How do you pronounce jian in the 1st, 3rd and 4th tones?"
+  },
+  "1796670070304": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "bǎo – no puff; pǎo – puff.",
+   "WordSound": "[sound:rv_bao3_pao3.mp3]",
+   "ExampleBack": "bǎo · pǎo<div class=\"sndrow\"></div>"
+  },
+  "1796670070306": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "jiǔ – j, tongue pressed to the hard palate; xiǔ – x, air hisses through the gap.",
+   "WordSound": "[sound:rv_jiu3_xiu3.mp3]",
+   "ExampleBack": "jiǔ · xiǔ<div class=\"sndrow\"></div>"
+  },
+  "1796670070308": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "sì – tongue tip behind the teeth; xì – air hisses through the gap.",
+   "WordSound": "[sound:rv_si4_xi4.mp3]",
+   "ExampleBack": "sì · xì<div class=\"sndrow\"></div>"
+  },
+  "1796670070310": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "duì – no puff; tuì – puff.",
+   "WordSound": "[sound:rv_dui4_tui4.mp3]",
+   "ExampleBack": "duì · tuì<div class=\"sndrow\"></div>"
+  },
+  "1796670070312": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "zhǎo – tongue tip curled up and back; chǎo – same, with a puff.",
+   "WordSound": "[sound:rv_zhao3_chao3.mp3]",
+   "ExampleBack": "zhǎo · chǎo<div class=\"sndrow\"></div>"
+  },
+  "1796670070314": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "sī – tongue tip behind the teeth; shī – tongue tip curled up and back.",
+   "WordSound": "[sound:rv_si1_shi1.mp3]",
+   "ExampleBack": "sī · shī<div class=\"sndrow\"></div>"
+  },
+  "1796670070316": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "guǎn – g, tongue back, no puff; juǎn – j, tongue pressed to the hard palate.",
+   "WordSound": "[sound:rv_guan3_juan3.mp3]",
+   "ExampleBack": "guǎn · juǎn<div class=\"sndrow\"></div>"
+  },
+  "1796670070318": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "gū – no puff; kū – puff.",
+   "WordSound": "[sound:rv_gu1_ku1.mp3]",
+   "ExampleBack": "gū · kū<div class=\"sndrow\"></div>"
+  },
+  "1796670070320": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "jiāng – j, no puff; qiāng – q, puff.",
+   "WordSound": "[sound:rv_jiang1_qiang1.mp3]",
+   "ExampleBack": "jiāng · qiāng<div class=\"sndrow\"></div>"
+  },
+  "1796670070322": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "zǐ – z, tongue tip behind the teeth; jǐ – j, tongue pressed to the hard palate.",
+   "WordSound": "[sound:rv_zi3_ji3.mp3]",
+   "ExampleBack": "zǐ · jǐ<div class=\"sndrow\"></div>"
+  },
+  "1796670070324": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "guō – final uo; guā – final ua.",
+   "WordSound": "[sound:rv_guo1_gua1.mp3]",
+   "ExampleBack": "guō · guā<div class=\"sndrow\"></div>"
+  },
+  "1796679986288": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "cī (brief closure, then a puff) · sī (continuous hiss)",
+   "WordSound": "[sound:rv_ci_si.mp3]",
+   "ExampleBack": "cī · sī<div class=\"sndrow\"></div>"
+  },
+  "1700000001287": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "k – puff of air; g – no puff.",
+   "WordSound": "[sound:rv_kan_gan.mp3]",
+   "ExampleBack": "Example: 看 kàn (to look) · 干 gàn (to do)"
+  },
+  "1700000001288": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "k – puff of air; g – no puff.",
+   "WordSound": "[sound:rv_kou_gou.mp3]",
+   "ExampleBack": "Example: 口 kǒu (mouth) · 狗 gǒu (dog)"
+  },
+  "1700000001289": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "f – teeth on the lower lip; h – tongue back raised.",
+   "WordSound": "[sound:rv_fei_hei.mp3]",
+   "ExampleBack": "Example: 飞 fēi (to fly) · 黑 hēi (black)"
+  },
+  "1795456473963": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "j – no puff of air; q – puff of air.",
+   "WordSound": "[sound:rv_ji1_qi1.mp3]",
+   "ExampleBack": "Example: 鸡 jī (chicken) · 七 qī (seven)"
+  },
+  "1795456473965": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "j – no puff of air; q – puff of air.",
+   "WordSound": "[sound:rv_jiao4_qiao1.mp3]",
+   "ExampleBack": "Example: 教 jiào (to teach) · 敲 qiāo (to knock)"
+  },
+  "1795456473971": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "j – tongue pressed up to the hard palate; x – tongue lifted close, no touch.",
+   "WordSound": "[sound:rv_jue2_xue2.mp3]",
+   "ExampleBack": "Example: 觉 jué (to feel) · 学 xué (to learn)"
+  },
+  "1795456473973": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "q – puff of air; x – air hisses through the gap.",
+   "WordSound": "[sound:rv_qing3_xing3.mp3]",
+   "ExampleBack": "Example: 请 qǐng (please) · 醒 xǐng (to wake up)"
+  },
+  "1795456473985": {
+   "Question": "Listen. How do the two initial sounds differ?",
+   "Answer": "sh – tongue tip curled back; j – tongue pressed up to the hard palate.",
+   "WordSound": "[sound:rv_shao1_juan3.mp3]",
+   "ExampleBack": "Example: 捎 shāo (to take along) · 卷 juǎn (roll)"
+  },
+  "1796679980288": {
+   "Question": "Listen. Which two tones do you hear, in order?",
+   "Answer": "4th · 1st",
+   "WordSound": "[sound:rv_jiao4_qiao1.mp3]",
+   "ExampleBack": "教 jiào · 敲 qiāo"
+  },
+  "1796679982288": {
+   "Question": "Listen. Which two finals do you hear, in order?",
+   "Answer": "ao · üan",
+   "WordSound": "[sound:rv_shao1_juan3.mp3]",
+   "ExampleBack": "捎 shāo · 卷 juǎn"
+  },
+  "1700000001170": {
+   "Answer": "dad (two syllables)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我爸爸很好。</div><div class=\"expy\">Wǒ bàba hěn hǎo.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">My dad is very well.</div></div>"
+  },
+  "1700000001197": {
+   "Question": "dad (two syllables)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">My dad is very well.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我爸爸很好。</div><div class=\"expy\">Wǒ bàba hěn hǎo.</div></div>"
+  },
+  "1700000001172": {
+   "Answer": "dad (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我爸很好，谢谢。</div><div class=\"expy\">Wǒ bà hěn hǎo, xièxie.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">My father is very well, thank you.</div></div>"
+  },
+  "1700000001199": {
+   "Question": "dad (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">My father is very well, thank you.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我爸很好，谢谢。</div><div class=\"expy\">Wǒ bà hěn hǎo, xièxie.</div></div>"
+  },
+  "1700000001173": {
+   "Answer": "uncle (father’s older brother)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我伯伯很忙。</div><div class=\"expy\">Wǒ bóbo hěn máng.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">My uncle is very busy.</div></div>"
+  },
+  "1700000001200": {
+   "Question": "uncle (father’s older brother)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">My uncle is very busy.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我伯伯很忙。</div><div class=\"expy\">Wǒ bóbo hěn máng.</div></div>"
+  },
+  "1700000001275": {
+   "Answer": "you (uncommon polite plural)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">您们好吗？</div><div class=\"expy\">Nínmen hǎo ma?</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">How are you (all)? (polite)</div></div>"
+  },
+  "1700000001276": {
+   "Question": "you (uncommon polite plural)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">How are you (all)? (polite)</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">您们好吗？</div><div class=\"expy\">Nínmen hǎo ma?</div></div>"
+  },
+  "1700000001312": {
+   "Answer": "very (when emphasized)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我很忙。</div><div class=\"expy\">Wǒ hěn máng.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">I’m busy.</div></div>"
+  },
+  "1700000001315": {
+   "Question": "very (when emphasized)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">I’m busy.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我很忙。</div><div class=\"expy\">Wǒ hěn máng.</div></div>"
+  },
+  "1700000001169": {
+   "Answer": "hello",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">你好！</div><div class=\"expy\">Nǐ hǎo!</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">Hello!</div></div>"
+  },
+  "1700000001196": {
+   "Question": "hello",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">Hello!</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">你好！</div><div class=\"expy\">Nǐ hǎo!</div></div>"
+  },
+  "1700000001176": {
+   "Answer": "two (counting aloud)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">一、二、三。</div><div class=\"expy\">Yī, èr, sān.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">One, two, three.</div></div>"
+  },
+  "1700000001203": {
+   "Question": "two (counting aloud)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">One, two, three.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">一、二、三。</div><div class=\"expy\">Yī, èr, sān.</div></div>"
+  },
+  "1700000001334": {
+   "Answer": "zero",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">现在是零度。</div><div class=\"expy\">Xiànzài shì líng dù.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">It’s zero degrees now.</div></div>"
+  },
+  "1700000001345": {
+   "Question": "zero",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">It’s zero degrees now.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">现在是零度。</div><div class=\"expy\">Xiànzài shì líng dù.</div></div>"
+  },
+  "1794575172674": {
+   "Answer": "this one",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">这个多少钱？</div><div class=\"expy\">Zhège duōshao qián?</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">How much is this?</div></div>"
+  },
+  "1794575172675": {
+   "Question": "this one",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">How much is this?</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">这个多少钱？</div><div class=\"expy\">Zhège duōshao qián?</div></div>"
+  },
+  "1794575172758": {
+   "Answer": "a lifetime",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">她一生都在教书。</div><div class=\"expy\">Tā yìshēng dōu zài jiāoshū.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">She taught all her life.</div></div>"
+  },
+  "1794575172759": {
+   "Question": "a lifetime",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">She taught all her life.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">她一生都在教书。</div><div class=\"expy\">Tā yìshēng dōu zài jiāoshū.</div></div>"
+  },
+  "1797271810968": {
+   "Answer": "to have the surname",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我姓陈。</div><div class=\"expy\">Wǒ xìng Chén.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">My surname is Chen.</div></div>"
+  },
+  "1797271810970": {
+   "Question": "to have the surname",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">My surname is Chen.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我姓陈。</div><div class=\"expy\">Wǒ xìng Chén.</div></div>"
+  },
+  "1795456473539": {
+   "Answer": "to go up (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">他上楼了。</div><div class=\"expy\">Tā shàng lóu le.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">He went upstairs.</div></div>",
+   "WordSound": "[sound:u20_shang4.mp3]"
+  },
+  "1795456473541": {
+   "Question": "to go up (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">He went upstairs.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">他上楼了。</div><div class=\"expy\">Tā shàng lóu le.</div></div>",
+   "WordSound": "[sound:u20_shang4.mp3]"
+  },
+  "1795456473547": {
+   "Answer": "to go down (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">她下楼了。</div><div class=\"expy\">Tā xià lóu le.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">She went downstairs.</div></div>",
+   "WordSound": "[sound:u20_xia4.mp3]"
+  },
+  "1795456473549": {
+   "Question": "to go down (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">She went downstairs.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">她下楼了。</div><div class=\"expy\">Tā xià lóu le.</div></div>",
+   "WordSound": "[sound:u20_xia4.mp3]"
+  },
+  "1795456473563": {
+   "Answer": "to cross (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">他过马路。</div><div class=\"expy\">Tā guò mǎlù.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">He crosses the street.</div></div>"
+  },
+  "1795456473565": {
+   "Question": "to cross (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">He crosses the street.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">他过马路。</div><div class=\"expy\">Tā guò mǎlù.</div></div>"
+  },
+  "1795456473571": {
+   "Answer": "to rise (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">他起来了。</div><div class=\"expy\">Tā qǐlái le.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">He got up.</div></div>"
+  },
+  "1795456473573": {
+   "Question": "to rise (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">He got up.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">他起来了。</div><div class=\"expy\">Tā qǐlái le.</div></div>"
+  },
+  "1795456473611": {
+   "Answer": "to feel or think (first syllable of the two-syllable verb)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我觉得很好。</div><div class=\"expy\">Wǒ juéde hěn hǎo.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">I think it is very good.</div></div>"
+  },
+  "1795456473613": {
+   "Question": "to feel or think (first syllable of the two-syllable verb)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">I think it is very good.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我觉得很好。</div><div class=\"expy\">Wǒ juéde hěn hǎo.</div></div>"
+  },
+  "1795456473643": {
+   "Answer": "collar (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">这是圆领。</div><div class=\"expy\">Zhè shì yuánlǐng.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">This is a round neckline.</div></div>"
+  },
+  "1795456473645": {
+   "Question": "collar (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">This is a round neckline.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">这是圆领。</div><div class=\"expy\">Zhè shì yuánlǐng.</div></div>"
+  },
+  "1795456473715": {
+   "Answer": "to learn (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我学汉语。</div><div class=\"expy\">Wǒ xué Hànyǔ.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">I learn Chinese.</div></div>"
+  },
+  "1795456473717": {
+   "Question": "to learn (one syllable)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">I learn Chinese.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我学汉语。</div><div class=\"expy\">Wǒ xué Hànyǔ.</div></div>"
+  },
+  "1795456473739": {
+   "Answer": "body, health",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">她的身体很好。</div><div class=\"expy\">Tā de shēntǐ hěn hǎo.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">She is in good health.</div></div>"
+  },
+  "1795456473741": {
+   "Question": "body, health",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">She is in good health.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">她的身体很好。</div><div class=\"expy\">Tā de shēntǐ hěn hǎo.</div></div>"
+  },
+  "1795456473835": {
+   "Answer": "to study (two syllables)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">我学习汉语。</div><div class=\"expy\">Wǒ xuéxí Hànyǔ.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">I study Chinese.</div></div>"
+  },
+  "1795456473837": {
+   "Question": "to study (two syllables)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">I study Chinese.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">我学习汉语。</div><div class=\"expy\">Wǒ xuéxí Hànyǔ.</div></div>"
+  },
+  "1795456473883": {
+   "Answer": "UK / Britain",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">她是英国人。</div><div class=\"expy\">Tā shì Yīngguó rén.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">She is British.</div></div>"
+  },
+  "1795456473885": {
+   "Question": "UK / Britain",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">She is British.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">她是英国人。</div><div class=\"expy\">Tā shì Yīngguó rén.</div></div>"
+  },
+  "1795456473959": {
+   "Answer": "to get up (two syllables)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exzh\">她起来了。</div><div class=\"expy\">Tā qǐlái le.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exen\">She got up.</div></div>"
+  },
+  "1795456473961": {
+   "Question": "to get up (two syllables)",
+   "ExampleFront": "<div class=\"vocab-context\"><div class=\"exen\">She got up.</div></div>",
+   "ExampleBack": "<div class=\"vocab-context\"><div class=\"exzh\">她起来了。</div><div class=\"expy\">Tā qǐlái le.</div></div>"
+  }
+ }
+}
