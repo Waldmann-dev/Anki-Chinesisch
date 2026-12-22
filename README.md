@@ -1,3 +1,13 @@
+# Mandarin recall edition · Update 44
+
+[Download the 810-card package](Anki-Chinesisch.apkg) · [Review all 1,235 decisions](audits/recall44-results.tsv) · [Verification](audits/recall44-report.json)
+
+274 revised, 536 unchanged. 425 character reading, handwriting, stroke and component tasks omitted from this edition. The full [original update 43](Anki-Chinesisch-update43.apkg) remains available. Pinyin spelling practice stays. No personal learning history was used. Media references and archive bytes were checked. Recordings were not auditioned individually.
+
+For existing users, back up before updating. Importing the deck does not remove previously installed cards. [Card-ID search for omitted tasks](audits/recall44-excluded.txt) lets you review matches and suspend them locally. Check the selection before changing anything. Use the package for updates, as the quiz TSV files do not carry Anki identity.
+
+## Previous versions and historical documentation
+
 # Anki - Chinese
 
 > **Handbook: [How Learning Works](https://github.com/Waldmann-dev/ANKI-language-MCP/blob/main/HOW_LEARNING_WORKS.md)** — the science of understanding, active recall, spaced repetition, automaticity and transfer, with practical learning and flashcard examples.
@@ -22,7 +32,7 @@ The quiz loads all `cards.tsv` live from this repo. Cards with audio show a 🔊
 
 > **17 Dec 2026 source revision:** 123 existing card rows were refined in 32 source files without adding, removing or reordering rows. The [ID-preserving package updater](scripts/patch_practical_cards.py) uses the original published APKG and records exact matches and skipped rows; the verified package updates 107 existing notes; 16 source revisions could not be matched safely and were skipped. All existing note/card IDs, GUIDs, card scheduling and media were retained. Do not bulk-import TSVs as new notes.
 
-Download **[Anki-Chinesisch.apkg](Anki-Chinesisch.apkg)** (1235 cards, audio + images included), double-click / import in Anki – cards + audio + images come in together, no separate file copying needed.
+Download **[Anki-Chinesisch.apkg](Anki-Chinesisch-update43.apkg)** (1235 cards, audio + images included), double-click / import in Anki – cards + audio + images come in together, no separate file copying needed.
 
 (Alternative: import the individual `cards.tsv` + copy MP3s flat into `collection.media`, see Audio below.)
 

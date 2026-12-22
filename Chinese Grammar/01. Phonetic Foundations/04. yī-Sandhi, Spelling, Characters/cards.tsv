@@ -1,32 +1,20 @@
-Question	Answer	Example
-What happens with yī + 1st / 2nd / 3rd tone?	Becomes 4th tone: yì.	一杯 yì bēi (a cup) [sound:rv_yi_bei.mp3]
-What happens with yī + 4th tone?	Becomes 2nd tone: yí.	一遍 yí biàn (once) [sound:rv_yi_bian.mp3]
-What happens with the i when it stands alone as its own syllable?	Add y before i.	i → yi; in → yin; ing → ying
-How is a diphthong starting with i spelled when it stands as its own syllable?	i becomes y.	ia → ya, ie → ye, ian → yan
-What happens with the u when it stands alone as its own syllable?	wu. Add w before u.	u → wu
-How is a diphthong starting with u spelled when it stands as its own syllable?	u becomes w.	ua → wa, uan → wan
-What happens with the ü when it stands alone or starts a diphthong?	Add y, drop the dots.	ü → yu, üe → yue, üan → yuan
-When do you use an apostrophe in Pinyin?	In multi-syllable words, if a syllable starts with a, o, e, put ' before the vowel.	天安门 Tiān'ān Mén (Tiananmen Gate) [sound:rv_tian_an_men.mp3]
-What happens to ü after n, l?	Dots are kept.	女 nǚ (woman) [sound:rv_nv.mp3]
-Which one-vowel finals stay unchanged as zero-initial syllables?	a, o, e, er.	a, o, e, er [sound:rv_a_tones.mp3]
-How are a, o, e … pronounced as zero-initial syllables?	Exactly as the finals themselves.	a, o, e, er, ai, ei, ao, ou, an, en, ang, eng [sound:rv_a_tones.mp3]
-How are yi, ya, ye … pronounced as zero-initial syllables?	Like i, ia, ie … – the y is only spelling.	yi (-i), ya (-a), ye (-e), yao (-ao), you (-ou), yan (-an), yin (-in), yang (-ang), ying (-ing), yong (-ong) [sound:rv_yi_tones.mp3]
-How are wu, wa, wo … pronounced as zero-initial syllables?	Like u, ua, uo … – the w is only spelling.	wu (-u), wa (-a), wo (-o), wai (-ai), wei (-ei), wan (-an), wen (-en), wang (-ang), weng (-eng) [sound:rv_wu_tones.mp3]
-How are yu, yue, yuan, yun pronounced as zero-initial syllables?	Like ü, üe, üan, ün – the y is only spelling.	yu (-ü), yue (-üe), yuan (-üan), yun (-ün) [sound:rv_yu_tones.mp3]
-How is a Chinese character built?	Strokes – the dots and lines that make up a character.	–
-How is a basic stroke written?	A stroke where the writing direction stays the same from start to end.	一 héng (horizontal stroke)
-How is a derived stroke written?	A stroke where the direction changes while writing.	┐ zhé (turning stroke)
-十 has a horizontal and a vertical stroke — which do you write first?	Horizontal first, then vertical.	十 shí (ten) [sound:rv_shi2.mp3]
-八 has a left-falling and a right-falling stroke — which do you write first?	Left-falling stroke, then right-falling.	八 bā (eight) [sound:rv_ba1.mp3]
-三 has three strokes, one above the other — which one do you write first?	Top to bottom.	三 sān (three) [sound:rv_san.mp3]
-川 has three vertical strokes side by side — which do you write first?	Left to right.	川 chuān (river) [sound:rv_chuan.mp3]
-月 has an outer part and strokes inside — which do you write first?	Outside first, then inside.	月 yuè (moon/month) [sound:rv_yue.mp3]
-山 has a middle stroke and an outer frame — which do you write first?	Inside first, then outside.	山 shān (mountain) [sound:rv_shan.mp3]
-日 has an outer box, a middle stroke and a bottom closing stroke — in which order do you write them?	Outside, inside, then close.	日 rì (sun/day) [sound:rv_ri.mp3]
-小 has a middle stroke and one stroke on each side — which do you write first?	Middle stroke first, then both sides.	小 xiǎo (small) [sound:rv_xiao.mp3]
-玉 has a small dot at the top right — where in the stroke order does the dot go?	Last.	玉 yù (jade) [sound:rv_yu.mp3]
-How is yī pronounced alone?	It stays yī (1st tone).	一 yī (one) [sound:rv_yi.mp3]
-How is yī pronounced at the end of a number?	It stays yī (1st tone).	十一 shíyī (eleven) [sound:u2_shi_yi.mp3]
-How is yī pronounced as an ordinal?	It stays yī (1st tone).	第一 dì-yī (first) [sound:rv_di_yi.mp3]
-Which diphthong finals stay unchanged as zero-initial syllables?	ai, ei, ao, ou.	ai [sound:rv_final_ai.mp3] · ei [sound:rv_final_ei.mp3] · ao [sound:rv_final_ao.mp3] · ou [sound:rv_final_ou.mp3]
-Which nasal finals stay unchanged as zero-initial syllables?	an, en, ang, eng.	安 ān (peace)
+Question	Answer	WordSound	ExampleFront	ExampleBack
+Say “one cup” aloud. What tone does “one” take before bēi?	Fourth tone · yì bēi			一杯 yì bēi (a cup) [sound:rv_yi_bei.mp3]
+Say “once through”. What tone does “one” take before biàn?	Second tone · yí biàn			一遍 yí biàn (once) [sound:rv_yi_bian.mp3]
+What happens with the i when it stands alone as its own syllable?	Add y before i.			i → yi; in → yin; ing → ying
+How do you spell the final ia as a syllable on its own?	ya			ia → ya, ie → ye, ian → yan
+What happens with the u when it stands alone as its own syllable?	wu. Add w before u.			u → wu
+How do you spell the final ua as a syllable on its own?	wa			ua → wa, uan → wan
+How do you spell üe as a syllable on its own?	yue			ü → yu, üe → yue, üan → yuan
+Where does the apostrophe go when joining Tiān and ān?	Tiān’ān			天安门 Tiān'ān Mén (Tiananmen Gate) [sound:rv_tian_an_men.mp3]
+What happens to ü after n, l?	Dots are kept.			女 nǚ (woman) [sound:rv_nv.mp3]
+Spell the standalone vowel a with the second tone.	á			a, o, e, er [sound:rv_a_tones.mp3]
+Say the standalone syllable è. What do your lips do?	Stay unrounded as your pitch falls.			a, o, e, er, ai, ei, ao, ou, an, en, ang, eng [sound:rv_a_tones.mp3]
+Which glide begins ya?	A short i glide.			yi (-i), ya (-a), ye (-e), yao (-ao), you (-ou), yan (-an), yin (-in), yang (-ang), ying (-ing), yong (-ong) [sound:rv_yi_tones.mp3]
+Which glide begins wa?	A short u glide.			wu (-u), wa (-a), wo (-o), wai (-ai), wei (-ei), wan (-an), wen (-en), wang (-ang), weng (-eng) [sound:rv_wu_tones.mp3]
+Which vowel is written as u in yu?	ü			yu (-ü), yue (-üe), yuan (-üan), yun (-ün) [sound:rv_yu_tones.mp3]
+Say the number one in isolation.	一 · yī (high and level)			一 yī (one) [sound:rv_yi.mp3]
+Say eleven. What tone does the last syllable take?	十一 · shíyī (first tone on yī)			十一 shíyī (eleven) [sound:u2_shi_yi.mp3]
+Say “first”. What tone does the number take after dì?	第一 · dìyī (first tone on yī)			第一 dì-yī (first) [sound:rv_di_yi.mp3]
+Spell the standalone final ai in the fourth tone.	ài			ai [sound:rv_final_ai.mp3] · ei [sound:rv_final_ei.mp3] · ao [sound:rv_final_ao.mp3] · ou [sound:rv_final_ou.mp3]
+Spell the standalone final an in the first tone.	ān			安 ān (peace)

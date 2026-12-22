@@ -1,47 +1,46 @@
-Question	Answer	Example
-What does shēngmǔ (声母) do in a syllable?	The starting sound of a syllable.	d in 大 dà (big) [sound:rv_da.mp3]
-What does yùnmǔ (韵母) do in a syllable?	The rest of the syllable.	a in 大 dà (big) [sound:rv_da.mp3]
-What does shēngdiào (声调) do?	It is the melody of a syllable.	妈 mā (mother) · 骂 mà (to scold) [sound:rv_ma1_ma4.mp3]
-What does shēngfú (声符) do?	It is the part of a character that hints at the sound.	马 mǎ in 妈 mā (mother)
-How does a syllable without an initial work?	It is a zero-initial syllable.	五 wǔ (five) [sound:rv_wu.mp3]
-How does a syllable without a final work?	It cannot – the final is mandatory in every syllable.	–
-How is a zero-initial syllable built?	A syllable with no initial, only a final.	鹅 é (goose) [sound:rv_e.mp3]
-How are zero-initial syllables written?	y, w, yu – they are spelling variants for syllables without a real initial.	一 yī (one) [sound:rv_yi.mp3]
-How do tones work in Mandarin?	4 tones + the neutral tone.	妈 mā (mom) [sound:rv_ma1.mp3]
-How are the 4 tones pronounced?	1st high-flat, 2nd rising, 3rd falling-rising, 4th falling.	"<img src=""tone_1st.png""><br><img src=""tone_2nd.png""><br><img src=""tone_3rd.png""><br><img src=""tone_4th.png"">"
-How is the 1st tone marked?	— (flat bar) over the main vowel.	妈 mā (mom) [sound:rv_ma1.mp3]
-How is the 2nd tone marked?	´ (rising) over the main vowel.	麻 má (hemp) [sound:rv_ma2.mp3]
-How is the 3rd tone marked?	ˇ (falling-rising) over the main vowel.	马 mǎ (horse) [sound:rv_ma3.mp3]
-How is the 4th tone marked?	` (falling) over the main vowel.	骂 mà (to scold) [sound:rv_ma4.mp3]
-How is the neutral tone marked?	No mark.	吗 ma (question particle) [sound:rv_ma0.mp3]<br>Sometimes shown as · to mark it as toneless.
-Where is the tone mark if there is only 1 vowel?	Directly over that vowel.	路 lù (road) [sound:rv_lu.mp3]
-Which vowel takes the tone mark when the final contains a or e?	a first, otherwise e.	好 hǎo (good) [sound:rv_hao.mp3]
-Which three vowels come first in the tone-mark order?	a, o, e.	a > o > e.
-"Which vowel gets the tone mark in ""ao""?"	a.	好 hǎo (good) [sound:rv_hao.mp3]
-"Which vowel gets the tone mark in ""ou""?"	o.	够 gòu (enough) [sound:rv_gou.mp3]
-"Which vowel gets the tone mark in ""ei""?"	e.	杯 bēi (cup) [sound:rv_bei.mp3]
-"Which vowel gets the tone mark in ""ia""?"	a.	家 jiā (home) [sound:rv_jia.mp3]
-"Which vowel gets the tone mark in ""uo""?"	o.	国 guó (country) [sound:rv_guo.mp3]
-"Which vowel gets the tone mark in ""ie""?"	e.	别 bié (don't) [sound:rv_bie.mp3]
-"Which vowel gets the tone mark in ""üe""?"	e.	月 yuè (moon/month) [sound:rv_yue.mp3]
-Which vowel takes the tone mark in iu?	u.	"六 liù (six) [sound:rv_liu.mp3] — iu is short for ""iou""."
-Which vowel takes the tone mark in ui?	i.	"贵 guì (expensive) [sound:rv_gui.mp3] — ui is short for ""uei""."
-What happens to the dot when the tone mark is over i?	The dot is replaced by the tone mark.	你 nǐ (you) [sound:rv_ni.mp3]
-How are b and p pronounced differently?	Same place; b – no puff, p – puff of air.	"b – no puff [sound:rv_initial_b.mp3]<br>p – puff of air [sound:rv_initial_p.mp3]<br><img src=""tongue_bilabial.png"">"
-How are d and t pronounced differently?	Same place; d – no puff, t – puff of air.	"d – no puff [sound:rv_initial_d.mp3]<br>t – puff of air [sound:rv_initial_t.mp3]<br><img src=""tongue_alveolar.png"">"
-How are bo, po, mo, fo pronounced?	Written as -o, but said with a short u first.	"bo → buo, po → puo, mo → muo, fo → fuo<div class=""sndrow"">[sound:rv_bo.mp3]</div>"
-What syllable do you hear?	bō	波 bō
-What syllable do you hear?	nǐ	你 nǐ (you)
-What syllable do you hear?	yī	一 yī (one)
-How is the final -er pronounced?	Like 'er' in English 'sister'.	Example: ēr · ér · ěr · èr [sound:rv_final_er.mp3]
-How does -er change with the tones?	The mouth opens more from the 1st to the 4th tone.	Example: ēr · ér · ěr · èr [sound:rv_final_er.mp3]
-What syllables do you hear?	Ēr – ér – ěr – èr.	
-What happens when -er follows another syllable?	They merge into one syllable.	Example: 哪儿 nǎr (where) [sound:rv_erhua_nar.mp3]
-What do you hear?	Nǎr.	哪儿 nǎr (where)
-How do you pronounce: Nǎr?	哪儿 (where)	哪儿 nǎr (where) [sound:rv_erhua_nar.mp3]
-How do you hold your mouth for the 'open mouth' finals?	Mouth open and relaxed, lips spread, tongue low and flat.	-i · a · o · e · er · ai · ei · ao · ou · an · en · ang · eng [sound:rv_group_open.mp3]
-How do you hold your mouth for the 'flat teeth' finals?	Teeth close together, lips spread wide, tongue close to the roof of the mouth.	i · ia · ie · iao · iou · ian · in · iang · ing [sound:rv_group_flat.mp3]
-How do you hold your mouth for the 'closed mouth' finals?	Lips rounded and pushed forward, tongue pulled back.	u · ua · uo · uai · uei · uan · uen · uang · ueng · ong [sound:rv_group_closed.mp3]
-How do you hold your mouth for the 'round mouth' finals?	Lips tightly rounded, tongue forward and close to the roof of the mouth.	ü · üe · üan · ün · iong [sound:rv_group_round.mp3]
-Which three vowels come last in the tone-mark order?	i, u, ü.	i > u > ü.
-How do you write the merged -er syllable in pinyin?	Add r in pinyin.	哪儿 nǎr (where) [sound:rv_erhua_nar.mp3] — the character adds 儿.
+Question	Answer	WordSound	ExampleFront	ExampleBack
+What is the initial sound in dà?	d			d in 大 dà (big) [sound:rv_da.mp3]
+Which final follows the initial in dà?	a			a in 大 dà (big) [sound:rv_da.mp3]
+What changes in your voice between mā and mà?	Pitch. High and level changes to sharply falling.			妈 mā (mother) · 骂 mà (to scold) [sound:rv_ma1_ma4.mp3]
+Which vowel do you hear in wǔ?	u			五 wǔ (five) [sound:rv_wu.mp3]
+What part of mā carries its tone?	The vowel a.			
+Which consonant comes before the vowel in é?	None. It starts with a vowel.			鹅 é (goose) [sound:rv_e.mp3]
+How is the vowel i written as a syllable on its own?	yi			一 yī (one) [sound:rv_yi.mp3]
+How do tones work in Mandarin?	4 tones + the neutral tone.			妈 mā (mom) [sound:rv_ma1.mp3]
+Say ma in tones 1 through 4 in order.	mā · má · mǎ · mà			<img src="tone_1st.png"><br><img src="tone_2nd.png"><br><img src="tone_3rd.png"><br><img src="tone_4th.png">
+How is the 1st tone marked?	— (flat bar) over the main vowel.			妈 mā (mom) [sound:rv_ma1.mp3]
+How is the 2nd tone marked?	´ (rising) over the main vowel.			麻 má (hemp) [sound:rv_ma2.mp3]
+How is the 3rd tone marked?	ˇ (falling-rising) over the main vowel.			马 mǎ (horse) [sound:rv_ma3.mp3]
+How is the 4th tone marked?	` (falling) over the main vowel.			骂 mà (to scold) [sound:rv_ma4.mp3]
+How is the neutral tone marked?	No mark.			吗 ma (question particle) [sound:rv_ma0.mp3]<br>Sometimes shown as · to mark it as toneless.
+Where is the tone mark if there is only 1 vowel?	Directly over that vowel.			路 lù (road) [sound:rv_lu.mp3]
+Which vowel takes the tone mark when the final contains a or e?	a first, otherwise e.			好 hǎo (good) [sound:rv_hao.mp3]
+Add the fourth tone to hao.	hào			好 hǎo → 号 hào
+Which vowel gets the tone mark in "ao"?	a.			好 hǎo (good) [sound:rv_hao.mp3]
+Which vowel gets the tone mark in "ou"?	o.			够 gòu (enough) [sound:rv_gou.mp3]
+Which vowel gets the tone mark in "ei"?	e.			杯 bēi (cup) [sound:rv_bei.mp3]
+Which vowel gets the tone mark in "ia"?	a.			家 jiā (home) [sound:rv_jia.mp3]
+Which vowel gets the tone mark in "uo"?	o.			国 guó (country) [sound:rv_guo.mp3]
+Which vowel gets the tone mark in "ie"?	e.			别 bié (don't) [sound:rv_bie.mp3]
+Which vowel gets the tone mark in "üe"?	e.			月 yuè (moon/month) [sound:rv_yue.mp3]
+Which vowel takes the tone mark in iu?	u.			六 liù (six) [sound:rv_liu.mp3] — iu is short for "iou".
+Which vowel takes the tone mark in ui?	i.			贵 guì (expensive) [sound:rv_gui.mp3] — ui is short for "uei".
+What happens to the dot when the tone mark is over i?	The dot is replaced by the tone mark.			你 nǐ (you) [sound:rv_ni.mp3]
+Which initial has a strong puff of air, b or p?	p			b – no puff [sound:rv_initial_b.mp3]<br>p – puff of air [sound:rv_initial_p.mp3]<br><img src="tongue_bilabial.png">
+Which initial has a strong puff of air, d or t?	t			d – no puff [sound:rv_initial_d.mp3]<br>t – puff of air [sound:rv_initial_t.mp3]<br><img src="tongue_alveolar.png">
+How are bo, po, mo, fo pronounced?	Written as -o, but said with a short u first.			bo → buo, po → puo, mo → muo, fo → fuo<div class="sndrow">[sound:rv_bo.mp3]</div>
+What syllable do you hear?	bō	rv_bo.mp3		波 bō
+What syllable do you hear?	nǐ	rv_ni.mp3		你 nǐ (you)
+What syllable do you hear?	yī	rv_yi.mp3		一 yī (one)
+How is the final -er pronounced?	Like 'er' in English 'sister'.			Example: ēr · ér · ěr · èr [sound:rv_final_er.mp3]
+Say er in tones 1 through 4.	ēr · ér · ěr · èr			Example: ēr · ér · ěr · èr [sound:rv_final_er.mp3]
+What syllables do you hear?	Ēr – ér – ěr – èr.	rv_final_er.mp3		
+What happens when -er follows another syllable?	They merge into one syllable.			Example: 哪儿 nǎr (where) [sound:rv_erhua_nar.mp3]
+What do you hear?	Nǎr.	rv_erhua_nar.mp3		哪儿 nǎr (where)
+Say “where?” with the northern r ending.	哪儿 · nǎr (one syllable)			哪儿 nǎr (where) [sound:rv_erhua_nar.mp3]
+How do you shape your mouth for a in mā?	Jaw open, tongue low.			-i · a · o · e · er · ai · ei · ao · ou · an · en · ang · eng [sound:rv_group_open.mp3]
+How do you shape your lips for i in mī?	Spread them slightly.			i · ia · ie · iao · iou · ian · in · iang · ing [sound:rv_group_flat.mp3]
+How do you shape your lips for u in wǔ?	Round them and bring them forward.			u · ua · uo · uai · uei · uan · uen · uang · ueng · ong [sound:rv_group_closed.mp3]
+How do you make ü starting from i?	Keep the tongue forward and round the lips.			ü · üe · üan · ün · iong [sound:rv_group_round.mp3]
+Which vowel takes the mark in the third tone of lü?	ü → lǚ			女 nǚ · 旅 lǚ
+How do you write the merged -er syllable in pinyin?	Add r in pinyin.			哪儿 nǎr (where) [sound:rv_erhua_nar.mp3] — the character adds 儿.

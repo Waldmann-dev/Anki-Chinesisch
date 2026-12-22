@@ -1,15 +1,15 @@
-Question	Answer	Example
-How are finals starting with u, i, or ü pronounced?	Glide first, then the main vowel.	ua – start with u, slide to a [sound:rv_final_ua.mp3]<br>ia – start with i, slide to a [sound:rv_final_ia.mp3]<br>üe – start with ü, slide to e [sound:rv_final_ue.mp3]
-How do you pronounce u-glide finals?	Say u first, then glide naturally to the rest.	"ua – u first, then a [sound:rv_final_ua.mp3]<br>uo – u first, then o (said ""wo"") [sound:rv_final_uo.mp3]<br>uai – u first, then ai [sound:rv_final_uai.mp3]<br>uei – u first, then ei [sound:rv_final_uei.mp3]<br>uan – u first, then an [sound:rv_final_uan.mp3]<br>uen – u first, then en [sound:rv_final_uen.mp3]<br>uang – u first, then ang [sound:rv_final_uang.mp3]<br>ueng – u first, then eng [sound:rv_final_ueng.mp3]"
-How do you pronounce i-glide finals?	Say i first, then glide naturally to the rest.	[sound:rv_final_ia.mp3]
-How do you pronounce ü-glide finals?	Say ü first, then glide naturally to the rest.	[sound:rv_final_ue.mp3]
-What syllable do you hear?	yā	鸭 yā
-What syllable do you hear?	guā	瓜 guā
-What syllable do you hear?	guāi	乖 guāi
-What syllable do you hear?	guān	官 guān
-What syllable do you hear?	guāng	光 guāng
-What syllable do you hear?	yuè	月 yuè
-What syllable do you hear?	guì	贵 guì
-What syllable do you hear?	wēn	温 wēn
-What syllable do you hear?	wēng	翁 wēng
-What syllable do you hear?	guō	锅 guō
+Question	Answer	WordSound	ExampleFront	ExampleBack
+What do you hear first in the final ua?	A short u glide into a.			ua – start with u, slide to a [sound:rv_final_ua.mp3]
+Say guā. How do you move into the a?	Round your lips briefly for u, then open into a.			ua – u first, then a [sound:rv_final_ua.mp3]
+Say the final ia in jiā.	Glide quickly from i to a.			[sound:rv_final_ia.mp3]
+Say the final üe in yuè.	Start with rounded lips for ü, then open into e.			[sound:rv_final_ue.mp3]
+What syllable do you hear?	yā	rv_final_ia.mp3		鸭 yā
+What syllable do you hear?	guā	rv_final_ua.mp3		瓜 guā
+What syllable do you hear?	guāi	rv_final_uai.mp3		乖 guāi
+What syllable do you hear?	guān	rv_final_uan.mp3		官 guān
+What syllable do you hear?	guāng	rv_final_uang.mp3		光 guāng
+What syllable do you hear?	yuè	rv_final_ue.mp3		月 yuè
+What syllable do you hear?	guì	rv_final_uei.mp3		贵 guì
+What syllable do you hear?	wēn	rv_final_uen.mp3		温 wēn
+What syllable do you hear?	wēng	rv_final_ueng.mp3		翁 wēng
+What syllable do you hear?	guō	rv_final_uo.mp3		锅 guō

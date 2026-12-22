@@ -1,81 +1,78 @@
 Question	Answer	WordSound	ExampleFront	ExampleBack
-一 yī	one	yi.mp3	我有一个。 Wǒ yǒu yí gè. [sound:ex_wo_you_yi_ge.mp3]	I have one (of them).
-二 èr	two	er.mp3	他们有十二个。 Tāmen yǒu shí'èr gè. [sound:ex_ta_you_liang_ge.mp3]	They have twelve (of them).
-两 liǎng	two (used before a measure word)	liang.mp3	他有两个。 Tā yǒu liǎng gè. [sound:ex_ta_you_liang_ge.mp3]	He has two (of them).
-三 sān	three	san.mp3	我们有三个。 Wǒmen yǒu sān gè. [sound:ex_women_you_san_ge.mp3]	We have three (of them).
-四 sì	four	si.mp3	她有四个。 Tā yǒu sì gè. [sound:ex_ta_you_si_ge.mp3]	She has four (of them).
-五 wǔ	five	wu.mp3	他们有五个。 Tāmen yǒu wǔ gè. [sound:ex_tamen_you_wu_ge.mp3]	They have five (of them).
-六 liù	six	liu.mp3	爸爸有六个。 Bàba yǒu liù gè. [sound:ex_baba_you_liu_ge.mp3]	Dad has six (of them).
-七 qī	seven	qi.mp3	妈妈有七个。 Māma yǒu qī gè. [sound:ex_mama_you_qi_ge.mp3]	Mom has seven (of them).
-八 bā	eight	ba1.mp3	你们有八个。 Nǐmen yǒu bā gè. [sound:ex_nimen_you_ba_ge.mp3]	You all have eight (of them).
-九 jiǔ	nine	jiu.mp3	弟弟有九个。 Dìdi yǒu jiǔ gè. [sound:ex_didi_you_jiu_ge.mp3]	Younger brother has nine (of them).
-十 shí	ten	shi2.mp3	我们有十个。 Wǒmen yǒu shí gè. [sound:ex_women_you_shi_ge.mp3]	We have ten (of them).
-你好 nǐ hǎo	hello	ni_hao.mp3	你好吗？ Nǐ hǎo ma? [sound:ex_ni_hao_ma.mp3]	How are you?
-零 líng	zero	ling.mp3	他有零个。 Tā yǒu líng gè. [sound:ex_ta_you_ling_ge.mp3]	He has zero (of them).
-是的 shì de	yes	shi_de.mp3	是的，我很好。 Shì de, wǒ hěn hǎo. [sound:ex_shi_de_wo_hen_hao.mp3]	Yes, I am very well.
-不是 bú shì	no	bu_shi.mp3	不是，我不忙。 Bú shì, wǒ bù máng. [sound:ex_bu_shi_wo_bu_mang.mp3]	No, I am not busy.
-谢谢 xièxie	thanks	rv_xiexie_ni.mp3	谢谢你！ Xièxie nǐ! [sound:rv_xiexie_ni.mp3]	Thank you!
-再见 zàijiàn	goodbye	zai_jian.mp3	再见，谢谢你。 Zàijiàn, xièxie nǐ. [sound:ex_zaijian_xiexie_ni.mp3]	Goodbye, thank you.
-太贵了 tài guì le	too expensive	tai_gui_le.mp3	这个太贵了。 Zhège tài guì le. [sound:ex_zhege_tai_gui_le.mp3]	This is too expensive.
-多少 duōshao	how many / how much	duo_shao.mp3	这个多少？ Zhège duōshao? [sound:ex_zhege_duoshao.mp3]	How much is this?
-这个多少钱 zhège duōshao qián	how much is this?	zhe_ge_duo_shao_qian.mp3	这个多少钱？ Zhège duō shǎo qián? [sound:ex_zhege_duo_shao_qian.mp3]	How much is this?
-不用了 bú yòng le	no, thanks	bu_yong_le.mp3	谢谢，不用了。 Xièxie, bú yòng le. [sound:ex_xiexie_bu_yong_le.mp3]	Thanks, no need.
-不辣 bú là	not spicy	bu_la.mp3	这个不辣。 Zhège bú là. [sound:ex_zhege_bu_la.mp3]	This is not spicy.
-早上好 zǎo shang hǎo	good morning	05-zao-shang-hao.mp3	早上好，你好吗？ Zǎo shang hǎo, nǐ hǎo ma? [sound:ex_zao_shang_hao_ni_hao_ma.mp3]	Good morning, how are you?
-晚上好 wǎn shang hǎo	good evening	06-wan-shang-hao.mp3	晚上好，你好吗？ Wǎn shang hǎo, nǐ hǎo ma? [sound:ex_wan_shang_hao_ni_hao_ma.mp3]	Good evening, how are you?
-请 qǐng	please	08-qing.mp3	请你读。 Qǐng nǐ dú. [sound:ex_qing_ni_du.mp3]	Please read aloud.
-不好意思 bù hǎo yì si	excuse me	09-bu-hao-yi-si.mp3	不好意思。 Bù hǎoyìsi. [sound:ex_bu_hao_yi_si.mp3]	Excuse me.
-对不起 duì bù qǐ	sorry (apology)	10-dui-bu-qi.mp3	对不起，他很忙。 Duìbùqǐ, tā hěn máng. [sound:ex_dui_bu_qi.mp3]	Sorry, he is very busy.
-好 hǎo	good	11-hao.mp3	我很好，谢谢。 Wǒ hěn hǎo, xièxie. [sound:ex_wo_hen_hao_xiexie.mp3]	I'm very well, thank you.
-不好 bù hǎo	bad	12-bu-hao.mp3	他不好。 Tā bù hǎo. [sound:ex_ta_bu_hao.mp3]	He is not well.
-大 dà	big	13-da.mp3	这个很大。 Zhège hěn dà. [sound:ex_zhege_hen_da.mp3]	This is very big.
-小 xiǎo	small	14-xiao.mp3	这个很小。 Zhège hěn xiǎo. [sound:ex_zhege_hen_xiao.mp3]	This is very small.
-新 xīn	new	15-xin.mp3	这个很新。 Zhège hěn xīn. [sound:ex_zhege_hen_xin.mp3]	This is very new.
-旧 jiù	old	16-jiu.mp3	这个很旧。 Zhège hěn jiù. [sound:ex_zhege_hen_jiu.mp3]	This is very old.
-多少钱 duō shǎo qián	how much (price)	17-duo-shao-qian.mp3	这个多少钱？ Zhège duō shǎo qián? [sound:ex_zhege_duo_shao_qian.mp3]	How much is this?
-谁 shéi	who	18-shei.mp3	你是谁？ Nǐ shì shéi? [sound:ex_ni_shi_shei.mp3]	Who are you?
-杯 bēi	measure word for cups and glasses	l1_bei.mp3	一杯茶。 Yì bēi chá. [sound:l1_bei.mp3]	A cup of tea.
-懂 dǒng	to understand	l1_dong.mp3	我懂。 Wǒ dǒng. [sound:l1_dong.mp3]	I understand.
-课文 kèwén	lesson text	l1_kewen.mp3	请看课文。 Qǐng kàn kèwén. [sound:l1_kewen.mp3]	Please read the lesson text.
-打开 dǎkāi	to open	l1_dakai.mp3	请打开书。 Qǐng dǎkāi shū. [sound:l1_dakai.mp3]	Please open the book.
-来 lái	to come	l1_lai.mp3	他们来。 Tāmen lái. [sound:l1_lai.mp3]	They are coming.
-书 shū	book	l1_shu.mp3	我看书。 Wǒ kàn shū. [sound:l1_shu.mp3]	I read books.
-茶 chá	tea	l1_cha.mp3	这是茶。 Zhè shì chá. [sound:l1_cha.mp3]	This is tea.
-人 rén	person	l1_ren.mp3	他是好人。 Tā shì hǎo rén. [sound:l1_ren.mp3]	He is a good person.
-本 běn	measure word for books	l1_ben.mp3	这本书很大。 Zhè běn shū hěn dà. [sound:l1_ben.mp3]	This book is very big.
-个 gè	general measure word	l1_ge.mp3	这个人很好。 Zhège rén hěn hǎo. [sound:l1_ge.mp3]	This person is very good.
-水 shuǐ	water	l1_shui.mp3	这是水。 Zhè shì shuǐ. [sound:l1_shui.mp3]	This is water.
-咖啡 kāfēi	coffee	l1_kafei.mp3	咖啡很贵。 Kāfēi hěn guì. [sound:l1_kafei.mp3]	Coffee is expensive.
-绿茶 lǜchá	green tea	l1_lvcha.mp3	这是绿茶。 Zhè shì lǜchá. [sound:l1_lvcha.mp3]	This is green tea.
-红茶 hóngchá	black tea	l1_hongcha.mp3	红茶很好。 Hóngchá hěn hǎo. [sound:l1_hongcha.mp3]	Black tea is very good.
-什么 shénme	what	l1_shenme.mp3	这是什么？ Zhè shì shénme? [sound:l1_shenme.mp3]	What is this?
-语法 yǔfǎ	grammar	l1_yufa.mp3	我看语法书。 Wǒ kàn yǔfǎ shū. [sound:l1_yufa.mp3]	I read a grammar book.
-考试 kǎoshì	exam	l1_kaoshi.mp3	这是考试。 Zhè shì kǎoshì. [sound:l1_kaoshi.mp3]	This is an exam.
-汉语 Hànyǔ	Chinese language	l1_hanyu.mp3	我读汉语课文。 Wǒ dú Hànyǔ kèwén. [sound:l1_hanyu.mp3]	I read the Chinese lesson text.
-吃饭 chīfàn	to eat a meal	l1_chifan.mp3	我们吃饭。 Wǒmen chīfàn. [sound:l1_chifan.mp3]	We eat a meal.
-一共 yígòng	altogether	l1_yigong.mp3	我们一共三个人。 Wǒmen yígòng sān gè rén. [sound:l1_yigong.mp3]	We are three people altogether.
-一生 yìshēng	a lifetime	l1_yisheng.mp3	他一生很好。 Tā yìshēng hěn hǎo. [sound:l1_yisheng.mp3]	His whole life is good.
-好吃 hǎochī	tasty	l1_haochi.mp3	这个很好吃。 Zhège hěn hǎochī. [sound:l1_haochi.mp3]	This is very tasty.
-法国 Fǎguó	France	l1_faguo.mp3	他是法国人。 Tā shì Fǎguó rén. [sound:l1_faguo.mp3]	He is French.
-可乐 kělè	cola	l1_kele.mp3	这是可乐。 Zhè shì kělè. [sound:l1_kele.mp3]	This is cola.
-老师 lǎoshī	teacher	l1_laoshi.mp3	她是老师。 Tā shì lǎoshī. [sound:l1_laoshi.mp3]	She is a teacher.
-妹妹 mèimei	younger sister	l1_meimei.mp3	我妹妹很忙。 Wǒ mèimei hěn máng. [sound:l1_meimei.mp3]	My younger sister is very busy.
-哥哥 gēge	older brother	l1_gege.mp3	我哥哥很好。 Wǒ gēge hěn hǎo. [sound:l1_gege.mp3]	My older brother is very well.
-姑姑 gūgu	aunt, father's sister	l1_gugu.mp3	我姑姑很好。 Wǒ gūgu hěn hǎo. [sound:l1_gugu.mp3]	My aunt is very well.
-婶婶 shěnshen	aunt, wife of father's younger brother	l1_shenshen.mp3	我婶婶很忙。 Wǒ shěnshen hěn máng. [sound:l1_shenshen.mp3]	My aunt is very busy.
-外婆 wàipó	grandmother, mother's side	l1_waipo.mp3	这是我外婆。 Zhè shì wǒ wàipó. [sound:l1_waipo.mp3]	This is my grandmother.
-说 shuō (as in 说汉语)	to speak	u13_shuo.mp3	她说汉语。 Tā shuō Hànyǔ. [sound:u13_shuo.mp3]	She speaks Chinese.
-喝茶 hē chá	to drink tea	u19_hecha.mp3	她喝茶。 Tā hē chá. [sound:u19_hecha.mp3]	She drinks tea.
-看 kàn (as in 看黑板)	to look at	u2_kan2.mp3	请看黑板。 Qǐng kàn hēibǎn. [sound:u2_kan2.mp3]	Please look at the blackboard.
-读 dú	to read out loud	u2_du.mp3	请大声读。 Qǐng dà shēng dú. [sound:u2_du.mp3]	Please read out loud.
-看 kàn (as in 看书)	to read (books)	rv_kan_shu.mp3	我看书。 Wǒ kàn shū. [sound:rv_kan_shu.mp3]	I read books.
-说 shuō (as in 说谢谢)	to say	rv_shuo_xiexie.mp3	她说谢谢。 Tā shuō xièxie. [sound:rv_shuo_xiexie.mp3]	She says thank you.
-有 yǒu	to have	rv_you_qian.mp3	我有钱。 Wǒ yǒu qián. [sound:rv_you_qian.mp3]	I have money.
-叫 jiào	to be called	rv_jiao_ex.mp3	他叫什么？ Tā jiào shénme? [sound:rv_jiao_ex.mp3]	What is he called?
-问 wèn	to ask	rv_wen_ex.mp3	我问老师。 Wǒ wèn lǎoshī. [sound:rv_wen_ex.mp3]	I ask the teacher.
-名字 míngzi	name	rv_mingzi_ex.mp3	你叫什么名字？ Nǐ jiào shénme míngzi? [sound:rv_mingzi_ex.mp3]	What is your name?
-姓 xìng	surname	rv_xing_ex.mp3	我姓陈。 Wǒ xìng Chén. [sound:rv_xing_ex.mp3]	My surname is Chen.
-认识 rènshi	to know (a person)	rv_renshi_ex.mp3	我认识他。 Wǒ rènshi tā. [sound:rv_renshi_ex.mp3]	I know him.
-也 yě	also, too	rv_ye_ex.mp3	我也很好。 Wǒ yě hěn hǎo. [sound:rv_ye_ex.mp3]	I'm very well too.
-游泳 yóuyǒng	to swim	rv_youyong_ex.mp3	我喜欢游泳。 Wǒ xǐhuan yóuyǒng. [sound:rv_youyong_ex.mp3]	I like swimming.
-英语 yīngyǔ	English (language)	rv_yingyu_ex.mp3	我说英语。 Wǒ shuō Yīngyǔ. [sound:rv_yingyu_ex.mp3]	I speak English.
+你好 nǐ hǎo	hello	u2_ni_hao.mp3	你好！ Nǐ hǎo!	Hello!
+一 yī	one	u2_yi.mp3	我有一个。 Wǒ yǒu yí gè.	I have one (of them).
+二 èr	two (counting aloud)	u2_er.mp3	一、二、三。 Yī, èr, sān.	One, two, three.
+三 sān	three	u2_san.mp3	我们有三个。 Wǒmen yǒu sān gè.	We have three (of them).
+四 sì	four	u2_si.mp3	她有四个。 Tā yǒu sì gè.	She has four (of them).
+五 wǔ	five	u2_wu.mp3	他们有五个。 Tāmen yǒu wǔ gè.	They have five (of them).
+六 liù	six	u2_liu.mp3	爸爸有六个。 Bàba yǒu liù gè.	Dad has six (of them).
+七 qī	seven	u2_qi.mp3	妈妈有七个。 Māma yǒu qī gè.	Mom has seven (of them).
+八 bā	eight	u2_ba1.mp3	你们有八个。 Nǐmen yǒu bā gè.	You all have eight (of them).
+九 jiǔ	nine	u2_jiu.mp3	弟弟有九个。 Dìdi yǒu jiǔ gè.	Younger brother has nine (of them).
+十 shí	ten	u2_shi2.mp3	我们有十个。 Wǒmen yǒu shí gè.	We have ten (of them).
+零 líng	zero	u2_ling.mp3	现在是零度。 Xiànzài shì líng dù.	It’s zero degrees now.
+谢谢 xièxie	thanks	rv_xiexie_ni.mp3	谢谢你！ Xièxie nǐ!	Thank you!
+再见 zàijiàn	goodbye	u2_zai_jian.mp3	再见，谢谢你。 Zàijiàn, xièxie nǐ.	Goodbye, thank you.
+多少 duōshao	how much	u2_duo_shao.mp3	这个多少？ Zhège duōshao?	How much is this?
+请 qǐng	please	u_08_qing.mp3	请你读。 Qǐng nǐ dú.	Please read aloud.
+对不起 duì bù qǐ	sorry (apology)	u_10_dui_bu_qi.mp3	对不起，他很忙。 Duìbùqǐ, tā hěn máng.	Sorry, he is very busy.
+好 hǎo	good	u_11_hao.mp3	我很好，谢谢。 Wǒ hěn hǎo, xièxie.	I'm very well, thanks.
+大 dà	big	u_13_da.mp3	这个很大。 Zhège hěn dà.	This is very big.
+小 xiǎo	small	u_14_xiao.mp3	这个很小。 Zhège hěn xiǎo.	This is very small.
+新 xīn	new	u_15_xin.mp3	这个很新。 Zhège hěn xīn.	This is very new.
+旧 jiù	old	u_16_jiu.mp3	这个很旧。 Zhège hěn jiù.	This is very old.
+谁 shéi	who	u_18_shei.mp3	你是谁？ Nǐ shì shéi?	Who are you?
+两 liǎng	two (used before a measure word)	u2_liang.mp3	他有两个。 Tā yǒu liǎng gè.	He has two (of them).
+辣 là	spicy	u2_la.mp3	这个不辣。 Zhège bú là.	This is not spicy.
+欢迎 huānyíng	welcome	u2_huanying.mp3	欢迎你！ Huānyíng nǐ!	Welcome!
+钱 qián	money	u2_qian.mp3	我有钱。 Wǒ yǒu qián.	I have money.
+这个 zhège	this one	u2_zhege.mp3	这个多少钱？ Zhège duōshao qián?	How much is this?
+早上 zǎoshang	morning	u2_zaoshang.mp3	早上好！ Zǎoshang hǎo!	Good morning!
+晚上 wǎnshang	evening	u2_wanshang.mp3	晚上好！ Wǎnshang hǎo!	Good evening!
+黑板 hēibǎn	blackboard	u2_heiban.mp3	黑板很大。 Hēibǎn hěn dà.	The blackboard is very big.
+贵 guì	expensive	u2_gui2.mp3	太贵了！ Tài guì le!	Too expensive!
+看 kàn	to look at	u2_kan2.mp3	请看黑板。 Qǐng kàn hēibǎn.	Please look at the blackboard.
+读 dú	to read out loud	u2_du.mp3	请大声读。 Qǐng dà shēng dú.	Please read out loud.
+杯 bēi	measure word for cups and glasses	l1_bei.mp3	一杯茶。 Yì bēi chá.	A cup of tea.
+懂 dǒng	to understand	l1_dong.mp3	我懂。 Wǒ dǒng.	I understand.
+课文 kèwén	lesson text	l1_kewen.mp3	请看课文。 Qǐng kàn kèwén.	Please read the lesson text.
+打开 dǎkāi	to open	l1_dakai.mp3	请打开书。 Qǐng dǎkāi shū.	Please open the book.
+来 lái	to come	l1_lai.mp3	他们来。 Tāmen lái.	They are coming.
+书 shū	book	l1_shu.mp3	我看书。 Wǒ kàn shū.	I read books.
+茶 chá	tea	l1_cha.mp3	这是茶。 Zhè shì chá.	This is tea.
+人 rén	person	l1_ren.mp3	他是好人。 Tā shì hǎo rén.	He is a good person.
+本 běn	measure word for books	l1_ben.mp3	这本书很大。 Zhè běn shū hěn dà.	This book is very big.
+个 gè	general measure word	l1_ge.mp3	这个人很好。 Zhège rén hěn hǎo.	This person is very good.
+水 shuǐ	water	l1_shui.mp3	这是水。 Zhè shì shuǐ.	This is water.
+咖啡 kāfēi	coffee	l1_kafei.mp3	咖啡很贵。 Kāfēi hěn guì.	Coffee is expensive.
+绿茶 lǜchá	green tea	l1_lvcha.mp3	这是绿茶。 Zhè shì lǜchá.	This is green tea.
+红茶 hóngchá	black tea	l1_hongcha.mp3	红茶很好。 Hóngchá hěn hǎo.	Black tea is very good.
+什么 shénme	what	l1_shenme.mp3	这是什么？ Zhè shì shénme?	What is this?
+语法 yǔfǎ	grammar	l1_yufa.mp3	我看语法书。 Wǒ kàn yǔfǎ shū.	I read a grammar book.
+考试 kǎoshì	exam	l1_kaoshi.mp3	这是考试。 Zhè shì kǎoshì.	This is an exam.
+汉语 Hànyǔ	Chinese language	l1_hanyu.mp3	我读汉语课文。 Wǒ dú Hànyǔ kèwén.	I read the Chinese lesson text.
+吃饭 chīfàn	to eat a meal	l1_chifan.mp3	我们吃饭。 Wǒmen chīfàn.	We eat a meal.
+一共 yígòng	altogether	l1_yigong.mp3	我们一共三个人。 Wǒmen yígòng sān gè rén.	We are three people altogether.
+一生 yìshēng	a lifetime	l1_yisheng.mp3	她一生都在教书。 Tā yìshēng dōu zài jiāoshū.	She taught all her life.
+好吃 hǎochī	tasty	l1_haochi.mp3	这个很好吃。 Zhège hěn hǎochī.	This is very tasty.
+法国 Fǎguó	France	l1_faguo.mp3	他是法国人。 Tā shì Fǎguó rén.	He is French.
+可乐 kělè	cola	l1_kele.mp3	这是可乐。 Zhè shì kělè.	This is cola.
+老师 lǎoshī	teacher	l1_laoshi.mp3	她是老师。 Tā shì lǎoshī.	She is a teacher.
+妹妹 mèimei	younger sister	l1_meimei.mp3	我妹妹很忙。 Wǒ mèimei hěn máng.	My younger sister is very busy.
+哥哥 gēge	older brother	l1_gege.mp3	我哥哥很好。 Wǒ gēge hěn hǎo.	My older brother is very well.
+姑姑 gūgu	aunt, father's sister	l1_gugu.mp3	我姑姑很好。 Wǒ gūgu hěn hǎo.	My aunt is very well.
+婶婶 shěnshen	aunt, wife of father's younger brother	l1_shenshen.mp3	我婶婶很忙。 Wǒ shěnshen hěn máng.	My aunt is very busy.
+外婆 wàipó	grandmother, mother's side	l1_waipo.mp3	这是我外婆。 Zhè shì wǒ wàipó.	This is my grandmother.
+说 shuō	to speak	u13_shuo.mp3	她说汉语。 Tā shuō Hànyǔ.	She speaks Chinese.
+喝茶 hē chá	to drink tea	u19_hecha.mp3	她喝茶。 Tā hē chá.	She drinks tea.
+看 kàn	to read (books)	rv_kan_shu.mp3	我看书。 Wǒ kàn shū.	I read books.
+说 shuō	to say	rv_shuo_xiexie.mp3	她说谢谢。 Tā shuō xièxie.	She says thank you.
+有 yǒu	to have	rv_you_qian.mp3	我有钱。 Wǒ yǒu qián.	I have money.
+叫 jiào	to be called	rv_jiao_ex.mp3	他叫什么？ Tā jiào shénme?	What is he called?
+问 wèn	to ask	rv_wen_ex.mp3	我问老师。 Wǒ wèn lǎoshī.	I ask the teacher.
+名字 míngzi	name	rv_mingzi_ex.mp3	你叫什么名字？ Nǐ jiào shénme míngzi?	What is your name?
+姓 xìng	to have the surname	rv_xing_ex.mp3	我姓陈。 Wǒ xìng Chén.	My surname is Chen.
+认识 rènshi	to know (a person)	rv_renshi_ex.mp3	我认识他。 Wǒ rènshi tā.	I know him.
+也 yě	also, too	rv_ye_ex.mp3	我也很好。 Wǒ yě hěn hǎo.	I'm very well too.
+游泳 yóuyǒng	to swim	rv_youyong_ex.mp3	我喜欢游泳。 Wǒ xǐhuan yóuyǒng.	I like swimming.
+英语 yīngyǔ	English (language)	rv_yingyu_ex.mp3	我说英语。 Wǒ shuō Yīngyǔ.	I speak English.

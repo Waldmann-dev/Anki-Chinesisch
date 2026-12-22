@@ -1,7 +1,7 @@
-Question	Answer	Example
-How do you pronounce j?	"Like j in ""jeep"" — tongue pressed up, tip down, no puff."	"[sound:rv_initial_j.mp3]<br><img src=""tongue_palatal.png"">"
-How do you pronounce q?	"Like ch in ""cheese"" — tongue pressed up, tip down, strong puff."	"[sound:rv_initial_q.mp3]<br><img src=""tongue_palatal.png"">"
-How do you pronounce x?	"Like sh in ""she"", but flatter — tongue lifted close, not touching."	"[sound:rv_initial_x.mp3]<br><img src=""tongue_palatal.png"">"
-What syllable do you hear?	jiā	家 jiā
-What syllable do you hear?	qī	七 qī
-What syllable do you hear?	xī	西 xī
+Question	Answer	WordSound	ExampleFront	ExampleBack
+How do you pronounce j?	Like j in "jeep" — tongue pressed up, tip down, no puff.			[sound:rv_initial_j.mp3]<br><img src="tongue_palatal.png">
+How do you pronounce q?	Like ch in "cheese" — tongue pressed up, tip down, strong puff.			[sound:rv_initial_q.mp3]<br><img src="tongue_palatal.png">
+How do you pronounce x?	Like sh in "she", but flatter — tongue lifted close, not touching.			[sound:rv_initial_x.mp3]<br><img src="tongue_palatal.png">
+What syllable do you hear?	jiā	rv_initial_j.mp3		家 jiā
+What syllable do you hear?	qī	rv_initial_q.mp3		七 qī
+What syllable do you hear?	xī	rv_initial_x.mp3		西 xī

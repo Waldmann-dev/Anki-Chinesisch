@@ -547,7 +547,7 @@ function showCard(){
       // Vocabulary cards: ONE unified button below the example line plays
       // the word first, then the example sentence (Chinese->English front).
       // English->Chinese fronts stay silent; the audio is on the back.
-      const zhFront = !!(card.deck && card.deck.includes("Chinese to English"));
+      const zhFront = !!(card.deck && (card.deck.includes("Chinese to English") || card.deck.startsWith("Chinese Grammar")));
       const shown = renderExampleLine($("qFrontExample"), card.exf, { noAudio: zhFront });
       if (zhFront){
         const files = [card.ws, ...soundFiles(card.exf)].filter(Boolean);

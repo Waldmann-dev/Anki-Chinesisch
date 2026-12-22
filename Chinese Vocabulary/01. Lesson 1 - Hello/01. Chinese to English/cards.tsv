@@ -1,37 +1,28 @@
 Question	Answer	WordSound	ExampleFront	ExampleBack
-爸爸 bàba	dad	ba_ba.mp3	我爸爸很好。 Wǒ bàba hěn hǎo. [sound:ex_wo_baba_hen_hao.mp3]	My dad is very well.
-妈妈 māma	mom	ma_ma.mp3	我妈妈很忙。 Wǒ māma hěn máng. [sound:ex_wo_mama_hen_mang.mp3]	My mom is very busy.
-爸 bà	father	ba4.mp3	我爸很好，谢谢。 Wǒ bà hěn hǎo, xièxie. [sound:ex_wo_ba_hen_hao_xiexie.mp3]	My father is very well, thank you.
-伯伯 bóbo	father's older brother	bo_bo.mp3	我伯伯很忙。 Wǒ bóbo hěn máng. [sound:ex_wo_bobo_hen_mang.mp3]	My father's older brother is very busy.
-你们 nǐmen	you (plural)	ni_men.mp3	你们忙吗？ Nǐmen máng ma? [sound:ex_nimen_mang_ma.mp3]	Are you (all) busy?
-十一 shíyī	eleven	shi_yi.mp3	奶奶有十一个。 Nǎinai yǒu shíyī gè. [sound:ex_nainai_you_shiyi_ge.mp3]	Grandma has eleven (of them).
-十二 shí'èr	twelve	shi_er.mp3	她有十二个。 Tā yǒu shí'èr gè. [sound:ex_ta_you_shi_er_ge.mp3]	She has twelve (of them).
-十三 shísān	thirteen	shi_san.mp3	我们有十三个。 Wǒmen yǒu shísān gè. [sound:ex_women_you_shisan_ge.mp3]	We have thirteen (of them).
-十四 shísì	fourteen	shi_si.mp3	他们有十四个。 Tāmen yǒu shísì gè. [sound:ex_tamen_you_shisi_ge.mp3]	They have fourteen (of them).
-十五 shíwǔ	fifteen	shi_wu.mp3	你们有十五个。 Nǐmen yǒu shíwǔ gè. [sound:ex_nimen_you_shiwu_ge.mp3]	You all have fifteen (of them).
-你们好 nǐmen hǎo	hello everyone	ni_men_hao.mp3	你们好吗？ Nǐmen hǎo ma? [sound:ex_nimen_hao_ma.mp3]	How are you all?
-欢迎你 huānyíng nǐ	welcome	huan_ying_ni.mp3	欢迎你！ Huānyíng nǐ! [sound:ex_huanying_ni.mp3]	Welcome!
-弟弟 dìdi	younger brother	di_di.mp3	弟弟，你好吗？ Dìdi, nǐ hǎo ma? [sound:ex_didi_ni_hao_ma.mp3]	Younger brother, how are you?
-婆婆 pópo	mother-in-law	po_po.mp3	我婆婆很好，谢谢。 Wǒ pópo hěn hǎo, xièxie. [sound:ex_wo_popo_hen_hao_xiexie.mp3]	My mother-in-law is very well, thank you.
-你呢 nǐ ne	and you?	ni_ne.mp3	我很好，你呢？ Wǒ hěn hǎo, nǐ ne? [sound:ex_wo_hen_hao_ni_ne.mp3]	I'm very well, and you?
-你读 nǐ dú	please read aloud	ni_du.mp3	请你读。 Qǐng nǐ dú. [sound:ex_qing_ni_du.mp3]	Please read (aloud).
-很忙 hěn máng	very busy	hen_mang.mp3	我很忙。 Wǒ hěn máng. [sound:ex_wo_hen_mang.mp3]	I am very busy.
-你忙吗 nǐ máng ma	are you busy?	ni_mang_ma.mp3	你忙吗？ Nǐ máng ma? [sound:ex_ni_mang_ma.mp3]	Are you busy?
-我 wǒ	I/me	wo.mp3	我很好。 Wǒ hěn hǎo. [sound:ex_wo_hen_hao.mp3]	I am very well.
-你 nǐ	you (singular)	rv_ni_hao_ma.mp3	我很好，你好吗？ Wǒ hěn hǎo, nǐ hǎo ma? [sound:rv_ni_hao_ma.mp3]	I'm very well, how are you?
-您 nín	you (polite)	nin.mp3	您好吗？ Nín hǎo ma? [sound:ex_nin_hao_ma.mp3]	How are you? (polite)
-他 tā	he	ta.mp3	他很好。 Tā hěn hǎo. [sound:ex_ta_m_hen_hao.mp3]	He is very well.
-她 tā	she	ta.mp3	她很好。 Tā hěn hǎo. [sound:ex_ta_f_hen_hao.mp3]	She is very well.
-它 tā	it	ta.mp3	它不辣。 Tā bú là. [sound:ex_ta_bu_la.mp3]	It is not spicy.
-我们 wǒmen	we/us	wo_men.mp3	我们很好。 Wǒmen hěn hǎo. [sound:ex_women_hen_hao.mp3]	We are very well.
-您们 nínmen	you (polite, plural)	nin_men.mp3	您们好吗？ Nínmen hǎo ma? [sound:ex_ninmen_hao_ma.mp3]	How are you (all)? (polite)
-他们 tāmen	they (masc.)	ta_men.mp3	他们很好。 Tāmen hěn hǎo. [sound:ex_tamen_m_hen_hao.mp3]	They are very well.
-她们 tāmen	they (fem.)	ta_men.mp3	她们很好。 Tāmen hěn hǎo. [sound:ex_tamen_f_hen_hao.mp3]	They are very well.
-它们 tāmen	they (neut.)	ta_men.mp3	它们不辣。 Tāmen bú là. [sound:ex_tamen_bu_la.mp3]	They are not spicy.
-忙 máng	busy	mang.mp3	你忙吗？ Nǐ máng ma? [sound:ex_ni_mang_ma.mp3]	Are you busy?
-吗 ma	question particle	ma.mp3	你忙吗？ Nǐ máng ma? [sound:ex_ni_mang_ma.mp3]	Are you busy?
-很 hěn	very	hen.mp3	我很忙。 Wǒ hěn máng. [sound:ex_wo_hen_mang.mp3]	I am very busy.
-很好 hěn hǎo	Very good!	hen_hao.mp3	我很好，谢谢。 Wǒ hěn hǎo, xièxie. [sound:ex_wo_hen_hao_xiexie.mp3]	I'm very well, thanks.
-你们读 nǐmen dú	Read aloud!	ni_men_du.mp3	请你们读。 Qǐng nǐmen dú. [sound:ex_qing_nimen_du.mp3]	Please read (aloud), everyone.
-看黑板 kàn hēibǎn	Look at the blackboard.	kan_hei_ban.mp3	请看黑板。 Qǐng kàn hēibǎn. [sound:ex_qing_kan_heiban.mp3]	Please look at the blackboard.
-奶奶 nǎinai	grandmother (father's mother)	nai_nai.mp3	奶奶，你好吗？ Nǎinai, nǐ hǎo ma? [sound:ex_nainai_ni_hao_ma.mp3]	Grandma, how are you?
+爸爸 bàba	dad (two syllables)	u2_ba_ba.mp3	我爸爸很好。 Wǒ bàba hěn hǎo.	My dad is very well.
+妈妈 māma	mom	u2_ma_ma.mp3	我妈妈很忙。 Wǒ māma hěn máng.	My mom is very busy.
+爸 bà	dad (one syllable)	u2_ba4.mp3	我爸很好，谢谢。 Wǒ bà hěn hǎo, xièxie.	My father is very well, thank you.
+伯伯 bóbo	uncle (father’s older brother)	u2_bo_bo.mp3	我伯伯很忙。 Wǒ bóbo hěn máng.	My uncle is very busy.
+你们 nǐmen	you (plural)	u2_ni_men.mp3	你们好。 Nǐmen hǎo.	Hello everyone.
+十一 shíyī	eleven	u2_shi_yi.mp3	奶奶有十一个。 Nǎinai yǒu shíyī gè.	Grandma has eleven (of them).
+十二 shí'èr	twelve	u2_shi_er.mp3	她有十二个。 Tā yǒu shí'èr gè.	She has twelve (of them).
+十三 shísān	thirteen	u2_shi_san.mp3	我们有十三个。 Wǒmen yǒu shísān gè.	We have thirteen (of them).
+十四 shísì	fourteen	u2_shi_si.mp3	他们有十四个。 Tāmen yǒu shísì gè.	They have fourteen (of them).
+十五 shíwǔ	fifteen	u2_shi_wu.mp3	你们有十五个。 Nǐmen yǒu shíwǔ gè.	You all have fifteen (of them).
+弟弟 dìdi	younger brother	u2_di_di.mp3	弟弟，你好吗？ Dìdi, nǐ hǎo ma?	Younger brother, how are you?
+婆婆 pópo	mother-in-law	u2_po_po.mp3	我婆婆很好，谢谢。 Wǒ pópo hěn hǎo, xièxie.	My mother-in-law is very well, thank you.
+我 wǒ	I/me	u2_wo.mp3	我很好。 Wǒ hěn hǎo.	I am very well.
+你 nǐ	you (singular)	rv_ni_hao_ma.mp3	我很好，你好吗？ Wǒ hěn hǎo, nǐ hǎo ma?	I'm very well, how are you?
+您 nín	you (polite)	u2_nin.mp3	您好吗？ Nín hǎo ma?	How are you? (polite)
+他 tā	he	u2_ta.mp3	他很好。 Tā hěn hǎo.	He is very well.
+她 tā	she	u2_ta_2.mp3	她很好。 Tā hěn hǎo.	She is very well.
+它 tā	it	u2_ta_3.mp3	它不辣。 Tā bú là.	It is not spicy.
+我们 wǒmen	we/us	u2_wo_men.mp3	我们很好。 Wǒmen hěn hǎo.	We are very well.
+您们 nínmen	you (uncommon polite plural)	u2_nin_men.mp3	您们好吗？ Nínmen hǎo ma?	How are you (all)? (polite)
+他们 tāmen	they (masc.)	u2_ta_men.mp3	他们很好。 Tāmen hěn hǎo.	They are very well.
+她们 tāmen	they (fem.)	u2_ta_men_2.mp3	她们很好。 Tāmen hěn hǎo.	They are very well.
+它们 tāmen	they (neut.)	u2_ta_men_3.mp3	它们不辣。 Tāmen bú là.	They are not spicy.
+忙 máng	busy	u2_mang.mp3	我很忙。 Wǒ hěn máng.	I am very busy.
+吗 ma	question particle	u2_ma.mp3	你忙吗？ Nǐ máng ma?	Are you busy?
+很 hěn	very (when emphasized)	u2_hen.mp3	我很忙。 Wǒ hěn máng.	I’m busy.
+奶奶 nǎinai	grandmother (father's mother)	u2_nai_nai.mp3	奶奶，你好吗？ Nǎinai, nǐ hǎo ma?	Grandma, how are you?
