@@ -47,7 +47,7 @@ with tempfile.TemporaryDirectory() as temp, ZipFile(src) as z:
         assert q and ans and not re.search(r"\[sound:",ef+q)
         if deck.startswith("Chinese Grammar"):
             assert not re.search("[一-鿿]",q),q
-            assert bool(ws)==('hear' in q.lower() or q.startswith('Listen.')),q
+            assert bool(ws)==(q.endswith('do you hear?') or q.startswith('Listen.')),q
             if ws:
                 assert "{{WordSound}}" in m["tmpls"][0]["qfmt"] and not ef
         if 'English to Chinese' in deck:
